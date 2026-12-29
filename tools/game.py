@@ -4,7 +4,8 @@ import secrets
 import time
 from pathlib import Path
 
-from .quiz import CATEGORY, CATEGORIES, ENDING, norm, read, score, title_bank
+from .quiz import (ANIME, ANIME_USE, CATEGORY, CATEGORIES, CONCERT, ENDING,
+                   SOUNDTRACK, SPECIAL, norm, read, score, title_bank)
 
 WEB = Path(__file__).resolve().parents[1] / "web"
 TRACKS = {s["cid"]: s for s in read("tracks")}
@@ -17,18 +18,21 @@ LABELS = {
     "在该活动的什么位置播放": "活动内播放位置", "对应哪个首页场景": "首页场景",
     "出现在哪个集成战略主题（答出一个即可）": "集成战略主题",
     "在这个主题的什么位置播放": "主题内播放位置", ENDING: "对应结局",
+    ANIME: "动画作品", ANIME_USE: "动画用途", CONCERT: "演出届次",
+    SOUNDTRACK: "收录原声带", SPECIAL: "发行企划",
 }
 FIXED = {
     CATEGORY: CATEGORIES, ENDING: [f"{i}结局" for i in "一二三四五"],
     "在该活动的什么位置播放": ["活动主界面", "普通关卡", "BOSS 战"],
     "在这个主题的什么位置播放": ["地图界面", "普通关卡", "结局战"],
+    ANIME_USE: ["原声配乐", "片头曲", "片尾曲", "插曲"],
 }
 POOLS = {}
 for book in BANKS.values():
     for entry in book.values():
         for field, spec in entry.items():
             if field not in FIXED:
-                POOLS.setdefault(field, set()).add(spec["accept"][0])
+                POOLS.setdefault(field, set()).update(spec["accept"][:1] if field == "歌名" else spec["accept"])
 POOLS = {k: sorted(v) for k, v in POOLS.items()}
 
 GROUP = {
@@ -37,6 +41,8 @@ GROUP = {
     "出现在哪个集成战略主题（答出一个即可）": CATEGORIES[2],
     "在这个主题的什么位置播放": CATEGORIES[2], ENDING: CATEGORIES[2],
     "对应哪个首页场景": CATEGORIES[3],
+    ANIME: CATEGORIES[4], ANIME_USE: CATEGORIES[4], CONCERT: CATEGORIES[5],
+    SOUNDTRACK: CATEGORIES[6], SPECIAL: CATEGORIES[7],
 }
 EXAMPLES = {c: [cid for cid, fields in BANKS["mixed"].items()
                 if c in fields[CATEGORY]["accept"]] for c in CATEGORIES}

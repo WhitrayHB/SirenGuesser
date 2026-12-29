@@ -18,7 +18,13 @@ ACTIVITY = {
 }
 ENDING = "对应哪个结局（答出一个即可）"
 CATEGORY = "曲目分类"
-CATEGORIES = ["活动曲", "角色 EP", "集成战略", "首页音乐"]
+CATEGORIES = ["活动曲", "角色 EP", "集成战略", "首页音乐", "动画音乐", "音律联觉", "其他游戏原声", "特别发行"]
+ANIME = "出自哪部动画"
+ANIME_USE = "在动画中用作什么"
+CONCERT = "收录于哪届音律联觉的原声 EP"
+SOUNDTRACK = "收录于哪张游戏原声带"
+SPECIAL = "关联哪个发行企划"
+CAST = "EP 的 MV 中有谁或哪个组合（答出一个即可）"
 POINTS = 10
 EXTRA_CATEGORY = 5
 PENALTY = 5
@@ -71,9 +77,11 @@ def questions(rogue):
     tracks = {t["cid"]: t for t in read("tracks")}
     bgm = read("bgm")
     fields = defaultdict(dict)
-    for e in read("ep"):
-        if e["match"] == "unique_title" and e["mv_cast"] and not e["open_list"]:
-            fields[e["cid"]]["EP 的 MV 中有谁或哪个组合（答出一个即可）"] = e["mv_cast"]
+    eps = {e["cid"]: e for e in read("ep") if e["cid"]}
+    for cid, song in tracks.items():
+        e = eps.get(song.get("ep_origin", cid))
+        if e and e["mv_cast"] and (e["match"] == "unique_title" or e["cid"] in ("514575", "232231")):
+            fields[cid][CAST] = e["mv_cast"]
     for cid, (event, uses) in ACTIVITY.items():
         assert event in tracks[cid]["release_contexts"]
         fields[cid].update({"出自哪个活动": [event], "在该活动的什么位置播放": uses})
@@ -84,9 +92,11 @@ def questions(rogue):
         if cid in ACTIVITY:
             continue
         events = tracks[cid]["release_contexts"]
-        if len(events) == 1 and events[0] in r["menu_refs"] and events[0] not in THEMES:
+        menus = [ref.removeprefix("危机合约/") for ref in r["menu_refs"]]
+        matched = [event for event in events if event in menus and event not in THEMES]
+        if len(matched) == 1:
             if "战斗" not in r["uses"] and "地图" not in r["uses"]:
-                fields[cid].update({"出自哪个活动": events,
+                fields[cid].update({"出自哪个活动": matched,
                                     "在该活动的什么位置播放": ["主界面", "活动主界面", "活动大厅", "大厅"]})
         if len(events) == 1 and events[0] not in THEMES and r["stages"] and "主界面" not in r["uses"]:
             # Do not treat a missing tag as proof this is a non-boss track.
@@ -109,13 +119,23 @@ def questions(rogue):
             f["在这个主题的什么位置播放"] = ["地图", "地图界面", "路线图", "地图页"]
         elif row["bank"].endswith(("normal1", "normal2")):
             f["在这个主题的什么位置播放"] = ["关卡", "战斗", "普通战斗", "普通关卡", "关卡战斗"]
+    for cid, song in tracks.items():
+        if song.get("anime"):
+            fields[cid].update({ANIME: [song["anime"]], ANIME_USE: [song["anime_use"]]})
+        if song.get("concert"):
+            fields[cid][CONCERT] = [song["concert"]]
+        if song.get("project"):
+            fields[cid][SPECIAL] = [song["project"]]
+        if song["category"] == "游戏原声" and cid not in fields:
+            fields[cid][SOUNDTRACK] = [song["album"].strip()]
     result = {}
     for cid, parts in fields.items():
         song = tracks[cid]
-        if "same_name" in song["flags"]:
+        if song["cid"] == "232226":  # Duplicate 意难平 on the same album without a BGM link.
             continue
-        if len(song["ep_events"]) == 1 and len(parts) == 1 and next(iter(parts)).startswith("EP"):
-            parts["EP 关联哪个活动"] = song["ep_events"]
+        ep_song = tracks[song.get("ep_origin", cid)]
+        if len(ep_song["ep_events"]) == 1 and len(parts) == 1 and CAST in parts:
+            parts["EP 关联哪个活动"] = ep_song["ep_events"]
         answers = [song["name"]]
         for idx in song["bgm_rows"]:
             alias = bgm[idx]["title"]
@@ -125,7 +145,8 @@ def questions(rogue):
         # Do not use an EP's promotional
         # event as evidence that a recording is the in-game activity track.
         predicates = ["出自哪个活动" in parts, any(k.startswith("EP 的") for k in parts),
-                      any("集成战略" in k for k in parts), "对应哪个首页场景" in parts]
+                      any("集成战略" in k for k in parts), "对应哪个首页场景" in parts,
+                      ANIME in parts, CONCERT in parts, SOUNDTRACK in parts, SPECIAL in parts]
         categories = [c for c, ok in zip(CATEGORIES, predicates) if ok]
         assert categories
         rubric = {"歌名": {"points": POINTS, "accept": answers},
@@ -151,7 +172,8 @@ def score(rubric, answers):
             continue
         answer = norm(str(raw))
         accepted = {norm(value) for value in spec["accept"]}
-        awarded[prompt] = (spec["points"] if answer in accepted else -PENALTY) if answer else 0
+        penalty = PENALTY if CATEGORY in rubric else 0
+        awarded[prompt] = (spec["points"] if answer in accepted else -penalty) if answer else 0
     return sum(awarded.values()), awarded
 
 
@@ -170,7 +192,7 @@ def title_bank(tracks):
     bank = {}
     for song in tracks:
         accepted = [song["name"]]
-        if song["instrumental_of"] and "check_instrumental_alias" not in song["flags"]:
+        if song["instrumental_of"]:
             accepted.append(names[song["instrumental_of"]])
         bank[song["cid"]] = {"歌名": {"points": POINTS, "accept": accepted}}
     return bank
@@ -195,7 +217,7 @@ def test(bank):
     assert score(bank["048713"], {CATEGORY: "角色 EP"})[0] == score(bank["048713"], {CATEGORY: "集成战略"})[0] == 10
     assert score(bank["048713"], {CATEGORY: ["角色 EP", "集成战略"]})[0] == 15
     assert score(bank["048713"], {CATEGORY: ["角色 EP", "角色 EP"]})[0] == 10
-    assert score(bank["048713"], {CATEGORY: CATEGORIES, "歌名": "Endospore"})[0] == 15
+    assert score(bank["048713"], {CATEGORY: CATEGORIES, "歌名": "Endospore"})[0] == 25 - PENALTY*(len(CATEGORIES)-2)
     assert score(bank["048713"], {CATEGORY: ["角色 EP","活动曲"]})[0] == 5
     assert score(bank["048713"], {ENDING: "3"})[0] == -5
     mv = next(p for p in bank["880374"] if p.startswith("EP 的"))

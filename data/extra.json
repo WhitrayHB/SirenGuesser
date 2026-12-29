@@ -977,228 +977,446 @@
   {
     "title": "Untitled world",
     "category": "单曲",
-    "name_candidate": null
+    "name_candidate": null,
+    "artist": "ReoNa",
+    "date": "2020-07-01",
+    "page": "Untitled world",
+    "event": null,
+    "source": "https://prts.wiki/index.php?oldid=408204"
   },
   {
     "title": "Hold Onto The Light",
     "category": "单曲",
-    "name_candidate": "125011"
+    "name_candidate": "125011",
+    "artist": "Gabe Reali",
+    "date": "2021-04-25",
+    "page": "Hold Onto The Light",
+    "event": null,
+    "source": "https://prts.wiki/index.php?oldid=430149"
   },
   {
     "title": "Infected",
     "category": "单曲",
-    "name_candidate": null
+    "name_candidate": null,
+    "artist": "Starset",
+    "date": "2021-04-26",
+    "page": "Infected",
+    "event": null,
+    "source": "https://prts.wiki/index.php?oldid=408271"
   },
   {
     "title": "불굴",
     "category": "单曲",
-    "name_candidate": null
+    "name_candidate": null,
+    "artist": "梁邦彦（양방언）",
+    "date": "2021-08-06",
+    "page": "Fortitude",
+    "event": null,
+    "source": "https://prts.wiki/index.php?oldid=430129"
   },
   {
     "title": "CRACK IN THE ARK",
     "category": "单曲",
-    "name_candidate": null
+    "name_candidate": null,
+    "artist": "Guckkasten（국카스텐）",
+    "date": "2022-01-17",
+    "page": "CRACK IN THE ARK",
+    "event": null,
+    "source": "https://prts.wiki/index.php?oldid=430085"
   },
   {
     "title": "먼 별",
     "category": "单曲",
-    "name_candidate": null
+    "name_candidate": null,
+    "artist": "YOARI（요아리）",
+    "date": "2022-07-28",
+    "page": "A faraway star",
+    "event": null,
+    "source": "https://prts.wiki/index.php?oldid=430038"
   },
   {
     "title": "Dream Island",
     "category": "单曲",
-    "name_candidate": null
+    "name_candidate": null,
+    "artist": "DAZBEE",
+    "date": "2024-07-29",
+    "page": "Dream Island",
+    "event": null,
+    "source": "https://prts.wiki/index.php?oldid=430101"
   },
   {
     "title": "STAR",
     "category": "单曲",
-    "name_candidate": null
+    "name_candidate": null,
+    "artist": "Raon",
+    "date": "2025-01-17",
+    "page": "STAR",
+    "event": null,
+    "source": "https://prts.wiki/index.php?oldid=430269"
   },
   {
     "title": "불꽃",
     "category": "单曲",
-    "name_candidate": null
+    "name_candidate": null,
+    "artist": "시라유키 히나",
+    "date": "2025-07-17",
+    "page": "Seed of Hope",
+    "event": null,
+    "source": "https://prts.wiki/index.php?oldid=430303"
   },
   {
     "title": "Crossing Stars",
     "category": "单曲",
-    "name_candidate": null
+    "name_candidate": null,
+    "artist": "Hebi.",
+    "date": "2026-01-16",
+    "page": "Crossing Stars",
+    "event": null,
+    "source": "https://prts.wiki/index.php?oldid=430097"
   },
   {
     "title": "Shine on Me",
     "category": "单曲",
-    "name_candidate": null
+    "name_candidate": null,
+    "artist": "Lee Jihyu / DUKJJI BAND",
+    "date": "2026-07-17",
+    "page": "Shine on Me",
+    "event": null,
+    "source": "https://prts.wiki/index.php?oldid=410979"
   },
   {
     "title": "Spring Breeze(from Rhodes)",
     "category": "季节单曲",
-    "name_candidate": null
+    "name_candidate": null,
+    "artist": "梁邦彦",
+    "event": "春",
+    "date": "2023-04-10",
+    "page": "Spring Breeze(from Rhodes)"
   },
   {
     "title": "Summer Voyage",
     "category": "季节单曲",
-    "name_candidate": null
+    "name_candidate": null,
+    "artist": "梁邦彦",
+    "event": "夏",
+    "date": "2023-08-11",
+    "page": "Summer Voyage"
   },
   {
     "title": "Fall Into Autumn",
     "category": "季节单曲",
-    "name_candidate": null
+    "name_candidate": null,
+    "artist": "梁邦彦",
+    "event": "秋",
+    "date": "2023-11-14",
+    "page": "Fall Into Autumn"
   },
   {
     "title": "Hope In The Ice",
     "category": "季节单曲",
-    "name_candidate": null
+    "name_candidate": null,
+    "artist": "梁邦彦",
+    "event": "冬",
+    "date": "2024-02-06",
+    "page": "Hope In The Ice"
   },
   {
     "title": "Save Us From Ourselves",
     "category": "合作曲",
-    "name_candidate": null
+    "name_candidate": null,
+    "artist": "Bear Grillz",
+    "date": "2020-02-18",
+    "page": "Save Us From Ourselves",
+    "event": "靶向药物",
+    "source": "https://prts.wiki/index.php?oldid=408176"
   },
   {
     "title": "Survive",
     "category": "合作曲",
-    "name_candidate": null
+    "name_candidate": null,
+    "artist": "QUIX",
+    "date": "2020-03-27",
+    "page": "Survive",
+    "event": "战地秘闻",
+    "source": "https://prts.wiki/index.php?oldid=408194"
   },
   {
     "title": "After It All",
     "category": "合作曲",
-    "name_candidate": null
+    "name_candidate": null,
+    "artist": "Yellow Claw",
+    "date": "2020-04-29",
+    "page": "After It All",
+    "event": "火蓝之心",
+    "source": "https://prts.wiki/index.php?oldid=408089"
   },
   {
     "title": "Last of Me",
     "category": "合作曲",
-    "name_candidate": null
+    "name_candidate": null,
+    "artist": "Steve Aoki",
+    "date": "2020-07-03",
+    "page": "Last of Me",
+    "event": "局部坏死",
+    "source": "https://prts.wiki/index.php?oldid=408140"
   },
   {
     "title": "Come to Light",
     "category": "合作曲",
-    "name_candidate": null
+    "name_candidate": null,
+    "artist": "Jeff Williams",
+    "date": "2020-12-25",
+    "page": "Come to Light",
+    "event": "【一周年】",
+    "source": "https://prts.wiki/index.php?oldid=408108"
   },
   {
     "title": "End Like This",
     "category": "合作曲",
-    "name_candidate": null
+    "name_candidate": null,
+    "artist": "Steve Aoki & Yellow Claw",
+    "date": "2020-12-28",
+    "page": "End Like This",
+    "event": "苦难摇篮",
+    "source": "https://prts.wiki/index.php?oldid=408115"
   },
   {
     "title": "Never Give Up",
     "category": "合作曲",
-    "name_candidate": null
+    "name_candidate": null,
+    "artist": "StayLoose",
+    "date": "2021-08-05",
+    "page": "Never Give Up",
+    "event": "画中人",
+    "source": "https://prts.wiki/index.php?oldid=430213"
   },
   {
     "title": "Lean On",
     "category": "合作曲",
-    "name_candidate": null
+    "name_candidate": null,
+    "artist": "STEPYN",
+    "date": "2021-08-19",
+    "page": "Lean On",
+    "event": "源石尘行动",
+    "source": "https://prts.wiki/index.php?oldid=430191"
   },
   {
     "title": "I Believe In Us",
     "category": "合作曲",
-    "name_candidate": null
+    "name_candidate": null,
+    "artist": "Reigan",
+    "date": "2021-10-25",
+    "page": "I Believe In Us",
+    "event": "覆潮之下",
+    "source": "https://prts.wiki/index.php?oldid=430170"
   },
   {
     "title": "Two Feet On The Ground",
     "category": "合作曲",
-    "name_candidate": null
+    "name_candidate": null,
+    "artist": "Prince Fox",
+    "date": "2022-01-11",
+    "page": "Two Feet On The Ground",
+    "event": "【二周年】",
+    "source": "https://prts.wiki/index.php?oldid=430389"
   },
   {
     "title": "Ain't Seen Nothing Like This",
     "category": "合作曲",
-    "name_candidate": null
+    "name_candidate": null,
+    "artist": "Rad Cat",
+    "date": "2022-01-17",
+    "page": "Ain't Seen Nothing Like This",
+    "event": "多索雷斯假日",
+    "source": "https://prts.wiki/index.php?oldid=430044"
   },
   {
     "title": "Wildfire",
     "category": "合作曲",
-    "name_candidate": null
+    "name_candidate": null,
+    "artist": "KARRA",
+    "date": "2022-05-02",
+    "page": "Wildfire",
+    "event": "长夜临光",
+    "source": "https://prts.wiki/index.php?oldid=430407"
   },
   {
     "title": "Keep Holding On",
     "category": "合作曲",
-    "name_candidate": null
+    "name_candidate": null,
+    "artist": "POLINA",
+    "date": "2022-08-01",
+    "page": "Keep Holding On",
+    "event": "将进酒",
+    "source": "https://prts.wiki/index.php?oldid=430177"
   },
   {
     "title": "We Will Rise",
     "category": "合作曲",
-    "name_candidate": null
+    "name_candidate": null,
+    "artist": "LIZ",
+    "date": "2022-10-21",
+    "page": "We Will Rise",
+    "event": "破碎日冕",
+    "source": "https://prts.wiki/index.php?oldid=430408"
   },
   {
     "title": "Day By Day",
     "category": "合作曲",
-    "name_candidate": null
+    "name_candidate": null,
+    "artist": "Aviella",
+    "date": "2023-01-13",
+    "page": "Day By Day",
+    "event": "理想城：长夏狂欢季",
+    "source": "https://prts.wiki/index.php?oldid=430102"
   },
   {
     "title": "Unbreakable",
     "category": "合作曲",
-    "name_candidate": null
+    "name_candidate": null,
+    "artist": "STEPYN",
+    "date": "2024-01-18",
+    "page": "Unbreakable",
+    "event": "火山旅梦",
+    "source": "https://prts.wiki/index.php?oldid=430386"
   },
   {
     "title": "Ripples",
     "category": "合作曲",
-    "name_candidate": null
+    "name_candidate": null,
+    "artist": "RABPIT",
+    "date": "2024-04-30",
+    "page": "Ripples",
+    "event": "崔林特尔梅之金",
+    "source": "https://prts.wiki/index.php?oldid=430267"
   },
   {
     "title": "Blossom",
     "category": "合作曲",
-    "name_candidate": null
+    "name_candidate": null,
+    "artist": "凌音音乐/Rkiki",
+    "date": "2025-01-12",
+    "page": "Blossom",
+    "event": "太阳甩在身后",
+    "source": "https://prts.wiki/index.php?oldid=430073"
   },
   {
     "title": "Stand by Me",
     "category": "合作曲",
-    "name_candidate": null
+    "name_candidate": null,
+    "artist": "凌音音乐/王若卉nerissā",
+    "date": "2025-01-11",
+    "page": "Stand by Me",
+    "event": "墟",
+    "source": "https://prts.wiki/index.php?oldid=430304"
   },
   {
     "title": "クリスタライズ",
     "category": "印象曲",
-    "name_candidate": null
+    "name_candidate": null,
+    "artist": "水瀬いのり",
+    "date": "2020-12-02",
+    "page": "Crystallize",
+    "event": null,
+    "source": "https://prts.wiki/index.php?oldid=408109"
   },
   {
     "title": "ハートフォレスト",
     "category": "印象曲",
-    "name_candidate": null
+    "name_candidate": null,
+    "artist": "小倉唯",
+    "date": "2021-06-08",
+    "page": "Heart Forest",
+    "event": null,
+    "source": "https://prts.wiki/index.php?oldid=430150"
   },
   {
     "title": "Proof of being alive",
     "category": "印象曲",
-    "name_candidate": null
+    "name_candidate": null,
+    "artist": "倉木麻衣",
+    "date": "2021-10-25",
+    "page": "Proof of being alive",
+    "event": null,
+    "source": "https://prts.wiki/index.php?oldid=408161"
   },
   {
     "title": "Running In the Dark",
     "category": "印象曲",
-    "name_candidate": null
+    "name_candidate": null,
+    "artist": "MONKEY MAJIK",
+    "date": "2022-10-24",
+    "page": "Running In the Dark",
+    "event": null,
+    "source": "https://prts.wiki/index.php?oldid=430261"
   },
   {
     "title": "Ashen",
     "category": "印象曲",
-    "name_candidate": null
+    "name_candidate": null,
+    "artist": "MY FIRST STORY",
+    "date": "2023-10-23",
+    "page": "Ashen",
+    "event": null,
+    "source": "https://prts.wiki/index.php?oldid=430050"
   },
   {
     "title": "Grown-up's Paradise",
     "category": "印象曲",
-    "name_candidate": null
+    "name_candidate": null,
+    "artist": "Mili",
+    "date": "2024-04-29",
+    "page": "Grown-up's Paradise",
+    "event": null,
+    "source": "https://prts.wiki/index.php?oldid=430143"
   },
   {
     "title": "Eclipse",
     "category": "印象曲",
-    "name_candidate": null
+    "name_candidate": null,
+    "artist": "Aimer",
+    "date": "2025-04-26",
+    "page": "Eclipse",
+    "event": null,
+    "source": "https://prts.wiki/index.php?oldid=430121"
   },
   {
     "title": "ぼくらが一番美しかったとき",
     "category": "印象曲",
-    "name_candidate": null
+    "name_candidate": null,
+    "artist": "ヒグチアイ",
+    "date": "2025-10-25",
+    "page": "ぼくらが一番美しかったとき",
+    "event": null,
+    "source": "https://prts.wiki/index.php?oldid=430436"
   },
   {
     "title": "With You Around",
     "category": "印象曲",
-    "name_candidate": null
+    "name_candidate": null,
+    "artist": "BANKS",
+    "date": "2026-04-25",
+    "page": "With You Around",
+    "event": null,
+    "source": "https://prts.wiki/index.php?oldid=430406"
   },
   {
     "title": "Когда душе твоей больно",
     "category": "印象曲",
-    "name_candidate": null
+    "name_candidate": null,
+    "artist": "Ploho",
+    "date": "2026-10-24",
+    "page": "Когда душе твоей больно",
+    "event": null,
+    "source": "https://prts.wiki/index.php?oldid=458330"
   },
   {
     "title": "any",
     "category": "纪念曲",
     "name_candidate": null,
     "event": "2周年",
+    "date": "2022-01-12",
+    "artist": "ソラ (CV:鈴木みのり)",
     "role_refs": [
       "空"
     ]
@@ -1208,6 +1426,8 @@
     "category": "纪念曲",
     "name_candidate": null,
     "event": "3周年",
+    "date": "2023-01-09",
+    "artist": "ケオベ (CV:瀬戸麻沙美)",
     "role_refs": [
       "刻俄柏"
     ]
@@ -1217,6 +1437,8 @@
     "category": "纪念曲",
     "name_candidate": null,
     "event": "3周年",
+    "date": "2023-01-10",
+    "artist": "スズラン (CV:本渡楓)",
     "role_refs": [
       "铃兰"
     ]
@@ -1226,6 +1448,8 @@
     "category": "纪念曲",
     "name_candidate": null,
     "event": "3周年",
+    "date": "2023-01-11",
+    "artist": "アーミヤ（CV:黒沢ともよ）、ケオベ（CV:瀬戸麻沙美）、スズラン（CV:本渡楓）",
     "role_refs": [
       "阿米娅",
       "刻俄柏",
@@ -1237,6 +1461,8 @@
     "category": "纪念曲",
     "name_candidate": null,
     "event": "3周年",
+    "date": "2023-01-12",
+    "artist": "アーミヤ (CV:黒沢ともよ)",
     "role_refs": [
       "阿米娅"
     ]
@@ -1246,6 +1472,8 @@
     "category": "纪念曲",
     "name_candidate": null,
     "event": "2023 春感謝祭",
+    "date": "2023-06-12",
+    "artist": "テキサス（CV: 田所あずさ）、ラップランド（CV: 今井麻美）",
     "role_refs": [
       "缄默德克萨斯",
       "拉普兰德"
@@ -1256,6 +1484,8 @@
     "category": "纪念曲",
     "name_candidate": null,
     "event": "2023 秋感謝祭",
+    "date": "2023-11-18",
+    "artist": "ミュルジス（CV: 田村ゆかり）",
     "role_refs": [
       "缪尔赛思"
     ]
@@ -1265,6 +1495,8 @@
     "category": "纪念曲",
     "name_candidate": null,
     "event": "4周年",
+    "date": "2024-01-19",
+    "artist": "テンニンカ（CV: 下地紫野）",
     "role_refs": [
       "桃金娘"
     ]
@@ -1274,6 +1506,8 @@
     "category": "纪念曲",
     "name_candidate": null,
     "event": "4周年",
+    "date": "2024-01-20",
+    "artist": "ステインレス（CV: 寺島拓篤）",
     "role_refs": [
       "白铁"
     ]
@@ -1283,6 +1517,8 @@
     "category": "纪念曲",
     "name_candidate": null,
     "event": "4周年",
+    "date": "2024-01-21",
+    "artist": "ハニーベリー（CV: 井上ほの花）",
     "role_refs": [
       "蜜莓"
     ]
@@ -1292,6 +1528,8 @@
     "category": "纪念曲",
     "name_candidate": null,
     "event": "4周年",
+    "date": "2024-01-22",
+    "artist": "テンニンカ（CV: 下地紫野）、ステインレス（CV: 寺島拓篤）、ハニーベリー（CV: 井上ほの花）",
     "role_refs": [
       "桃金娘",
       "白铁",
@@ -1303,6 +1541,8 @@
     "category": "纪念曲",
     "name_candidate": null,
     "event": "2024 秋感謝祭",
+    "date": "2024-11-12",
+    "artist": "シヴィライト・エテルナ（CV: 南里侑香）",
     "role_refs": [
       "魔王"
     ]
@@ -1312,6 +1552,8 @@
     "category": "纪念曲",
     "name_candidate": null,
     "event": "5周年",
+    "date": "2024-12-23",
+    "artist": "ReoNa",
     "role_refs": []
   },
   {
@@ -1319,6 +1561,8 @@
     "category": "纪念曲",
     "name_candidate": null,
     "event": "5周年",
+    "date": "2025-01-11",
+    "artist": "テキーラ（CV: 島﨑信長）",
     "role_refs": [
       "龙舌兰"
     ]
@@ -1328,6 +1572,8 @@
     "category": "纪念曲",
     "name_candidate": null,
     "event": "5周年",
+    "date": "2025-01-11",
+    "artist": "エイヤフィヤトラ（CV: 種田梨沙）",
     "role_refs": [
       "艾雅法拉"
     ]
@@ -1337,6 +1583,8 @@
     "category": "纪念曲",
     "name_candidate": null,
     "event": "5周年",
+    "date": "2025-01-11",
+    "artist": "パゼオンカ（CV: 安済知佳）",
     "role_refs": [
       "鸿雪"
     ]
@@ -1346,17 +1594,24 @@
     "category": "纪念曲",
     "name_candidate": null,
     "event": "5周年",
-    "role_refs": []
+    "date": "2025-01-11",
+    "artist": "W（CV: 竹達彩奈）",
+    "role_refs": [
+      "W"
+    ]
   },
   {
     "title": "Faraway Holiday",
     "category": "纪念曲",
     "name_candidate": null,
     "event": "5周年",
+    "date": "2025-01-11",
+    "artist": "テキーラ（CV: 島﨑信長）、エイヤフィヤトラ（CV: 種田梨沙）、パゼオンカ（CV: 安済知佳）、W（CV: 竹達彩奈）",
     "role_refs": [
       "龙舌兰",
       "艾雅法拉",
-      "鸿雪"
+      "鸿雪",
+      "W"
     ]
   },
   {
@@ -1364,6 +1619,8 @@
     "category": "纪念曲",
     "name_candidate": null,
     "event": "2025 秋感謝祭",
+    "date": "2025-10-19",
+    "artist": "新約エクシア（CV: 石見舞菜香）",
     "role_refs": [
       "新约能天使"
     ]
@@ -1373,6 +1630,8 @@
     "category": "纪念曲",
     "name_candidate": null,
     "event": "6周年",
+    "date": "2025-12-23",
+    "artist": "アーミヤ（CV：黒沢ともよ）",
     "role_refs": []
   },
   {
@@ -1380,6 +1639,8 @@
     "category": "纪念曲",
     "name_candidate": null,
     "event": "6周年",
+    "date": "2026-01-12",
+    "artist": "レミュアン（CV: 中村繪里子）",
     "role_refs": [
       "蕾缪安"
     ]
@@ -1389,6 +1650,8 @@
     "category": "纪念曲",
     "name_candidate": null,
     "event": "6周年",
+    "date": "2026-01-12",
+    "artist": "エーベンホルツ（CV: 逢坂良太）",
     "role_refs": [
       "黑键"
     ]
@@ -1398,6 +1661,8 @@
     "category": "纪念曲",
     "name_candidate": null,
     "event": "6周年",
+    "date": "2026-01-12",
+    "artist": "ニンフ（CV: 関根瞳）",
     "role_refs": [
       "妮芙"
     ]
@@ -1407,9 +1672,12 @@
     "category": "纪念曲",
     "name_candidate": null,
     "event": "6周年",
+    "date": "2026-01-12",
+    "artist": "テキーラ（CV: 黒沢ともよ）、ケルシー（CV: 日笠陽子）、Mon3tr（CV: 和泉風花）",
     "role_refs": [
       "阿米娅",
-      "凯尔希"
+      "凯尔希",
+      "Mon3tr"
     ]
   },
   {
@@ -1417,6 +1685,8 @@
     "category": "纪念曲",
     "name_candidate": null,
     "event": "2026 春感謝祭",
+    "date": "2026-04-20",
+    "artist": "聖聆プラマニクス（CV: 早見沙織）",
     "role_refs": [
       "圣聆初雪"
     ]
@@ -1426,6 +1696,8 @@
     "category": "纪念曲",
     "name_candidate": null,
     "event": "2026 秋感謝祭",
+    "date": "2026-10-25",
+    "artist": "ケルシー（CV: #日笠陽子）",
     "role_refs": [
       "凯尔希"
     ]
@@ -1435,55 +1707,103 @@
     "category": "动画主题歌",
     "show": "明日方舟：黎明前奏",
     "use": "OP",
-    "name_candidate": null
+    "name_candidate": null,
+    "artist": "ReoNa",
+    "date": "2022-11-05",
+    "page": "Alive",
+    "source": "https://prts.wiki/index.php?oldid=408090",
+    "cids": []
   },
   {
     "title": "BE ME",
     "category": "动画主题歌",
     "show": "明日方舟：黎明前奏",
     "use": "ED",
-    "name_candidate": null
+    "name_candidate": null,
+    "artist": "Doul",
+    "date": "2022-12-07",
+    "page": "BE ME",
+    "source": "https://prts.wiki/index.php?oldid=408097",
+    "cids": []
   },
   {
     "title": "ACHE in PULSE",
     "category": "动画主题歌",
     "show": "明日方舟：冬隐归路",
     "use": "OP",
-    "name_candidate": null
+    "name_candidate": null,
+    "artist": "MYTH & ROID",
+    "date": "2023-10-25",
+    "page": "ACHE in PULSE",
+    "source": "https://prts.wiki/index.php?oldid=408086",
+    "cids": [
+      "048706",
+      "514548"
+    ]
   },
   {
     "title": "R.I.P.",
     "category": "动画主题歌",
     "show": "明日方舟：冬隐归路",
     "use": "ED",
-    "name_candidate": null
+    "name_candidate": null,
+    "artist": "ReoNa",
+    "date": "2023-10-07",
+    "page": "R.I.P.",
+    "source": "https://prts.wiki/index.php?oldid=408162",
+    "cids": []
   },
   {
     "title": "Fleeting Wish",
     "category": "动画主题歌",
     "show": "明日方舟：冬隐归路",
     "use": "ED",
-    "name_candidate": null
+    "name_candidate": null,
+    "artist": "フロストノヴァ (CV:高垣彩陽)",
+    "date": "2023-11-25",
+    "page": "Fleeting Wish",
+    "source": "https://prts.wiki/index.php?oldid=408123",
+    "cids": [
+      "048703",
+      "514546"
+    ]
   },
   {
     "title": "End of Days",
     "category": "动画主题歌",
     "show": "明日方舟：焰烬曙明",
     "use": "OP",
-    "name_candidate": null
+    "name_candidate": null,
+    "artist": "ReoNa",
+    "date": "2025-07-12",
+    "page": "End of Days",
+    "source": "https://prts.wiki/index.php?oldid=408307",
+    "cids": []
   },
   {
     "title": "Truth",
     "category": "动画主题歌",
     "show": "明日方舟：焰烬曙明",
     "use": "ED",
-    "name_candidate": null
+    "name_candidate": null,
+    "artist": "糸奇はな",
+    "date": "2025-08-16",
+    "page": "Truth",
+    "source": "https://prts.wiki/index.php?oldid=408308",
+    "cids": [
+      "880306"
+    ]
   },
   {
     "title": "生命換装",
     "category": "动画主题歌",
     "show": "明日方舟：焰烬曙明",
     "use": "ED",
-    "name_candidate": null
+    "name_candidate": null,
+    "artist": "ReoNa",
+    "date": "2025-09-06",
+    "page": "生命換装",
+    "source": "https://prts.wiki/index.php?oldid=408306",
+    "cids": []
   }
 ]

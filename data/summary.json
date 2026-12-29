@@ -2,6 +2,7 @@
   "counts": {
     "msr_tracks": 946,
     "msr_albums": 307,
+    "netease_album_links": 300,
     "distinct_titles": 943,
     "instrumental_suffix": 133,
     "instrumentals_including_hints": 135,
@@ -42,11 +43,14 @@
     "ep_single_cast_pool": 122,
     "game_or_single_cast_pool": 518,
     "release_categories": {
-      "游戏原声": 532,
+      "EP": 288,
+      "游戏原声": 541,
       "SP专辑": 29,
-      "动画原声": 78
+      "动画原声": 78,
+      "动画主题歌": 5,
+      "特别发行": 5
     },
-    "release_events": 533,
+    "release_events": 552,
     "extra_refs": {
       "独立单曲": 177,
       "外服单曲": 18,
@@ -56,6 +60,15 @@
       "印象曲": 10,
       "纪念曲": 26,
       "动画主题歌": 8
+    },
+    "track_metadata": {
+      "source": 946,
+      "date": 946,
+      "credits": 893,
+      "composers": 668,
+      "seconds": 939,
+      "anime": 83,
+      "concert": 29
     }
   },
   "sources": {

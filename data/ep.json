@@ -8,11 +8,33 @@
     ],
     "group": false,
     "open_list": false,
+    "page": "Speed of Light",
+    "date": "2019-11-19",
+    "credits": [
+      "DJ OKAWARI",
+      "二宮愛"
+    ],
+    "subtitles": [
+      "飞驰如光"
+    ],
+    "compilations": [
+      "回响"
+    ],
     "events": [
       "喧闹法则"
     ],
     "occasion": "",
-    "match": "unique_title"
+    "match": "unique_title",
+    "video": "https://www.bilibili.com/video/av76271270",
+    "composers": [
+      "DJ OKAWARI"
+    ],
+    "vocalists": [
+      "二宫爱（二宮愛）"
+    ],
+    "lyricists": [
+      "二宫爱（二宮愛）"
+    ]
   },
   {
     "title": "Zone 10⁻⁸",
@@ -22,9 +44,25 @@
     ],
     "group": false,
     "open_list": false,
+    "page": "Zone 10⁻⁸",
+    "date": "2019-12-11",
+    "credits": [
+      "Steven Grove"
+    ],
+    "subtitles": [
+      "光域 10⁻⁸"
+    ],
+    "compilations": [
+      "回响",
+      "Zone 10⁻⁸"
+    ],
     "events": [],
     "occasion": "",
-    "match": "unique_title"
+    "match": "unique_title",
+    "video": "https://www.bilibili.com/video/av78783590",
+    "composers": [
+      "史蒂文·格罗夫（Steven Grove）"
+    ]
   },
   {
     "title": "Boiling Blood",
@@ -34,11 +72,33 @@
     ],
     "group": false,
     "open_list": false,
+    "page": "Boiling Blood",
+    "date": "2019-12-31",
+    "credits": [
+      "Jason Walsh",
+      "Cristina Vee"
+    ],
+    "subtitles": [
+      "炽血蒸腾"
+    ],
+    "compilations": [
+      "回响"
+    ],
     "events": [
       "局部坏死"
     ],
     "occasion": "",
-    "match": "unique_title"
+    "match": "unique_title",
+    "video": "https://www.bilibili.com/video/av81381703",
+    "composers": [
+      "杰森·沃尔什"
+    ],
+    "vocalists": [
+      "克里斯蒂娜·维"
+    ],
+    "lyricists": [
+      "克里斯蒂娜·维"
+    ]
   },
   {
     "title": "示岁",
@@ -48,9 +108,24 @@
     ],
     "group": true,
     "open_list": true,
+    "page": "示岁",
+    "date": "2020-01-22",
+    "credits": [
+      "BaoUner"
+    ],
+    "subtitles": [
+      "Timeless"
+    ],
+    "compilations": [
+      "回响"
+    ],
     "events": [],
     "occasion": "【春节】",
-    "match": "unique_title"
+    "match": "unique_title",
+    "video": "https://www.bilibili.com/video/av84510061",
+    "composers": [
+      "BaoUner"
+    ]
   },
   {
     "title": "独行长路",
@@ -60,11 +135,26 @@
     ],
     "group": false,
     "open_list": false,
+    "page": "独行长路",
+    "date": "2020-03-02",
+    "credits": [
+      "Obadiah Brown-Beach"
+    ],
+    "subtitles": [
+      "Solitary Journey"
+    ],
+    "compilations": [
+      "回响"
+    ],
     "events": [
       "独行长路"
     ],
     "occasion": "",
-    "match": "unique_title"
+    "match": "unique_title",
+    "video": "https://www.bilibili.com/video/av93210033",
+    "composers": [
+      "Obadiah Brown-Beach"
+    ]
   },
   {
     "title": "Operation Barrenland (W&W Soundtrack Mix)",
@@ -72,11 +162,23 @@
     "mv_cast": [],
     "group": false,
     "open_list": false,
+    "page": "Operation Barrenland (W&W Soundtrack Mix)",
+    "date": "2020-03-09",
+    "credits": [
+      "W&W"
+    ],
+    "subtitles": [],
+    "compilations": [],
     "events": [
       "荒芜行动"
     ],
     "occasion": "",
-    "match": "unique_title"
+    "match": "unique_title",
+    "video": "https://www.bilibili.com/video/av94798572",
+    "composers": [
+      "Willem van Hanegem",
+      "Wardt van der Harst"
+    ]
   },
   {
     "title": "故乡的风",
@@ -86,11 +188,23 @@
     ],
     "group": false,
     "open_list": false,
+    "page": "故乡的风",
+    "date": "2020-03-18",
+    "credits": [
+      "Obadiah Brown-Beach"
+    ],
+    "subtitles": [
+      "Hometown Wind"
+    ],
+    "compilations": [
+      "回响"
+    ],
     "events": [
       "荒芜行动"
     ],
     "occasion": "",
-    "match": "unique_title"
+    "match": "unique_title",
+    "video": "https://www.bilibili.com/video/av97097807"
   },
   {
     "title": "春弦",
@@ -101,9 +215,24 @@
     ],
     "group": false,
     "open_list": false,
+    "page": "春弦",
+    "date": "2020-04-03",
+    "credits": [
+      "横山克"
+    ],
+    "subtitles": [
+      "Spring's Pulse"
+    ],
+    "compilations": [
+      "四时流转"
+    ],
     "events": [],
     "occasion": "【春季】",
-    "match": "unique_title"
+    "match": "unique_title",
+    "video": "https://www.bilibili.com/video/av625016691",
+    "composers": [
+      "横山克"
+    ]
   },
   {
     "title": "Curtain Call",
@@ -113,11 +242,23 @@
     ],
     "group": false,
     "open_list": false,
+    "page": "Curtain Call",
+    "date": "2020-04-21",
+    "credits": [
+      "Steven Grove"
+    ],
+    "subtitles": [
+      "谢幕"
+    ],
+    "compilations": [
+      "回响"
+    ],
     "events": [
       "生于黑夜"
     ],
     "occasion": "",
-    "match": "unique_title"
+    "match": "unique_title",
+    "video": "https://www.bilibili.com/video/av327867748"
   },
   {
     "title": "Renegade",
@@ -127,11 +268,33 @@
     ],
     "group": false,
     "open_list": false,
+    "page": "Renegade",
+    "date": "2020-05-01",
+    "credits": [
+      "Substantial",
+      "X.ARI",
+      "Jason Walsh"
+    ],
+    "subtitles": [
+      "变节"
+    ],
+    "compilations": [
+      "回响"
+    ],
     "events": [
       "一周年庆典"
     ],
     "occasion": "",
-    "match": "unique_title"
+    "match": "unique_title",
+    "video": "https://www.bilibili.com/video/av795448720",
+    "composers": [
+      "Jason Walsh"
+    ],
+    "lyricists": [
+      "Substantial",
+      "X.ARI",
+      "Jason Walsh"
+    ]
   },
   {
     "title": "Requiem",
@@ -141,11 +304,31 @@
     ],
     "group": false,
     "open_list": false,
+    "page": "Requiem",
+    "date": "2020-05-02",
+    "credits": [
+      "Anna Akhmatova",
+      "Obadiah Brown-Beach",
+      "Serge Liberovsky"
+    ],
+    "subtitles": [
+      "挽歌"
+    ],
+    "compilations": [
+      "回响"
+    ],
     "events": [
       "一周年庆典"
     ],
     "occasion": "",
-    "match": "unique_title"
+    "match": "unique_title",
+    "video": "https://www.bilibili.com/video/av837945061",
+    "composers": [
+      "Obadiah Brown-Beach"
+    ],
+    "lyricists": [
+      "Excerpts from the poem \"Requiem\", by Anna Akhmatova"
+    ]
   },
   {
     "title": "Sparkling Hydraulics",
@@ -155,11 +338,23 @@
     ],
     "group": false,
     "open_list": false,
+    "page": "Sparkling Hydraulics",
+    "date": "2020-05-03",
+    "credits": [
+      "Obadiah Brown-Beach"
+    ],
+    "subtitles": [
+      "澄心传动"
+    ],
+    "compilations": [
+      "回响"
+    ],
     "events": [
       "一周年庆典"
     ],
     "occasion": "",
-    "match": "unique_title"
+    "match": "unique_title",
+    "video": "https://www.bilibili.com/video/av840456406"
   },
   {
     "title": "Reversed Time",
@@ -170,9 +365,21 @@
     ],
     "group": false,
     "open_list": false,
+    "page": "Reversed Time",
+    "date": "2020-06-01",
+    "credits": [
+      "Matthew Carl Earl"
+    ],
+    "subtitles": [
+      "时光回溯"
+    ],
+    "compilations": [
+      "DRIFTING POEMS"
+    ],
     "events": [],
     "occasion": "【儿童节】",
-    "match": "unique_title"
+    "match": "unique_title",
+    "video": "https://www.bilibili.com/video/av498306329"
   },
   {
     "title": "从那高地上远眺",
@@ -182,11 +389,23 @@
     ],
     "group": true,
     "open_list": false,
+    "page": "从那高地上远眺",
+    "date": "2020-06-18",
+    "credits": [
+      "Obadiah Brown-Beach"
+    ],
+    "subtitles": [
+      "Gazing From Great Heights"
+    ],
+    "compilations": [
+      "WANDERING BEATS"
+    ],
     "events": [
       "乌萨斯的孩子们"
     ],
     "occasion": "",
-    "match": "unique_title"
+    "match": "unique_title",
+    "video": "https://www.bilibili.com/video/av668511204"
   },
   {
     "title": "Everything's Alright",
@@ -197,9 +416,31 @@
     ],
     "group": false,
     "open_list": false,
+    "page": "Everything's Alright",
+    "date": "2020-07-08",
+    "credits": [
+      "DJ OKAWARI",
+      "澤田かおり"
+    ],
+    "subtitles": [
+      "一切安好"
+    ],
+    "compilations": [
+      "DRIFTING POEMS"
+    ],
     "events": [],
     "occasion": "【高考应援曲】",
-    "match": "unique_title"
+    "match": "unique_title",
+    "video": "https://www.bilibili.com/video/av583787059",
+    "composers": [
+      "DJ OKAWARI"
+    ],
+    "vocalists": [
+      "Kaori Sawada（澤田かおり）"
+    ],
+    "lyricists": [
+      "UPSTAIRS"
+    ]
   },
   {
     "title": "Lily of the Valley",
@@ -209,11 +450,26 @@
     ],
     "group": false,
     "open_list": false,
+    "page": "Lily of the Valley",
+    "date": "2020-07-20",
+    "credits": [
+      "David Westbom"
+    ],
+    "subtitles": [
+      "君影轻灵"
+    ],
+    "compilations": [
+      "DRIFTING POEMS"
+    ],
     "events": [
       "沃伦姆德的薄暮"
     ],
     "occasion": "",
-    "match": "unique_title"
+    "match": "unique_title",
+    "video": "https://www.bilibili.com/video/av926498795",
+    "composers": [
+      "大卫·韦斯特邦（David Westbom）"
+    ]
   },
   {
     "title": "夏浪",
@@ -224,9 +480,21 @@
     ],
     "group": false,
     "open_list": false,
+    "page": "夏浪",
+    "date": "2020-08-03",
+    "credits": [
+      "横山克"
+    ],
+    "subtitles": [
+      "Summer Wave"
+    ],
+    "compilations": [
+      "四时流转"
+    ],
     "events": [],
     "occasion": "【夏季】",
-    "match": "unique_title"
+    "match": "unique_title",
+    "video": "https://www.bilibili.com/video/av669053880"
   },
   {
     "title": "El Brillo Solitario",
@@ -236,11 +504,26 @@
     ],
     "group": false,
     "open_list": false,
+    "page": "El Brillo Solitario",
+    "date": "2020-08-12",
+    "credits": [
+      "Steven Grove"
+    ],
+    "subtitles": [
+      "孤光独烁"
+    ],
+    "compilations": [
+      "WANDERING BEATS"
+    ],
     "events": [
       "火蓝之心2020"
     ],
     "occasion": "",
-    "match": "unique_title"
+    "match": "unique_title",
+    "video": "https://www.bilibili.com/video/av584125729",
+    "composers": [
+      "Steven Grove"
+    ]
   },
   {
     "title": "Evolutionary Mechanization",
@@ -250,11 +533,26 @@
     ],
     "group": false,
     "open_list": false,
+    "page": "Evolutionary Mechanization",
+    "date": "2020-08-25",
+    "credits": [
+      "Obadiah Brown-Beach"
+    ],
+    "subtitles": [
+      "机械革新"
+    ],
+    "compilations": [
+      "WANDERING BEATS"
+    ],
     "events": [
       "密林悍将归来"
     ],
     "occasion": "",
-    "match": "unique_title"
+    "match": "unique_title",
+    "video": "https://www.bilibili.com/video/av244339725",
+    "composers": [
+      "Steven Grove"
+    ]
   },
   {
     "title": "ALIVE",
@@ -264,11 +562,24 @@
     ],
     "group": true,
     "open_list": false,
+    "page": "ALIVE",
+    "date": "2020-08-28",
+    "credits": [
+      "Cristina Vee",
+      "Obadiah Brown-Beach"
+    ],
+    "subtitles": [
+      "犹存"
+    ],
+    "compilations": [
+      "WANDERING BEATS"
+    ],
     "events": [
       "密林悍将归来"
     ],
     "occasion": "",
-    "match": "unique_title"
+    "match": "unique_title",
+    "video": "https://www.bilibili.com/video/av884453942"
   },
   {
     "title": "Reconnection",
@@ -278,11 +589,23 @@
     ],
     "group": false,
     "open_list": false,
+    "page": "Reconnection",
+    "date": "2020-09-23",
+    "credits": [
+      "Robert Wolf"
+    ],
+    "subtitles": [
+      "溯回"
+    ],
+    "compilations": [
+      "WANDERING BEATS"
+    ],
     "events": [
       "踏寻往昔之风"
     ],
     "occasion": "",
-    "match": "unique_title"
+    "match": "unique_title",
+    "video": "https://www.bilibili.com/video/av584632173"
   },
   {
     "title": "秋绪",
@@ -293,9 +616,30 @@
     ],
     "group": false,
     "open_list": false,
+    "page": "秋绪",
+    "date": "2020-10-11",
+    "credits": [
+      "タイナカサチ"
+    ],
+    "subtitles": [
+      "Autumn Moods"
+    ],
+    "compilations": [
+      "四时流转"
+    ],
     "events": [],
     "occasion": "【秋季】",
-    "match": "unique_title"
+    "match": "unique_title",
+    "video": "https://www.bilibili.com/video/av542413461",
+    "composers": [
+      "山川恵津子"
+    ],
+    "vocalists": [
+      "タイナカサチ"
+    ],
+    "lyricists": [
+      "Juno"
+    ]
   },
   {
     "title": "Stay Gold",
@@ -305,11 +649,26 @@
     ],
     "group": false,
     "open_list": false,
+    "page": "Stay Gold",
+    "date": "2020-10-21",
+    "credits": [
+      "Adam Gubman"
+    ],
+    "subtitles": [
+      "永怀赤忱"
+    ],
+    "compilations": [
+      "WANDERING BEATS"
+    ],
     "events": [
       "玛莉娅·临光"
     ],
     "occasion": "",
-    "match": "unique_title"
+    "match": "unique_title",
+    "video": "https://www.bilibili.com/video/av244885306",
+    "composers": [
+      "亚当·古布曼（Adam Gubman）"
+    ]
   },
   {
     "title": "CONFRONT",
@@ -319,11 +678,26 @@
     ],
     "group": false,
     "open_list": false,
+    "page": "CONFRONT",
+    "date": "2020-11-01",
+    "credits": [
+      "David Westbom"
+    ],
+    "subtitles": [
+      "对峙"
+    ],
+    "compilations": [
+      "DRIFTING POEMS"
+    ],
     "events": [
       "2020「感谢庆典」"
     ],
     "occasion": "",
-    "match": "unique_title"
+    "match": "unique_title",
+    "video": "https://www.bilibili.com/video/av627748090",
+    "composers": [
+      "大卫·韦斯特邦（David Westbom）"
+    ]
   },
   {
     "title": "Lullabye",
@@ -334,11 +708,24 @@
     ],
     "group": false,
     "open_list": false,
+    "page": "Lullabye",
+    "date": "2020-11-02",
+    "credits": [
+      "Obadiah Brown-Beach",
+      "Úyanga Bold"
+    ],
+    "subtitles": [
+      "沉眠曲"
+    ],
+    "compilations": [
+      "DRIFTING POEMS"
+    ],
     "events": [
       "2020「感谢庆典」"
     ],
     "occasion": "",
-    "match": "unique_title"
+    "match": "unique_title",
+    "video": "https://www.bilibili.com/video/av627669691"
   },
   {
     "title": "LITHOS",
@@ -348,11 +735,26 @@
     ],
     "group": false,
     "open_list": false,
+    "page": "LITHOS",
+    "date": "2020-11-03",
+    "credits": [
+      "Steven Grove"
+    ],
+    "subtitles": [
+      "山岩"
+    ],
+    "compilations": [
+      "DRIFTING POEMS"
+    ],
     "events": [
       "2020「感谢庆典」"
     ],
     "occasion": "",
-    "match": "unique_title"
+    "match": "unique_title",
+    "video": "https://www.bilibili.com/video/av245177252",
+    "composers": [
+      "史蒂文·格罗夫（Steven Grove）"
+    ]
   },
   {
     "title": "Tipsy",
@@ -362,11 +764,26 @@
     ],
     "group": false,
     "open_list": false,
+    "page": "Tipsy",
+    "date": "2020-12-17",
+    "credits": [
+      "Adam Gubman"
+    ],
+    "subtitles": [
+      "微醺"
+    ],
+    "compilations": [
+      "DRIFTING POEMS"
+    ],
     "events": [
       "孤岛风云"
     ],
     "occasion": "",
-    "match": "unique_title"
+    "match": "unique_title",
+    "video": "https://www.bilibili.com/video/av755684203",
+    "composers": [
+      "亚当·古布曼（Adam Gubman）"
+    ]
   },
   {
     "title": "Rock the Night Away",
@@ -379,9 +796,21 @@
     ],
     "group": false,
     "open_list": false,
+    "page": "Rock the Night Away",
+    "date": "2020-12-24",
+    "credits": [
+      "Steven Grove",
+      "Lauren Hart",
+      "Cristina Vee"
+    ],
+    "subtitles": [],
+    "compilations": [
+      "WANDERING BEATS"
+    ],
     "events": [],
     "occasion": "【圣诞节】",
-    "match": "unique_title"
+    "match": "unique_title",
+    "video": "https://www.bilibili.com/video/av885795383"
   },
   {
     "title": "Till the Bell Tolls",
@@ -391,11 +820,26 @@
     ],
     "group": false,
     "open_list": false,
+    "page": "Till the Bell Tolls",
+    "date": "2021-01-05",
+    "credits": [
+      "Sterling Maffe"
+    ],
+    "subtitles": [
+      "直到钟声敲响"
+    ],
+    "compilations": [
+      "DRIFTING POEMS"
+    ],
     "events": [
       "此地之外"
     ],
     "occasion": "",
-    "match": "unique_title"
+    "match": "unique_title",
+    "video": "https://www.bilibili.com/video/av798611005",
+    "composers": [
+      "塞壬唱片（Monster Siren Records）"
+    ]
   },
   {
     "title": "冬涤",
@@ -405,9 +849,27 @@
     ],
     "group": false,
     "open_list": false,
+    "page": "冬涤",
+    "date": "2021-01-08",
+    "credits": [
+      "Adam Gubman"
+    ],
+    "subtitles": [
+      "Winter Absolution"
+    ],
+    "compilations": [
+      "四时流转"
+    ],
     "events": [],
     "occasion": "【冬季】",
-    "match": "unique_title"
+    "match": "unique_title",
+    "video": "https://www.bilibili.com/video/av886070991",
+    "composers": [
+      "塞壬唱片（Monster Siren Records）"
+    ],
+    "lyricists": [
+      "塞壬唱片（Monster Siren Records）"
+    ]
   },
   {
     "title": "尽波澜",
@@ -418,11 +880,26 @@
     ],
     "group": false,
     "open_list": false,
+    "page": "尽波澜",
+    "date": "2021-02-05",
+    "credits": [
+      "Adam Gubman"
+    ],
+    "subtitles": [
+      "Till the Wave Ends"
+    ],
+    "compilations": [
+      "WANDERING BEATS"
+    ],
     "events": [
       "画中人"
     ],
     "occasion": "",
-    "match": "unique_title"
+    "match": "unique_title",
+    "video": "https://www.bilibili.com/video/av629105779",
+    "composers": [
+      "塞壬唱片（Monster Siren Records）"
+    ]
   },
   {
     "title": "更阑影",
@@ -432,11 +909,27 @@
     ],
     "group": false,
     "open_list": false,
+    "page": "更阑影",
+    "date": "2021-02-07",
+    "credits": [
+      "BaoUner"
+    ],
+    "subtitles": [
+      "Neon-lit Bustle"
+    ],
+    "compilations": [
+      "WANDERING BEATS"
+    ],
     "events": [
       "画中人"
     ],
     "occasion": "",
-    "match": "unique_title"
+    "match": "unique_title",
+    "video": "https://www.bilibili.com/video/av374069326",
+    "composers": [
+      "塞壬唱片（Monster Siren Records）",
+      "BaoUner"
+    ]
   },
   {
     "title": "观心",
@@ -446,11 +939,29 @@
     ],
     "group": false,
     "open_list": false,
+    "page": "观心",
+    "date": "2021-02-24",
+    "credits": [
+      "Matthew Carl Earl"
+    ],
+    "subtitles": [
+      "Self-observation"
+    ],
+    "compilations": [
+      "WANDERING BEATS"
+    ],
     "events": [
       "画中人"
     ],
     "occasion": "",
-    "match": "unique_title"
+    "match": "unique_title",
+    "video": "https://www.bilibili.com/video/av971773760",
+    "composers": [
+      "塞壬唱片（Monster Siren Records）"
+    ],
+    "lyricists": [
+      "塞壬唱片（Monster Siren Records）"
+    ]
   },
   {
     "title": "Daydaydream",
@@ -461,9 +972,27 @@
     ],
     "group": false,
     "open_list": false,
+    "page": "Daydaydream",
+    "date": "2021-03-16",
+    "credits": [
+      "THE EITHER"
+    ],
+    "subtitles": [
+      "白呀白日梦"
+    ],
+    "compilations": [
+      "WANDERING BEATS"
+    ],
     "events": [],
     "occasion": "",
-    "match": "unique_title"
+    "match": "unique_title",
+    "video": "https://www.bilibili.com/video/av714729303",
+    "composers": [
+      "宗立"
+    ],
+    "lyricists": [
+      "Lorelei"
+    ]
   },
   {
     "title": "Gearing Up",
@@ -473,11 +1002,26 @@
     ],
     "group": false,
     "open_list": false,
+    "page": "Gearing Up",
+    "date": "2021-04-15",
+    "credits": [
+      "Steven Grove"
+    ],
+    "subtitles": [
+      "整装待发"
+    ],
+    "compilations": [
+      "DRIFTING POEMS"
+    ],
     "events": [
       "遗尘漫步"
     ],
     "occasion": "",
-    "match": "unique_title"
+    "match": "unique_title",
+    "video": "https://www.bilibili.com/video/av972534131",
+    "composers": [
+      "Steven Grove"
+    ]
   },
   {
     "title": "Feels",
@@ -485,11 +1029,29 @@
     "mv_cast": [],
     "group": false,
     "open_list": false,
+    "page": "Feels",
+    "date": "2021-04-26",
+    "credits": [
+      "Low Roar"
+    ],
+    "subtitles": [
+      "Fade Away"
+    ],
+    "compilations": [
+      "DRIFTING POEMS"
+    ],
     "events": [
       "覆潮之下"
     ],
     "occasion": "",
-    "match": "unique_title"
+    "match": "unique_title",
+    "video": "https://www.bilibili.com/video/av587781961",
+    "composers": [
+      "Low Roar"
+    ],
+    "lyricists": [
+      "Ryan Karazija"
+    ]
   },
   {
     "title": "Voices",
@@ -501,11 +1063,26 @@
     ],
     "group": false,
     "open_list": false,
+    "page": "Voices",
+    "date": "2021-05-01",
+    "credits": [
+      "Steven Grove"
+    ],
+    "subtitles": [
+      "低唤"
+    ],
+    "compilations": [
+      "DRIFTING POEMS"
+    ],
     "events": [
       "覆潮之下"
     ],
     "occasion": "",
-    "match": "unique_title"
+    "match": "unique_title",
+    "video": "https://www.bilibili.com/video/av930288460",
+    "composers": [
+      "Steven Grove"
+    ]
   },
   {
     "title": "Immutable",
@@ -515,11 +1092,29 @@
     ],
     "group": false,
     "open_list": false,
+    "page": "Immutable",
+    "date": "2021-05-02",
+    "credits": [
+      "Melissa Kaplan"
+    ],
+    "subtitles": [
+      "一往如初"
+    ],
+    "compilations": [
+      "DRIFTING POEMS"
+    ],
     "events": [
       "覆潮之下"
     ],
     "occasion": "",
-    "match": "unique_title"
+    "match": "unique_title",
+    "video": "https://www.bilibili.com/video/av545317147",
+    "composers": [
+      "Robert Wolf"
+    ],
+    "lyricists": [
+      "Melissa R. Kaplan"
+    ]
   },
   {
     "title": "Real Me",
@@ -529,11 +1124,24 @@
     ],
     "group": false,
     "open_list": false,
+    "page": "Real Me",
+    "date": "2021-06-01",
+    "credits": [
+      "Obadiah Brown-Beach"
+    ],
+    "subtitles": [
+      "真我"
+    ],
+    "compilations": [],
     "events": [
       "灯火序曲"
     ],
     "occasion": "",
-    "match": "unique_title"
+    "match": "unique_title",
+    "video": "https://www.bilibili.com/video/av460868581",
+    "composers": [
+      "Obadiah Brown-Beach"
+    ]
   },
   {
     "title": "ManiFesto:",
@@ -547,11 +1155,37 @@
     ],
     "group": false,
     "open_list": false,
+    "page": "ManiFesto:",
+    "date": "2021-06-08",
+    "credits": [
+      "Mary Clare",
+      "Substantial",
+      "Gracie Van Brunt",
+      "Sarah Blandy",
+      "Dasloe"
+    ],
+    "subtitles": [
+      "宣告："
+    ],
+    "compilations": [
+      "ManiFesto:",
+      "音律联觉原声EP"
+    ],
     "events": [
       "音律联觉"
     ],
     "occasion": "",
-    "match": "alias_review"
+    "match": "alias_review",
+    "video": "https://www.bilibili.com/video/av673439903",
+    "composers": [
+      "David Westbom"
+    ],
+    "vocalists": [
+      "Mary Clare, Substantial, Gracie Van Brunt, Sarah Blandy, and Dasloe"
+    ],
+    "lyricists": [
+      "Mary Clare, Substantial, Gracie Van Brunt, Sarah Blandy, and Dasloe"
+    ]
   },
   {
     "title": "Keep the torch",
@@ -561,11 +1195,24 @@
     ],
     "group": false,
     "open_list": false,
+    "page": "Keep the torch",
+    "date": "2021-06-28",
+    "credits": [
+      "Melissa Kaplan"
+    ],
+    "subtitles": [
+      "引火"
+    ],
+    "compilations": [],
     "events": [
       "荷谟伊智境"
     ],
     "occasion": "",
-    "match": "unique_title"
+    "match": "unique_title",
+    "video": "https://www.bilibili.com/video/av631323042",
+    "composers": [
+      "Obadiah Brown-Beach"
+    ]
   },
   {
     "title": "Across the wind",
@@ -575,11 +1222,30 @@
     ],
     "group": false,
     "open_list": false,
+    "page": "Across the wind",
+    "date": "2021-08-03",
+    "credits": [
+      "Gracie Van Brunt"
+    ],
+    "subtitles": [
+      "乘风越夏"
+    ],
+    "compilations": [],
     "events": [
       "多索雷斯假日"
     ],
     "occasion": "",
-    "match": "unique_title"
+    "match": "unique_title",
+    "video": "https://www.bilibili.com/video/av207002112",
+    "composers": [
+      "Erik Castro"
+    ],
+    "vocalists": [
+      "Gracie Van Brunt"
+    ],
+    "lyricists": [
+      "Gracie Van Brunt"
+    ]
   },
   {
     "title": "Y1K",
@@ -589,11 +1255,24 @@
     ],
     "group": false,
     "open_list": false,
+    "page": "Y1K",
+    "date": "2021-08-04",
+    "credits": [
+      "Adam Gubman"
+    ],
+    "subtitles": [
+      "纪元"
+    ],
+    "compilations": [],
     "events": [
       "多索雷斯假日"
     ],
     "occasion": "",
-    "match": "unique_title"
+    "match": "unique_title",
+    "video": "https://www.bilibili.com/video/av547067743",
+    "composers": [
+      "Adam Gubman"
+    ]
   },
   {
     "title": "Towards Her Light",
@@ -603,11 +1282,30 @@
     ],
     "group": false,
     "open_list": false,
+    "page": "Towards Her Light",
+    "date": "2021-09-17",
+    "credits": [
+      "Hannah Crowley"
+    ],
+    "subtitles": [
+      "向汝荣光"
+    ],
+    "compilations": [],
     "events": [
       "风暴瞭望"
     ],
     "occasion": "",
-    "match": "unique_title"
+    "match": "unique_title",
+    "video": "https://www.bilibili.com/video/av590513531",
+    "composers": [
+      "Adam Gubman"
+    ],
+    "vocalists": [
+      "Hannah Crowley"
+    ],
+    "lyricists": [
+      "Adam Gubman"
+    ]
   },
   {
     "title": "Bridge to the Dawn",
@@ -617,11 +1315,21 @@
     ],
     "group": true,
     "open_list": false,
+    "page": "Bridge to the Dawn",
+    "date": "2021-10-15",
+    "credits": [
+      "Obadiah Brown-Beach"
+    ],
+    "subtitles": [
+      "咫尺黎明"
+    ],
+    "compilations": [],
     "events": [
       "红松林"
     ],
     "occasion": "",
-    "match": "unique_title"
+    "match": "unique_title",
+    "video": "https://www.bilibili.com/video/av933541574"
   },
   {
     "title": "Radiant",
@@ -631,11 +1339,27 @@
     ],
     "group": false,
     "open_list": false,
+    "page": "Radiant",
+    "date": "2021-11-01",
+    "credits": [
+      "Mary Clare"
+    ],
+    "subtitles": [
+      "耀光"
+    ],
+    "compilations": [],
     "events": [
       "长夜临光"
     ],
     "occasion": "",
-    "match": "unique_title"
+    "match": "unique_title",
+    "video": "https://www.bilibili.com/video/av676420656",
+    "composers": [
+      "Erik Castro"
+    ],
+    "lyricists": [
+      "Mary Clare"
+    ]
   },
   {
     "title": "Field in the Light",
@@ -648,11 +1372,24 @@
     ],
     "group": false,
     "open_list": false,
+    "page": "Field in the Light",
+    "date": "2021-11-02",
+    "credits": [
+      "Obadiah Brown-Beach"
+    ],
+    "subtitles": [
+      "沐光之处"
+    ],
+    "compilations": [],
     "events": [
       "长夜临光"
     ],
     "occasion": "",
-    "match": "unique_title"
+    "match": "unique_title",
+    "video": "https://www.bilibili.com/video/av208879382",
+    "composers": [
+      "Obadiah Brown-Beach"
+    ]
   },
   {
     "title": "Heal the World",
@@ -662,11 +1399,30 @@
     ],
     "group": false,
     "open_list": false,
+    "page": "Heal the World",
+    "date": "2021-12-21",
+    "credits": [
+      "Sarah Àlainn"
+    ],
+    "subtitles": [
+      "治愈大地"
+    ],
+    "compilations": [],
     "events": [
       "风雪过境"
     ],
     "occasion": "",
-    "match": "unique_title"
+    "match": "unique_title",
+    "video": "https://www.bilibili.com/video/av634932477",
+    "composers": [
+      "Kevin Penkin"
+    ],
+    "vocalists": [
+      "Sarah Alainn"
+    ],
+    "lyricists": [
+      "Kevin Penkin"
+    ]
   },
   {
     "title": "Melting White",
@@ -677,9 +1433,28 @@
     ],
     "group": false,
     "open_list": true,
+    "page": "Melting White",
+    "date": "2021-12-24",
+    "credits": [
+      "Cubes Collective"
+    ],
+    "subtitles": [
+      "融白"
+    ],
+    "compilations": [],
     "events": [],
     "occasion": "【圣诞节】",
-    "match": "unique_title"
+    "match": "unique_title",
+    "video": "https://www.bilibili.com/video/av210049563",
+    "composers": [
+      "CUBE 000"
+    ],
+    "vocalists": [
+      "CUBE 222"
+    ],
+    "lyricists": [
+      "CUBE 707"
+    ]
   },
   {
     "title": "Silver Lining",
@@ -689,9 +1464,28 @@
     ],
     "group": false,
     "open_list": false,
+    "page": "Silver Lining",
+    "date": "2022-01-03",
+    "credits": [
+      "Abdiel Gonzales"
+    ],
+    "subtitles": [
+      "一线希望"
+    ],
+    "compilations": [],
     "events": [],
     "occasion": "",
-    "match": "unique_title"
+    "match": "unique_title",
+    "video": "https://www.bilibili.com/video/av295342674",
+    "composers": [
+      "Adam Gubman"
+    ],
+    "vocalists": [
+      "Abdiel Gonzales"
+    ],
+    "lyricists": [
+      "Adam Gubman"
+    ]
   },
   {
     "title": "醉飞尘",
@@ -701,11 +1495,24 @@
     ],
     "group": false,
     "open_list": false,
+    "page": "醉飞尘",
+    "date": "2022-01-25",
+    "credits": [
+      "Adam Gubman"
+    ],
+    "subtitles": [
+      "Revel in the Real"
+    ],
+    "compilations": [],
     "events": [
       "将进酒"
     ],
     "occasion": "",
-    "match": "unique_title"
+    "match": "unique_title",
+    "video": "https://www.bilibili.com/video/av850990776",
+    "composers": [
+      "Adam Gubman"
+    ]
   },
   {
     "title": "却阑珊",
@@ -715,11 +1522,24 @@
     ],
     "group": false,
     "open_list": false,
+    "page": "却阑珊",
+    "date": "2022-01-26",
+    "credits": [
+      "Adam Gubman"
+    ],
+    "subtitles": [
+      "And Yet It Wanes"
+    ],
+    "compilations": [],
     "events": [
       "将进酒"
     ],
     "occasion": "",
-    "match": "unique_title"
+    "match": "unique_title",
+    "video": "https://www.bilibili.com/video/av935876888",
+    "composers": [
+      "Adam Gubman"
+    ]
   },
   {
     "title": "随意随意呀",
@@ -731,9 +1551,25 @@
     ],
     "group": false,
     "open_list": false,
+    "page": "随意随意呀",
+    "date": "2022-02-01",
+    "credits": [
+      "THE EITHER"
+    ],
+    "subtitles": [
+      "Random Randomly"
+    ],
+    "compilations": [],
     "events": [],
     "occasion": "【春节】",
-    "match": "unique_title"
+    "match": "unique_title",
+    "video": "https://www.bilibili.com/video/av678531669",
+    "composers": [
+      "Zongli （宗立）"
+    ],
+    "lyricists": [
+      "Lorelei （洛蕾）"
+    ]
   },
   {
     "title": "Spark for Dream",
@@ -743,11 +1579,21 @@
     ],
     "group": false,
     "open_list": false,
+    "page": "Spark for Dream",
+    "date": "2022-02-15",
+    "credits": [
+      "Cristina Vee"
+    ],
+    "subtitles": [
+      "梦想的火星"
+    ],
+    "compilations": [],
     "events": [
       "阴云火花"
     ],
     "occasion": "",
-    "match": "unique_title"
+    "match": "unique_title",
+    "video": "https://www.bilibili.com/video/av211564257"
   },
   {
     "title": "Прощание",
@@ -757,9 +1603,19 @@
     ],
     "group": false,
     "open_list": false,
+    "page": "Прощание",
+    "date": "2022-02-22",
+    "credits": [
+      "James Hayden"
+    ],
+    "subtitles": [
+      "告别"
+    ],
+    "compilations": [],
     "events": [],
     "occasion": "",
-    "match": "unique_title"
+    "match": "unique_title",
+    "video": "https://www.bilibili.com/video/av509245435"
   },
   {
     "title": "Eternal Flame",
@@ -769,11 +1625,21 @@
     ],
     "group": false,
     "open_list": false,
+    "page": "Eternal Flame",
+    "date": "2022-03-15",
+    "credits": [
+      "Forts"
+    ],
+    "subtitles": [
+      "永燃烈火"
+    ],
+    "compilations": [],
     "events": [
       "吾导先路"
     ],
     "occasion": "",
-    "match": "unique_title"
+    "match": "unique_title",
+    "video": "https://www.bilibili.com/video/av467276054"
   },
   {
     "title": "March On!",
@@ -783,11 +1649,21 @@
     ],
     "group": false,
     "open_list": false,
+    "page": "March On!",
+    "date": "2022-04-14",
+    "credits": [
+      "Laura Intravia"
+    ],
+    "subtitles": [
+      "前进！"
+    ],
+    "compilations": [],
     "events": [
       "破碎日冕"
     ],
     "occasion": "",
-    "match": "unique_title"
+    "match": "unique_title",
+    "video": "https://www.bilibili.com/video/av468199405"
   },
   {
     "title": "A Grand Adventure",
@@ -798,9 +1674,22 @@
     ],
     "group": false,
     "open_list": false,
+    "page": "A Grand Adventure",
+    "date": "2022-04-20",
+    "credits": [
+      "Adam Gubman"
+    ],
+    "subtitles": [
+      "一次伟大冒险"
+    ],
+    "compilations": [],
     "events": [],
     "occasion": "【时代系列】",
-    "match": "unique_title"
+    "match": "unique_title",
+    "video": "https://www.bilibili.com/video/av425819823",
+    "composers": [
+      "Adam Gubman"
+    ]
   },
   {
     "title": "Awaken",
@@ -810,11 +1699,21 @@
     ],
     "group": false,
     "open_list": false,
+    "page": "Awaken",
+    "date": "2022-05-01",
+    "credits": [
+      "Holly Sedillos"
+    ],
+    "subtitles": [
+      "苏醒"
+    ],
+    "compilations": [],
     "events": [
       "愚人号"
     ],
     "occasion": "",
-    "match": "unique_title"
+    "match": "unique_title",
+    "video": "https://www.bilibili.com/video/av896151516"
   },
   {
     "title": "Rapier",
@@ -824,11 +1723,24 @@
     ],
     "group": false,
     "open_list": false,
+    "page": "Rapier",
+    "date": "2022-05-02",
+    "credits": [
+      "Robert Wolf"
+    ],
+    "subtitles": [
+      "迅敏之刃"
+    ],
+    "compilations": [],
     "events": [
       "愚人号"
     ],
     "occasion": "",
-    "match": "unique_title"
+    "match": "unique_title",
+    "video": "https://www.bilibili.com/video/av641245003",
+    "composers": [
+      "Robert Wolf"
+    ]
   },
   {
     "title": "Bluish Light",
@@ -838,11 +1750,21 @@
     ],
     "group": false,
     "open_list": false,
+    "page": "Bluish Light",
+    "date": "2022-05-03",
+    "credits": [
+      "陈雪燃"
+    ],
+    "subtitles": [
+      "薄蓝微光"
+    ],
+    "compilations": [],
     "events": [
       "愚人号"
     ],
     "occasion": "",
-    "match": "unique_title"
+    "match": "unique_title",
+    "video": "https://www.bilibili.com/video/av256219250"
   },
   {
     "title": "Your Star",
@@ -854,9 +1776,23 @@
     ],
     "group": false,
     "open_list": false,
+    "page": "Your Star",
+    "date": "2022-06-08",
+    "credits": [
+      "DJ OKAWARI",
+      "Stephanie"
+    ],
+    "subtitles": [
+      "星彩"
+    ],
+    "compilations": [],
     "events": [],
     "occasion": "【高考应援曲】",
-    "match": "unique_title"
+    "match": "unique_title",
+    "video": "https://www.bilibili.com/video/av854856395",
+    "vocalists": [
+      "Stephanie"
+    ]
   },
   {
     "title": "Ständchen",
@@ -866,11 +1802,30 @@
     ],
     "group": false,
     "open_list": false,
+    "page": "Ständchen",
+    "date": "2022-06-09",
+    "credits": [
+      "Airton Santos Araujo"
+    ],
+    "subtitles": [
+      "夜曲"
+    ],
+    "compilations": [],
     "events": [
       "尘影余音"
     ],
     "occasion": "",
-    "match": "unique_title"
+    "match": "unique_title",
+    "video": "https://www.bilibili.com/video/av812293555",
+    "composers": [
+      "Robert Wolf"
+    ],
+    "vocalists": [
+      "Airton Santos Araujo"
+    ],
+    "lyricists": [
+      "David Lin"
+    ]
   },
   {
     "title": "行文之韵",
@@ -881,11 +1836,24 @@
     ],
     "group": false,
     "open_list": false,
+    "page": "行文之韵",
+    "date": "2022-06-16",
+    "credits": [
+      "Adam Gubman"
+    ],
+    "subtitles": [
+      "Rhythm in Literature"
+    ],
+    "compilations": [],
     "events": [
       "傀影与猩红孤钻"
     ],
     "occasion": "",
-    "match": "unique_title"
+    "match": "unique_title",
+    "video": "https://www.bilibili.com/video/av770072905",
+    "composers": [
+      "Adam Gubman"
+    ]
   },
   {
     "title": "Magic Theorem",
@@ -895,11 +1863,27 @@
     ],
     "group": false,
     "open_list": false,
+    "page": "Magic Theorem",
+    "date": "2022-07-05",
+    "credits": [
+      "Sarah Kang"
+    ],
+    "subtitles": [
+      "魔法定理"
+    ],
+    "compilations": [],
     "events": [
       "绿野幻梦"
     ],
     "occasion": "",
-    "match": "unique_title"
+    "match": "unique_title",
+    "video": "https://www.bilibili.com/video/av685509709",
+    "composers": [
+      "Adam Gubman"
+    ],
+    "lyricists": [
+      "Adam Gubman"
+    ]
   },
   {
     "title": "A Long Vacation",
@@ -911,9 +1895,25 @@
     ],
     "group": false,
     "open_list": false,
+    "page": "A Long Vacation",
+    "date": "2022-07-09",
+    "credits": [
+      "Caity Gyorgy"
+    ],
+    "subtitles": [
+      "一段悠然长假"
+    ],
+    "compilations": [],
     "events": [],
     "occasion": "【时代系列】",
-    "match": "unique_title"
+    "match": "unique_title",
+    "video": "https://www.bilibili.com/video/av300742760",
+    "composers": [
+      "Adam Gubman"
+    ],
+    "lyricists": [
+      "Adam Gubman"
+    ]
   },
   {
     "title": "All hail Savior!",
@@ -923,11 +1923,27 @@
     ],
     "group": false,
     "open_list": false,
+    "page": "All hail Savior!",
+    "date": "2022-08-11",
+    "credits": [
+      "Adrienne Cowan"
+    ],
+    "subtitles": [
+      "致敬先驱！"
+    ],
+    "compilations": [],
     "events": [
       "理想城：长夏狂欢季"
     ],
     "occasion": "",
-    "match": "unique_title"
+    "match": "unique_title",
+    "video": "https://www.bilibili.com/video/av771854999",
+    "composers": [
+      "Obadiah Brown-Beach"
+    ],
+    "lyricists": [
+      "Obadiah Brown-Beach"
+    ]
   },
   {
     "title": "Undertopia",
@@ -937,11 +1953,27 @@
     ],
     "group": false,
     "open_list": false,
+    "page": "Undertopia",
+    "date": "2022-08-12",
+    "credits": [
+      "Moonlist"
+    ],
+    "subtitles": [
+      "地下桃源"
+    ],
+    "compilations": [],
     "events": [
       "理想城：长夏狂欢季"
     ],
     "occasion": "",
-    "match": "unique_title"
+    "match": "unique_title",
+    "video": "https://www.bilibili.com/video/av216941591",
+    "composers": [
+      "Adam Gubman"
+    ],
+    "lyricists": [
+      "Adam Gubman"
+    ]
   },
   {
     "title": "Ensheath",
@@ -951,11 +1983,25 @@
     ],
     "group": false,
     "open_list": false,
+    "page": "Ensheath",
+    "date": "2022-09-08",
+    "credits": [
+      "Obadiah Brown-Beach"
+    ],
+    "subtitles": [],
+    "compilations": [],
     "events": [
       "日暮寻路"
     ],
     "occasion": "",
-    "match": "unique_title"
+    "match": "unique_title",
+    "video": "https://www.bilibili.com/video/av260262601",
+    "composers": [
+      "Robert Wolf"
+    ],
+    "lyricists": [
+      "David Lin"
+    ]
   },
   {
     "title": "A Sweet Rendez-vous",
@@ -967,9 +2013,23 @@
     ],
     "group": false,
     "open_list": false,
+    "page": "A Sweet Rendez-vous",
+    "date": "2022-10-05",
+    "credits": [
+      "ADÀI宋黛霆"
+    ],
+    "subtitles": [],
+    "compilations": [],
     "events": [],
     "occasion": "【时代系列】",
-    "match": "unique_title"
+    "match": "unique_title",
+    "video": "https://www.bilibili.com/video/av561138442",
+    "composers": [
+      "Obadiah Brown-Beach"
+    ],
+    "lyricists": [
+      "David Lin"
+    ]
   },
   {
     "title": "Stainless Heart",
@@ -979,11 +2039,25 @@
     ],
     "group": false,
     "open_list": false,
+    "page": "Stainless Heart",
+    "date": "2022-10-11",
+    "credits": [
+      "Alan Day"
+    ],
+    "subtitles": [],
+    "compilations": [],
     "events": [
       "淬火尘霾"
     ],
     "occasion": "",
-    "match": "unique_title"
+    "match": "unique_title",
+    "video": "https://www.bilibili.com/video/av473920678",
+    "composers": [
+      "Obadiah Brown-Beach"
+    ],
+    "lyricists": [
+      "Alan Day"
+    ]
   },
   {
     "title": "Rekindle",
@@ -993,11 +2067,22 @@
     ],
     "group": false,
     "open_list": false,
+    "page": "Rekindle",
+    "date": "2022-10-12",
+    "credits": [
+      "Úyanga Bold"
+    ],
+    "subtitles": [],
+    "compilations": [],
     "events": [
       "淬火尘霾"
     ],
     "occasion": "",
-    "match": "unique_title"
+    "match": "unique_title",
+    "video": "https://www.bilibili.com/video/av303937719",
+    "composers": [
+      "Erik Castro"
+    ]
   },
   {
     "title": "Thorns In You",
@@ -1009,11 +2094,25 @@
     ],
     "group": false,
     "open_list": false,
+    "page": "Thorns In You",
+    "date": "2022-11-01",
+    "credits": [
+      "Aretha Scruggs"
+    ],
+    "subtitles": [],
+    "compilations": [],
     "events": [
       "叙拉古人"
     ],
     "occasion": "",
-    "match": "unique_title"
+    "match": "unique_title",
+    "video": "https://www.bilibili.com/video/av389705997",
+    "composers": [
+      "Adam Gubman"
+    ],
+    "lyricists": [
+      "Adam Gubman"
+    ]
   },
   {
     "title": "Sentenced",
@@ -1023,11 +2122,25 @@
     ],
     "group": false,
     "open_list": false,
+    "page": "Sentenced",
+    "date": "2022-11-02",
+    "credits": [
+      "Allie Armstrong"
+    ],
+    "subtitles": [],
+    "compilations": [],
     "events": [
       "叙拉古人"
     ],
     "occasion": "",
-    "match": "unique_title"
+    "match": "unique_title",
+    "video": "https://www.bilibili.com/video/av559689338",
+    "composers": [
+      "Obadiah Brown-Beach"
+    ],
+    "lyricists": [
+      "David Lin"
+    ]
   },
   {
     "title": "Go My Way",
@@ -1037,11 +2150,25 @@
     ],
     "group": false,
     "open_list": false,
+    "page": "Go My Way",
+    "date": "2022-11-03",
+    "credits": [
+      "Mason Lieberman"
+    ],
+    "subtitles": [],
+    "compilations": [],
     "events": [
       "叙拉古人"
     ],
     "occasion": "",
-    "match": "unique_title"
+    "match": "unique_title",
+    "video": "https://www.bilibili.com/video/av389667899",
+    "composers": [
+      "Adam Gubman"
+    ],
+    "lyricists": [
+      "Adam Gubman"
+    ]
   },
   {
     "title": "Flame Shadow",
@@ -1051,11 +2178,25 @@
     ],
     "group": false,
     "open_list": false,
+    "page": "Flame Shadow",
+    "date": "2022-12-15",
+    "credits": [
+      "Laura Intravia"
+    ],
+    "subtitles": [],
+    "compilations": [],
     "events": [
       "照我以火"
     ],
     "occasion": "",
-    "match": "unique_title"
+    "match": "unique_title",
+    "video": "https://www.bilibili.com/video/av563801662",
+    "composers": [
+      "Matthew Carl Earl"
+    ],
+    "lyricists": [
+      "David Lin"
+    ]
   },
   {
     "title": "Snowy Night",
@@ -1068,9 +2209,24 @@
     ],
     "group": false,
     "open_list": false,
+    "page": "Snowy Night",
+    "date": "2022-12-24",
+    "credits": [
+      "Riley Costello"
+    ],
+    "subtitles": [],
+    "compilations": [],
     "events": [],
     "occasion": "【圣诞节】",
-    "match": "unique_title"
+    "match": "unique_title",
+    "video": "https://www.bilibili.com/video/av946692967",
+    "composers": [
+      "Adam Gubman",
+      "Peter Reid Jones"
+    ],
+    "lyricists": [
+      "Adam Gubman"
+    ]
   },
   {
     "title": "A Cold Call",
@@ -1082,9 +2238,23 @@
     ],
     "group": false,
     "open_list": false,
+    "page": "A Cold Call",
+    "date": "2022-12-30",
+    "credits": [
+      "Airton Santos Araujo"
+    ],
+    "subtitles": [],
+    "compilations": [],
     "events": [],
     "occasion": "【时代系列】",
-    "match": "unique_title"
+    "match": "unique_title",
+    "video": "https://www.bilibili.com/video/av819415927",
+    "composers": [
+      "Erik Castro"
+    ],
+    "lyricists": [
+      "David Lin"
+    ]
   },
   {
     "title": "定风波",
@@ -1094,11 +2264,24 @@
     ],
     "group": false,
     "open_list": false,
+    "page": "定风波",
+    "date": "2023-01-17",
+    "credits": [
+      "Adam Gubman"
+    ],
+    "subtitles": [
+      "Where Tidings Sweep"
+    ],
+    "compilations": [],
     "events": [
       "登临意"
     ],
     "occasion": "",
-    "match": "unique_title"
+    "match": "unique_title",
+    "video": "https://www.bilibili.com/video/av350495212",
+    "composers": [
+      "Adam Gubman"
+    ]
   },
   {
     "title": "近尘烟",
@@ -1108,11 +2291,24 @@
     ],
     "group": false,
     "open_list": false,
+    "page": "近尘烟",
+    "date": "2023-01-18",
+    "credits": [
+      "Erik Castro"
+    ],
+    "subtitles": [
+      "Unto the Dust"
+    ],
+    "compilations": [],
     "events": [
       "登临意"
     ],
     "occasion": "",
-    "match": "unique_title"
+    "match": "unique_title",
+    "video": "https://www.bilibili.com/video/av350375004",
+    "composers": [
+      "Erik Castro"
+    ]
   },
   {
     "title": "兔兔在哪里？",
@@ -1122,9 +2318,25 @@
     ],
     "group": true,
     "open_list": false,
+    "page": "兔兔在哪里？",
+    "date": "2023-01-22",
+    "credits": [
+      "THE EITHER"
+    ],
+    "subtitles": [
+      "Where the Rabbit Goes"
+    ],
+    "compilations": [],
     "events": [],
     "occasion": "【春节】",
-    "match": "unique_title"
+    "match": "unique_title",
+    "video": "https://www.bilibili.com/video/av350722913",
+    "composers": [
+      "宗立"
+    ],
+    "lyricists": [
+      "宗立"
+    ]
   },
   {
     "title": "春岚",
@@ -1134,11 +2346,24 @@
     ],
     "group": false,
     "open_list": false,
+    "page": "春岚",
+    "date": "2023-02-14",
+    "credits": [
+      "Obadiah Brown-Beach"
+    ],
+    "subtitles": [
+      "High Mists of Spring"
+    ],
+    "compilations": [],
     "events": [
       "春分"
     ],
     "occasion": "",
-    "match": "unique_title"
+    "match": "unique_title",
+    "video": "https://www.bilibili.com/video/av566799787",
+    "composers": [
+      "Obadiah Brown-Beach"
+    ]
   },
   {
     "title": "Squad Unknown",
@@ -1148,11 +2373,22 @@
     ],
     "group": false,
     "open_list": false,
+    "page": "Squad Unknown",
+    "date": "2023-04-06",
+    "credits": [
+      "Carmela"
+    ],
+    "subtitles": [],
+    "compilations": [],
     "events": [
       "惊霆无声"
     ],
     "occasion": "",
-    "match": "unique_title"
+    "match": "unique_title",
+    "video": "https://www.bilibili.com/video/av227058618",
+    "composers": [
+      "Adam Gubman"
+    ]
   },
   {
     "title": "Endospore",
@@ -1162,11 +2398,22 @@
     ],
     "group": false,
     "open_list": false,
+    "page": "Endospore",
+    "date": "2023-04-16",
+    "credits": [
+      "Gareth Coker"
+    ],
+    "subtitles": [],
+    "compilations": [],
     "events": [
       "水月与深蓝之树"
     ],
     "occasion": "",
-    "match": "unique_title"
+    "match": "unique_title",
+    "video": "https://www.bilibili.com/video/av485021262",
+    "composers": [
+      "Gareth Coker"
+    ]
   },
   {
     "title": "Morning Dew",
@@ -1176,11 +2423,25 @@
     ],
     "group": false,
     "open_list": false,
+    "page": "Morning Dew",
+    "date": "2023-05-01",
+    "credits": [
+      "Adam Gubman"
+    ],
+    "subtitles": [],
+    "compilations": [],
     "events": [
       "孤星"
     ],
     "occasion": "",
-    "match": "unique_title"
+    "match": "unique_title",
+    "video": "https://www.bilibili.com/video/av355722344",
+    "composers": [
+      "Adam Gubman"
+    ],
+    "lyricists": [
+      "Adam Gubman"
+    ]
   },
   {
     "title": "Dormant Craving",
@@ -1190,11 +2451,25 @@
     ],
     "group": false,
     "open_list": false,
+    "page": "Dormant Craving",
+    "date": "2023-05-02",
+    "credits": [
+      "Erik Castro"
+    ],
+    "subtitles": [],
+    "compilations": [],
     "events": [
       "孤星"
     ],
     "occasion": "",
-    "match": "unique_title"
+    "match": "unique_title",
+    "video": "https://www.bilibili.com/video/av783228646",
+    "composers": [
+      "Erik Castro"
+    ],
+    "lyricists": [
+      "David Lin"
+    ]
   },
   {
     "title": "The cure",
@@ -1204,11 +2479,25 @@
     ],
     "group": false,
     "open_list": false,
+    "page": "The cure",
+    "date": "2023-05-03",
+    "credits": [
+      "Obadiah Brown-Beach"
+    ],
+    "subtitles": [],
+    "compilations": [],
     "events": [
       "孤星"
     ],
     "occasion": "",
-    "match": "unique_title"
+    "match": "unique_title",
+    "video": "https://www.bilibili.com/video/av443215933",
+    "composers": [
+      "Obadiah Brown-Beach"
+    ],
+    "lyricists": [
+      "Obadiah Brown-Beach"
+    ]
   },
   {
     "title": "Stained",
@@ -1218,11 +2507,26 @@
     ],
     "group": false,
     "open_list": false,
+    "page": "Stained",
+    "date": "2023-06-08",
+    "credits": [
+      "David Lin",
+      "Erik Castro"
+    ],
+    "subtitles": [],
+    "compilations": [],
     "events": [
       "空想花庭"
     ],
     "occasion": "",
-    "match": "unique_title"
+    "match": "unique_title",
+    "video": "https://www.bilibili.com/video/av272024223",
+    "composers": [
+      "David Lin"
+    ],
+    "lyricists": [
+      "David Lin"
+    ]
   },
   {
     "title": "Before Summer",
@@ -1234,9 +2538,23 @@
     ],
     "group": false,
     "open_list": false,
+    "page": "Before Summer",
+    "date": "2023-06-08",
+    "credits": [
+      "Adam Gubman"
+    ],
+    "subtitles": [],
+    "compilations": [],
     "events": [],
     "occasion": "【高考应援曲】",
-    "match": "unique_title"
+    "match": "unique_title",
+    "video": "https://www.bilibili.com/video/av827088226",
+    "composers": [
+      "Adam Gubman"
+    ],
+    "lyricists": [
+      "Adam Gubman"
+    ]
   },
   {
     "title": "Before & After",
@@ -1248,9 +2566,24 @@
     ],
     "group": false,
     "open_list": false,
+    "page": "Before & After",
+    "date": "2023-06-28",
+    "credits": [
+      "David Lin",
+      "Erik Castro"
+    ],
+    "subtitles": [],
+    "compilations": [],
     "events": [],
     "occasion": "【未竟之旅系列】",
-    "match": "unique_title"
+    "match": "unique_title",
+    "video": "https://www.bilibili.com/video/av272769414",
+    "composers": [
+      "David Lin"
+    ],
+    "lyricists": [
+      "David Lin"
+    ]
   },
   {
     "title": "Mortal Eye",
@@ -1260,11 +2593,25 @@
     ],
     "group": false,
     "open_list": false,
+    "page": "Mortal Eye",
+    "date": "2023-07-06",
+    "credits": [
+      "Adam Gubman"
+    ],
+    "subtitles": [],
+    "compilations": [],
     "events": [
       "眠于树影之中"
     ],
     "occasion": "",
-    "match": "unique_title"
+    "match": "unique_title",
+    "video": "https://www.bilibili.com/video/av573103721",
+    "composers": [
+      "Adam Gubman"
+    ],
+    "lyricists": [
+      "Adam Gubman"
+    ]
   },
   {
     "title": "Miss You",
@@ -1274,11 +2621,26 @@
     ],
     "group": false,
     "open_list": false,
+    "page": "Miss You",
+    "date": "2023-08-01",
+    "credits": [
+      "David Lin",
+      "Erik Castro"
+    ],
+    "subtitles": [],
+    "compilations": [],
     "events": [
       "火山旅梦"
     ],
     "occasion": "",
-    "match": "unique_title"
+    "match": "unique_title",
+    "video": "https://www.bilibili.com/video/av786737777",
+    "composers": [
+      "David Lin"
+    ],
+    "lyricists": [
+      "David Lin"
+    ]
   },
   {
     "title": "Missy",
@@ -1288,11 +2650,26 @@
     ],
     "group": false,
     "open_list": false,
+    "page": "Missy",
+    "date": "2023-08-02",
+    "credits": [
+      "吴奕妤",
+      "BaoUner"
+    ],
+    "subtitles": [],
+    "compilations": [],
     "events": [
       "火山旅梦"
     ],
     "occasion": "",
-    "match": "unique_title"
+    "match": "unique_title",
+    "video": "https://www.bilibili.com/video/av616726205",
+    "composers": [
+      "BaoUner"
+    ],
+    "lyricists": [
+      "吴奕妤"
+    ]
   },
   {
     "title": "Beautiful & Lovely",
@@ -1305,9 +2682,24 @@
     ],
     "group": false,
     "open_list": false,
+    "page": "Beautiful & Lovely",
+    "date": "2023-08-22",
+    "credits": [
+      "David Lin",
+      "Erik Castro"
+    ],
+    "subtitles": [],
+    "compilations": [],
     "events": [],
     "occasion": "【未竟之旅系列】",
-    "match": "unique_title"
+    "match": "unique_title",
+    "video": "https://www.bilibili.com/video/av915022670",
+    "composers": [
+      "David Lin"
+    ],
+    "lyricists": [
+      "David Lin"
+    ]
   },
   {
     "title": "Water Quench",
@@ -1317,11 +2709,26 @@
     ],
     "group": false,
     "open_list": false,
+    "page": "Water Quench",
+    "date": "2023-09-05",
+    "credits": [
+      "David Lin",
+      "Erik Castro"
+    ],
+    "subtitles": [],
+    "compilations": [],
     "events": [
       "不义之财"
     ],
     "occasion": "",
-    "match": "unique_title"
+    "match": "unique_title",
+    "video": "https://www.bilibili.com/video/av320580354",
+    "composers": [
+      "David Lin"
+    ],
+    "lyricists": [
+      "David Lin"
+    ]
   },
   {
     "title": "Settle Into Ash",
@@ -1331,11 +2738,27 @@
     ],
     "group": false,
     "open_list": false,
+    "page": "Settle Into Ash",
+    "date": "2023-10-08",
+    "credits": [
+      "Adam Gubman",
+      "Telle Smith",
+      "Sage X Price"
+    ],
+    "subtitles": [],
+    "compilations": [],
     "events": [
       "恶兆湍流"
     ],
     "occasion": "",
-    "match": "unique_title"
+    "match": "unique_title",
+    "video": "https://www.bilibili.com/video/av406906300",
+    "composers": [
+      "Adam Gubman"
+    ],
+    "lyricists": [
+      "Adam Gubman"
+    ]
   },
   {
     "title": "Best Moments of...",
@@ -1348,9 +2771,25 @@
     ],
     "group": false,
     "open_list": false,
+    "page": "Best Moments of...",
+    "date": "2023-10-20",
+    "credits": [
+      "Obadiah Brown-Beach",
+      "David Lin",
+      "金小鱼"
+    ],
+    "subtitles": [],
+    "compilations": [],
     "events": [],
     "occasion": "【未竟之旅系列】",
-    "match": "unique_title"
+    "match": "unique_title",
+    "video": "https://www.bilibili.com/video/av277428371",
+    "composers": [
+      "Obadiah Brown-Beach"
+    ],
+    "lyricists": [
+      "David Lin"
+    ]
   },
   {
     "title": "Revealing",
@@ -1360,11 +2799,29 @@
     ],
     "group": false,
     "open_list": false,
+    "page": "Revealing",
+    "date": "2023-11-01",
+    "credits": [
+      "Sterling Maffe",
+      "Erik Castro",
+      "David Lin",
+      "ADÀI宋黛霆"
+    ],
+    "subtitles": [],
+    "compilations": [],
     "events": [
       "崔林特尔梅之金"
     ],
     "occasion": "",
-    "match": "unique_title"
+    "match": "unique_title",
+    "video": "https://www.bilibili.com/video/av917813659",
+    "composers": [
+      "Sterling Maffe",
+      "Erik Castro"
+    ],
+    "lyricists": [
+      "David Lin"
+    ]
   },
   {
     "title": "Illuminate",
@@ -1374,11 +2831,27 @@
     ],
     "group": false,
     "open_list": false,
+    "page": "Illuminate",
+    "date": "2023-11-03",
+    "credits": [
+      "Adam Gubman",
+      "Moana Avvenenti",
+      "Julie Elven"
+    ],
+    "subtitles": [],
+    "compilations": [],
     "events": [
       "崔林特尔梅之金"
     ],
     "occasion": "",
-    "match": "unique_title"
+    "match": "unique_title",
+    "video": "https://www.bilibili.com/video/av407933521",
+    "composers": [
+      "Adam Gubman"
+    ],
+    "lyricists": [
+      "Adam Gubman"
+    ]
   },
   {
     "title": "Lessing",
@@ -1388,11 +2861,25 @@
     ],
     "group": false,
     "open_list": false,
+    "page": "Lessing(EP)",
+    "date": "2023-11-04",
+    "credits": [
+      "Diels-Alder"
+    ],
+    "subtitles": [],
+    "compilations": [],
     "events": [
       "崔林特尔梅之金"
     ],
     "occasion": "",
-    "match": "unique_title"
+    "match": "unique_title",
+    "video": "https://www.bilibili.com/video/av790450863",
+    "composers": [
+      "段毅豪"
+    ],
+    "lyricists": [
+      "段毅豪"
+    ]
   },
   {
     "title": "Blade Catcher",
@@ -1402,11 +2889,25 @@
     ],
     "group": false,
     "open_list": false,
+    "page": "Blade Catcher",
+    "date": "2023-12-05",
+    "credits": [
+      "Adam Gubman"
+    ],
+    "subtitles": [],
+    "compilations": [],
     "events": [
       "银心湖列车"
     ],
     "occasion": "",
-    "match": "unique_title"
+    "match": "unique_title",
+    "video": "https://www.bilibili.com/video/av279340923",
+    "composers": [
+      "Adam Gubman"
+    ],
+    "lyricists": [
+      "Adam Gubman"
+    ]
   },
   {
     "title": "Snow Parade",
@@ -1418,9 +2919,23 @@
     ],
     "group": false,
     "open_list": false,
+    "page": "Snow Parade",
+    "date": "2023-12-24",
+    "credits": [
+      "原田夏樹"
+    ],
+    "subtitles": [],
+    "compilations": [],
     "events": [],
     "occasion": "【圣诞节】",
-    "match": "unique_title"
+    "match": "unique_title",
+    "video": "https://www.bilibili.com/video/av877691792",
+    "composers": [
+      "原田夏樹"
+    ],
+    "lyricists": [
+      "原田夏樹"
+    ]
   },
   {
     "title": "(Believed Believes) Believing",
@@ -1431,9 +2946,24 @@
     ],
     "group": false,
     "open_list": false,
+    "page": "(Believed Believes) Believing",
+    "date": "2023-12-28",
+    "credits": [
+      "David Lin",
+      "Erik Castro"
+    ],
+    "subtitles": [],
+    "compilations": [],
     "events": [],
     "occasion": "【未竟之旅系列】",
-    "match": "unique_title"
+    "match": "unique_title",
+    "video": "https://www.bilibili.com/video/av707892773",
+    "composers": [
+      "Erik Castro"
+    ],
+    "lyricists": [
+      "David Lin"
+    ]
   },
   {
     "title": "Winged Step",
@@ -1443,11 +2973,28 @@
     ],
     "group": false,
     "open_list": false,
+    "page": "Winged Step",
+    "date": "2024-01-09",
+    "credits": [
+      "Ivoris"
+    ],
+    "subtitles": [],
+    "compilations": [],
     "events": [
       "去咧嘴谷"
     ],
     "occasion": "",
-    "match": "unique_title"
+    "match": "unique_title",
+    "video": "https://www.bilibili.com/video/av241018231",
+    "composers": [
+      "Ivoris"
+    ],
+    "vocalists": [
+      "Ivoris"
+    ],
+    "lyricists": [
+      "Ivoris"
+    ]
   },
   {
     "title": "浸春芜",
@@ -1457,11 +3004,32 @@
     ],
     "group": false,
     "open_list": false,
+    "page": "浸春芜",
+    "date": "2024-02-01",
+    "credits": [
+      "宋柏",
+      "十音",
+      "解伟苓"
+    ],
+    "subtitles": [
+      "Here in Vernal Terrene"
+    ],
+    "compilations": [],
     "events": [
       "怀黍离"
     ],
     "occasion": "",
-    "match": "unique_title"
+    "match": "unique_title",
+    "video": "https://www.bilibili.com/video/av1650130167",
+    "composers": [
+      "十音"
+    ],
+    "vocalists": [
+      "解伟苓"
+    ],
+    "lyricists": [
+      "宋柏"
+    ]
   },
   {
     "title": "清平乐",
@@ -1471,11 +3039,24 @@
     ],
     "group": false,
     "open_list": false,
+    "page": "清平乐",
+    "date": "2024-02-02",
+    "credits": [
+      "Matthew Carl Earl"
+    ],
+    "subtitles": [
+      "Qing Ping Yue"
+    ],
+    "compilations": [],
     "events": [
       "怀黍离"
     ],
     "occasion": "",
-    "match": "unique_title"
+    "match": "unique_title",
+    "video": "https://www.bilibili.com/video/av1300106405",
+    "composers": [
+      "Matthew Carl Earl"
+    ]
   },
   {
     "title": "Yanking",
@@ -1486,9 +3067,28 @@
     ],
     "group": false,
     "open_list": false,
+    "page": "Yanking",
+    "date": "2024-02-10",
+    "credits": [
+      "李吉吉",
+      "肥宝"
+    ],
+    "subtitles": [],
+    "compilations": [],
     "events": [],
     "occasion": "【春节】",
-    "match": "unique_title"
+    "match": "unique_title",
+    "video": "https://www.bilibili.com/video/av1600255438",
+    "composers": [
+      "李吉吉"
+    ],
+    "vocalists": [
+      "肥宝"
+    ],
+    "lyricists": [
+      "肥宝",
+      "李吉吉"
+    ]
   },
   {
     "title": "ONE BY ONE",
@@ -1498,11 +3098,29 @@
     ],
     "group": false,
     "open_list": false,
+    "page": "ONE BY ONE",
+    "date": "2024-04-11",
+    "credits": [
+      "Adam Gubman",
+      "Roo Savill"
+    ],
+    "subtitles": [],
+    "compilations": [],
     "events": [
       "巴别塔"
     ],
     "occasion": "",
-    "match": "unique_title"
+    "match": "unique_title",
+    "video": "https://www.bilibili.com/video/av1302785908",
+    "composers": [
+      "Adam Gubman"
+    ],
+    "vocalists": [
+      "Roo Savill"
+    ],
+    "lyricists": [
+      "Adam Gubman"
+    ]
   },
   {
     "title": "Arsonist",
@@ -1512,11 +3130,31 @@
     ],
     "group": false,
     "open_list": false,
+    "page": "Arsonist",
+    "date": "2024-05-01",
+    "credits": [
+      "David Lin",
+      "X. ARI",
+      "Substantial"
+    ],
+    "subtitles": [],
+    "compilations": [],
     "events": [
       "慈悲灯塔"
     ],
     "occasion": "",
-    "match": "unique_title"
+    "match": "unique_title",
+    "video": "https://www.bilibili.com/video/av1603776724",
+    "composers": [
+      "David Lin"
+    ],
+    "vocalists": [
+      "X. ARI",
+      "Substantial"
+    ],
+    "lyricists": [
+      "David Lin"
+    ]
   },
   {
     "title": "Whistle Stop",
@@ -1526,11 +3164,31 @@
     ],
     "group": false,
     "open_list": false,
+    "page": "Whistle Stop",
+    "date": "2024-05-02",
+    "credits": [
+      "Adam Gubman",
+      "Piper Gubman",
+      "Emmanuel Ventura-Cruess"
+    ],
+    "subtitles": [],
+    "compilations": [],
     "events": [
       "慈悲灯塔"
     ],
     "occasion": "",
-    "match": "unique_title"
+    "match": "unique_title",
+    "video": "https://www.bilibili.com/video/av1953978885",
+    "composers": [
+      "Adam Gubman"
+    ],
+    "vocalists": [
+      "Emmanuel Ventura-Cruess"
+    ],
+    "lyricists": [
+      "Adam Gubman",
+      "Piper Gubman"
+    ]
   },
   {
     "title": "Echoism",
@@ -1540,11 +3198,29 @@
     ],
     "group": false,
     "open_list": false,
+    "page": "Echoism",
+    "date": "2024-05-03",
+    "credits": [
+      "Adam Gubman",
+      "Casey Lee Williams"
+    ],
+    "subtitles": [],
+    "compilations": [],
     "events": [
       "慈悲灯塔"
     ],
     "occasion": "",
-    "match": "unique_title"
+    "match": "unique_title",
+    "video": "https://www.bilibili.com/video/av1803784865",
+    "composers": [
+      "Adam Gubman"
+    ],
+    "vocalists": [
+      "Casey Lee Williams"
+    ],
+    "lyricists": [
+      "Adam Gubman"
+    ]
   },
   {
     "title": "I Will Touch the Sky",
@@ -1554,9 +3230,24 @@
     ],
     "group": false,
     "open_list": false,
+    "page": "I Will Touch the Sky",
+    "date": "2024-05-24",
+    "credits": [
+      "Edine",
+      "Eric"
+    ],
+    "subtitles": [],
+    "compilations": [],
     "events": [],
     "occasion": "【人物系列】",
-    "match": "unique_title"
+    "match": "unique_title",
+    "video": "https://www.bilibili.com/video/av1154963428",
+    "composers": [
+      "Edine"
+    ],
+    "lyricists": [
+      "Edine"
+    ]
   },
   {
     "title": "Vows of the Sea",
@@ -1566,11 +3257,30 @@
     ],
     "group": false,
     "open_list": false,
+    "page": "Vows of the Sea",
+    "date": "2024-06-05",
+    "credits": [
+      "Robert Wolf",
+      "David Lin",
+      "Colm R. McGuinness"
+    ],
+    "subtitles": [],
+    "compilations": [],
     "events": [
       "生路"
     ],
     "occasion": "",
-    "match": "unique_title"
+    "match": "unique_title",
+    "video": "https://www.bilibili.com/video/av1555333364",
+    "composers": [
+      "Robert Wolf"
+    ],
+    "vocalists": [
+      "Colm R. McGuinness"
+    ],
+    "lyricists": [
+      "David Lin"
+    ]
   },
   {
     "title": "Chase the Light",
@@ -1582,9 +3292,27 @@
     ],
     "group": false,
     "open_list": false,
+    "page": "Chase the Light",
+    "date": "2024-06-08",
+    "credits": [
+      "ADÀI宋黛霆",
+      "David Lin",
+      "Erik Castro"
+    ],
+    "subtitles": [],
+    "compilations": [],
     "events": [],
     "occasion": "【高考应援曲】",
-    "match": "unique_title"
+    "match": "unique_title",
+    "video": "https://www.bilibili.com/video/av1955701584",
+    "composers": [
+      "ADÀI宋黛霆",
+      "David Lin"
+    ],
+    "lyricists": [
+      "ADÀI宋黛霆",
+      "David Lin"
+    ]
   },
   {
     "title": "Warm and Small Light",
@@ -1594,11 +3322,26 @@
     ],
     "group": false,
     "open_list": false,
+    "page": "Warm and Small Light",
+    "date": "2024-07-09",
+    "credits": [
+      "永塚健登",
+      "金子麻友美"
+    ],
+    "subtitles": [],
+    "compilations": [],
     "events": [
       "熔炉“还魂”记"
     ],
     "occasion": "",
-    "match": "unique_title"
+    "match": "unique_title",
+    "video": "https://www.bilibili.com/video/av1806062752",
+    "composers": [
+      "永塚健登"
+    ],
+    "lyricists": [
+      "永塚健登"
+    ]
   },
   {
     "title": "Mystic Light Quest",
@@ -1608,11 +3351,27 @@
     ],
     "group": false,
     "open_list": false,
+    "page": "Mystic Light Quest",
+    "date": "2024-08-01",
+    "credits": [
+      "RANASOL",
+      "KOTONOHOUSE",
+      "Machico"
+    ],
+    "subtitles": [],
+    "compilations": [],
     "events": [
       "太阳甩在身后"
     ],
     "occasion": "",
-    "match": "unique_title"
+    "match": "unique_title",
+    "video": "https://www.bilibili.com/video/av1956380285",
+    "composers": [
+      "KOTONOHOUSE"
+    ],
+    "lyricists": [
+      "RANASOL"
+    ]
   },
   {
     "title": "Nightmare's Descent",
@@ -1622,11 +3381,31 @@
     ],
     "group": false,
     "open_list": false,
+    "page": "Nightmare's Descent",
+    "date": "2024-08-02",
+    "credits": [
+      "Cody Matthew Johnson",
+      "Jason Walsh",
+      "Dana Zulpykhar"
+    ],
+    "subtitles": [],
+    "compilations": [],
     "events": [
       "太阳甩在身后"
     ],
     "occasion": "",
-    "match": "unique_title"
+    "match": "unique_title",
+    "video": "https://www.bilibili.com/video/av1756489941",
+    "composers": [
+      "Cody Matthew Johnson",
+      "Jason Walsh",
+      "Dana Zulpykhar"
+    ],
+    "lyricists": [
+      "Cody Matthew Johnson",
+      "Jason Walsh",
+      "Dana Zulpykhar"
+    ]
   },
   {
     "title": "Reforge",
@@ -1636,11 +3415,26 @@
     ],
     "group": false,
     "open_list": false,
+    "page": "Reforge",
+    "date": "2024-10-09",
+    "credits": [
+      "Obadiah Brown-Beach",
+      "Ava King"
+    ],
+    "subtitles": [],
+    "compilations": [],
     "events": [
       "追迹日落以西"
     ],
     "occasion": "",
-    "match": "unique_title"
+    "match": "unique_title",
+    "video": "https://www.bilibili.com/video/av113240168203775",
+    "composers": [
+      "Obadiah Brown-Beach"
+    ],
+    "lyricists": [
+      "Obadiah Brown-Beach"
+    ]
   },
   {
     "title": "Unmask",
@@ -1650,11 +3444,28 @@
     ],
     "group": false,
     "open_list": false,
+    "page": "Unmask",
+    "date": "2024-11-01",
+    "credits": [
+      "Adam Gubman",
+      "Piper Gubman",
+      "Sarah Pinzon"
+    ],
+    "subtitles": [],
+    "compilations": [],
     "events": [
       "揭幕者们"
     ],
     "occasion": "",
-    "match": "unique_title"
+    "match": "unique_title",
+    "video": "https://www.bilibili.com/video/av113405440626612",
+    "composers": [
+      "Adam Gubman"
+    ],
+    "lyricists": [
+      "Adam Gubman",
+      "Piper Gubman"
+    ]
   },
   {
     "title": "Bloodstained Oath",
@@ -1664,11 +3475,22 @@
     ],
     "group": false,
     "open_list": false,
+    "page": "Bloodstained Oath",
+    "date": "2024-11-02",
+    "credits": [
+      "Hendric Buenck"
+    ],
+    "subtitles": [],
+    "compilations": [],
     "events": [
       "揭幕者们"
     ],
     "occasion": "",
-    "match": "unique_title"
+    "match": "unique_title",
+    "video": "https://www.bilibili.com/video/av113408796001976",
+    "composers": [
+      "Hendric Buenck"
+    ]
   },
   {
     "title": "Figure It Out",
@@ -1678,11 +3500,25 @@
     ],
     "group": false,
     "open_list": false,
+    "page": "Figure It Out",
+    "date": "2024-11-03",
+    "credits": [
+      "Edine"
+    ],
+    "subtitles": [],
+    "compilations": [],
     "events": [
       "揭幕者们"
     ],
     "occasion": "",
-    "match": "unique_title"
+    "match": "unique_title",
+    "video": "https://www.bilibili.com/video/av113415305560324",
+    "composers": [
+      "Edine"
+    ],
+    "lyricists": [
+      "Edine"
+    ]
   },
   {
     "title": "Sailing For",
@@ -1692,11 +3528,30 @@
     ],
     "group": false,
     "open_list": false,
+    "page": "Sailing For",
+    "date": "2024-12-05",
+    "credits": [
+      "Erick Pena",
+      "Antonio Lizano",
+      "Steven Grove",
+      "David Lin",
+      "Alex Conde"
+    ],
+    "subtitles": [],
+    "compilations": [],
     "events": [
       "出苍白海"
     ],
     "occasion": "",
-    "match": "unique_title"
+    "match": "unique_title",
+    "video": "https://www.bilibili.com/video/av113597506127299",
+    "composers": [
+      "Steven Grove"
+    ],
+    "lyricists": [
+      "David Lin",
+      "Alex Conde"
+    ]
   },
   {
     "title": "WE",
@@ -1709,9 +3564,22 @@
     ],
     "group": false,
     "open_list": false,
+    "page": "WE",
+    "date": "2024-12-22",
+    "credits": [
+      "Cody Matthew Johnson",
+      "Joe Ford"
+    ],
+    "subtitles": [],
+    "compilations": [],
     "events": [],
     "occasion": "【人物系列】",
-    "match": "unique_title"
+    "match": "unique_title",
+    "video": "https://www.bilibili.com/video/av113694746873657",
+    "composers": [
+      "Cody Matthew Johnson",
+      "Joe Ford"
+    ]
   },
   {
     "title": "Tranquil Snow",
@@ -1723,9 +3591,21 @@
     ],
     "group": false,
     "open_list": false,
+    "page": "Tranquil Snow",
+    "date": "2024-12-24",
+    "credits": [
+      "Enzalla",
+      "Aurora Maria Grazie Bellanova"
+    ],
+    "subtitles": [],
+    "compilations": [],
     "events": [],
     "occasion": "【圣诞节】",
-    "match": "unique_title"
+    "match": "unique_title",
+    "video": "https://www.bilibili.com/video/av113706675470824",
+    "composers": [
+      "Enzalla"
+    ]
   },
   {
     "title": "滋味常",
@@ -1735,11 +3615,23 @@
     ],
     "group": false,
     "open_list": false,
+    "page": "滋味常",
+    "date": "2025-01-22",
+    "credits": [
+      "十音",
+      "黑金雨",
+      "辻原"
+    ],
+    "subtitles": [
+      "The Taste of Ever After"
+    ],
+    "compilations": [],
     "events": [
       "相见欢"
     ],
     "occasion": "",
-    "match": "unique_title"
+    "match": "unique_title",
+    "video": "https://www.bilibili.com/video/av113869750011047"
   },
   {
     "title": "烛影暖",
@@ -1749,11 +3641,24 @@
     ],
     "group": false,
     "open_list": false,
+    "page": "烛影暖",
+    "date": "2025-01-23",
+    "credits": [
+      "KH"
+    ],
+    "subtitles": [
+      "This Spark Flickers Warm"
+    ],
+    "compilations": [],
     "events": [
       "相见欢"
     ],
     "occasion": "",
-    "match": "unique_title"
+    "match": "unique_title",
+    "video": "https://www.bilibili.com/video/av113875420775735",
+    "composers": [
+      "KH"
+    ]
   },
   {
     "title": "此时圆",
@@ -1765,9 +3670,22 @@
     ],
     "group": false,
     "open_list": false,
+    "page": "此时圆",
+    "date": "2025-01-29",
+    "credits": [
+      "藤井トシ"
+    ],
+    "subtitles": [
+      "Now's The Time"
+    ],
+    "compilations": [],
     "events": [],
     "occasion": "【春节】",
-    "match": "unique_title"
+    "match": "unique_title",
+    "video": "https://www.bilibili.com/video/av113889396131281",
+    "composers": [
+      "藤井トシ"
+    ]
   },
   {
     "title": "Epilogue",
@@ -1777,11 +3695,22 @@
     ],
     "group": false,
     "open_list": false,
+    "page": "Epilogue",
+    "date": "2025-02-14",
+    "credits": [
+      "SHIKI"
+    ],
+    "subtitles": [],
+    "compilations": [],
     "events": [
       "我们明日见"
     ],
     "occasion": "",
-    "match": "unique_title"
+    "match": "unique_title",
+    "video": "https://www.bilibili.com/video/av113999840543355",
+    "composers": [
+      "SHIKI"
+    ]
   },
   {
     "title": "Final Embrace",
@@ -1791,11 +3720,30 @@
     ],
     "group": false,
     "open_list": false,
+    "page": "Final Embrace",
+    "date": "2025-03-07",
+    "credits": [
+      "Robert Wolf",
+      "Laura Intravia"
+    ],
+    "subtitles": [],
+    "compilations": [],
     "events": [
       "挽歌燃烧殆尽"
     ],
     "occasion": "",
-    "match": "unique_title"
+    "match": "unique_title",
+    "video": "https://www.bilibili.com/video/av114118891667836",
+    "composers": [
+      "Robert Wolf"
+    ],
+    "vocalists": [
+      "Laura Intravia",
+      "David Lin"
+    ],
+    "lyricists": [
+      "David Lin"
+    ]
   },
   {
     "title": "Skeletal Wings",
@@ -1805,11 +3753,32 @@
     ],
     "group": false,
     "open_list": false,
+    "page": "Skeletal Wings",
+    "date": "2025-04-07",
+    "credits": [
+      "ADÀI宋黛霆",
+      "David Lin",
+      "Robert Wolf",
+      "Obadiah Brown-Beach"
+    ],
+    "subtitles": [],
+    "compilations": [],
     "events": [
       "离解复合"
     ],
     "occasion": "",
-    "match": "unique_title"
+    "match": "unique_title",
+    "video": "https://www.bilibili.com/video/av114295622863108",
+    "composers": [
+      "Robert Wolf",
+      "Obadiah Brown-Beach"
+    ],
+    "vocalists": [
+      "ADÀI宋黛霆"
+    ],
+    "lyricists": [
+      "David Lin"
+    ]
   },
   {
     "title": "From Ash to Fire",
@@ -1819,9 +3788,24 @@
     ],
     "group": false,
     "open_list": false,
+    "page": "From Ash to Fire",
+    "date": "2025-04-15",
+    "credits": [
+      "Hendric Buenck",
+      "Bleeding Fingers"
+    ],
+    "subtitles": [],
+    "compilations": [],
     "events": [],
     "occasion": "【人物系列】",
-    "match": "unique_title"
+    "match": "unique_title",
+    "video": "https://www.bilibili.com/video/av114339730161870",
+    "composers": [
+      "Hendric Buenck"
+    ],
+    "lyricists": [
+      "Bleeding Fingers"
+    ]
   },
   {
     "title": "Heavenly Me",
@@ -1831,11 +3815,20 @@
     ],
     "group": false,
     "open_list": false,
+    "page": "Heavenly Me",
+    "date": "2025-05-01",
+    "credits": [
+      "AIYUE",
+      "理名"
+    ],
+    "subtitles": [],
+    "compilations": [],
     "events": [
       "众生行记"
     ],
     "occasion": "",
-    "match": "unique_title"
+    "match": "unique_title",
+    "video": "https://www.bilibili.com/video/av114426837600573"
   },
   {
     "title": "Sanctuary Inside",
@@ -1845,11 +3838,26 @@
     ],
     "group": false,
     "open_list": false,
+    "page": "Sanctuary Inside",
+    "date": "2025-05-02",
+    "credits": [
+      "chengcheng",
+      "Kat Kennedy"
+    ],
+    "subtitles": [],
+    "compilations": [],
     "events": [
       "众生行记"
     ],
     "occasion": "",
-    "match": "unique_title"
+    "match": "unique_title",
+    "video": "https://www.bilibili.com/video/av114435242856230",
+    "composers": [
+      "chengcheng"
+    ],
+    "lyricists": [
+      "Kat Kennedy"
+    ]
   },
   {
     "title": "Still the Same",
@@ -1859,11 +3867,26 @@
     ],
     "group": false,
     "open_list": false,
+    "page": "Still the Same",
+    "date": "2025-05-03",
+    "credits": [
+      "Adam Gubman",
+      "Chad Reisser"
+    ],
+    "subtitles": [],
+    "compilations": [],
     "events": [
       "众生行记"
     ],
     "occasion": "",
-    "match": "unique_title"
+    "match": "unique_title",
+    "video": "https://www.bilibili.com/video/av114441869921190",
+    "composers": [
+      "Adam Gubman"
+    ],
+    "lyricists": [
+      "Adam Gubman"
+    ]
   },
   {
     "title": "The After",
@@ -1873,11 +3896,28 @@
     ],
     "group": false,
     "open_list": false,
+    "page": "The After",
+    "date": "2025-06-05",
+    "credits": [
+      "Adam Gubman",
+      "Chris Mann",
+      "Sage X Price"
+    ],
+    "subtitles": [],
+    "compilations": [],
     "events": [
       "红丝绒"
     ],
     "occasion": "",
-    "match": "unique_title"
+    "match": "unique_title",
+    "video": "https://www.bilibili.com/video/av114628549938415",
+    "composers": [
+      "Adam Gubman"
+    ],
+    "lyricists": [
+      "Adam Gubman",
+      "Sage X Price"
+    ]
   },
   {
     "title": "Grow on My Time",
@@ -1889,9 +3929,25 @@
     ],
     "group": false,
     "open_list": false,
+    "page": "Grow on My Time",
+    "date": "2025-06-08",
+    "credits": [
+      "Gracie Van Brunt",
+      "Erik Castro",
+      "David Lin"
+    ],
+    "subtitles": [],
+    "compilations": [],
     "events": [],
     "occasion": "【高考应援曲】",
-    "match": "unique_title"
+    "match": "unique_title",
+    "video": "https://www.bilibili.com/video/av114637961955380",
+    "composers": [
+      "Erik Castro"
+    ],
+    "lyricists": [
+      "David Lin"
+    ]
   },
   {
     "title": "Mare Natus",
@@ -1905,9 +3961,23 @@
     ],
     "group": false,
     "open_list": false,
+    "page": "Mare Natus",
+    "date": "2025-06-26",
+    "credits": [
+      "Chris Brocato"
+    ],
+    "subtitles": [],
+    "compilations": [],
     "events": [],
     "occasion": "【人物系列】",
-    "match": "unique_title"
+    "match": "unique_title",
+    "video": "https://www.bilibili.com/video/av114747416514337",
+    "composers": [
+      "Chris Brocato"
+    ],
+    "lyricists": [
+      "Chris Brocato"
+    ]
   },
   {
     "title": "惊蛰时",
@@ -1917,11 +3987,27 @@
     ],
     "group": false,
     "open_list": false,
+    "page": "惊蛰时",
+    "date": "2025-07-08",
+    "credits": [
+      "Ws Music"
+    ],
+    "subtitles": [
+      "When Thunder Wakes"
+    ],
+    "compilations": [],
     "events": [
       "镜中集"
     ],
     "occasion": "",
-    "match": "unique_title"
+    "match": "unique_title",
+    "video": "https://www.bilibili.com/video/av114815364239145",
+    "composers": [
+      "Ws Music"
+    ],
+    "lyricists": [
+      "Ws Music"
+    ]
   },
   {
     "title": "Summer Fizz Pop",
@@ -1933,9 +4019,24 @@
     ],
     "group": false,
     "open_list": false,
+    "page": "Summer Fizz Pop",
+    "date": "2025-07-24",
+    "credits": [
+      "Mae Tabuchi",
+      "陈珩"
+    ],
+    "subtitles": [],
+    "compilations": [],
     "events": [],
     "occasion": "",
-    "match": "unique_title"
+    "match": "unique_title",
+    "video": "https://www.bilibili.com/video/av114905961204953",
+    "composers": [
+      "陈珩"
+    ],
+    "lyricists": [
+      "Mae Tabuchi"
+    ]
   },
   {
     "title": "Undaunted",
@@ -1945,11 +4046,25 @@
     ],
     "group": false,
     "open_list": false,
+    "page": "Undaunted",
+    "date": "2025-08-02",
+    "credits": [
+      "KAMIA"
+    ],
+    "subtitles": [],
+    "compilations": [],
     "events": [
       "墟"
     ],
     "occasion": "",
-    "match": "unique_title"
+    "match": "unique_title",
+    "video": "https://www.bilibili.com/video/av114956125146946",
+    "composers": [
+      "HARIKIRI"
+    ],
+    "lyricists": [
+      "KAMIA"
+    ]
   },
   {
     "title": "Little Wish",
@@ -1959,11 +4074,28 @@
     ],
     "group": false,
     "open_list": false,
+    "page": "Little Wish",
+    "date": "2025-08-03",
+    "credits": [
+      "Sincere",
+      "Ws Music"
+    ],
+    "subtitles": [],
+    "compilations": [],
     "events": [
       "墟"
     ],
     "occasion": "",
-    "match": "unique_title"
+    "match": "unique_title",
+    "video": "https://www.bilibili.com/video/av114961879665290",
+    "composers": [
+      "Ken Sato",
+      "George Nishigomi",
+      "Tomo Suzuki"
+    ],
+    "lyricists": [
+      "Tomo Suzuki"
+    ]
   },
   {
     "title": "碧い瞳の中に",
@@ -1973,11 +4105,28 @@
     ],
     "group": true,
     "open_list": false,
+    "page": "碧い瞳の中に",
+    "date": "2025-09-04",
+    "credits": [
+      "Ave Mujica"
+    ],
+    "subtitles": [
+      "in your blue eyes"
+    ],
+    "compilations": [],
     "events": [
       "无忧梦呓"
     ],
     "occasion": "",
-    "match": "alias_review"
+    "match": "alias_review",
+    "video": "https://www.bilibili.com/video/av115144130626020",
+    "composers": [
+      "Diggy-MO’",
+      "松坂康司"
+    ],
+    "lyricists": [
+      "Diggy-MO’"
+    ]
   },
   {
     "title": "Sealed",
@@ -1987,11 +4136,27 @@
     ],
     "group": false,
     "open_list": false,
+    "page": "Sealed",
+    "date": "2025-10-09",
+    "credits": [
+      "Talyr Renee",
+      "Erik Castro",
+      "David Lin"
+    ],
+    "subtitles": [],
+    "compilations": [],
     "events": [
       "反常光谱"
     ],
     "occasion": "",
-    "match": "unique_title"
+    "match": "unique_title",
+    "video": "https://www.bilibili.com/video/av115341967494182",
+    "composers": [
+      "Erik Castro"
+    ],
+    "lyricists": [
+      "David Lin"
+    ]
   },
   {
     "title": "Paper Boat",
@@ -2001,11 +4166,26 @@
     ],
     "group": false,
     "open_list": false,
+    "page": "Paper Boat",
+    "date": "2025-10-17",
+    "credits": [
+      "chengcheng",
+      "Maria Landi"
+    ],
+    "subtitles": [],
+    "compilations": [],
     "events": [
       "岁的界园志异"
     ],
     "occasion": "",
-    "match": "unique_title"
+    "match": "unique_title",
+    "video": "https://www.bilibili.com/video/av115386141901181",
+    "composers": [
+      "chengcheng"
+    ],
+    "lyricists": [
+      "chengcheng"
+    ]
   },
   {
     "title": "The Walk",
@@ -2015,11 +4195,17 @@
     ],
     "group": false,
     "open_list": false,
+    "page": "The Walk",
+    "date": "2025-11-01",
+    "credits": [],
+    "subtitles": [],
+    "compilations": [],
     "events": [
       "雪山降临1101"
     ],
     "occasion": "",
-    "match": "unique_title"
+    "match": "unique_title",
+    "video": "https://www.bilibili.com/video/av115471168834225"
   },
   {
     "title": "Follow Your Heart",
@@ -2029,11 +4215,26 @@
     ],
     "group": false,
     "open_list": false,
+    "page": "Follow Your Heart",
+    "date": "2025-11-02",
+    "credits": [
+      "真名辺あや",
+      "TMKJ"
+    ],
+    "subtitles": [],
+    "compilations": [],
     "events": [
       "雪山降临1101"
     ],
     "occasion": "",
-    "match": "unique_title"
+    "match": "unique_title",
+    "video": "https://www.bilibili.com/video/av115477040858641",
+    "composers": [
+      "TMKJ"
+    ],
+    "lyricists": [
+      "TMKJ"
+    ]
   },
   {
     "title": "Stardust on Me",
@@ -2043,11 +4244,27 @@
     ],
     "group": false,
     "open_list": false,
+    "page": "Stardust on Me",
+    "date": "2025-11-03",
+    "credits": [
+      "Denney",
+      "Steven Grove",
+      "David Lin"
+    ],
+    "subtitles": [],
+    "compilations": [],
     "events": [
       "雪山降临1101"
     ],
     "occasion": "",
-    "match": "unique_title"
+    "match": "unique_title",
+    "video": "https://www.bilibili.com/video/av115483516931650",
+    "composers": [
+      "Steven Grove"
+    ],
+    "lyricists": [
+      "David Lin"
+    ]
   },
   {
     "title": "Secret Escape",
@@ -2059,9 +4276,24 @@
     ],
     "group": false,
     "open_list": false,
+    "page": "Secret Escape",
+    "date": "2025-11-22",
+    "credits": [
+      "Simone Torres",
+      "何美臻 (Min He)"
+    ],
+    "subtitles": [],
+    "compilations": [],
     "events": [],
     "occasion": "",
-    "match": "unique_title"
+    "match": "unique_title",
+    "video": "https://www.bilibili.com/video/av115591092373738",
+    "composers": [
+      "何美臻 (Min He)"
+    ],
+    "lyricists": [
+      "Simone Torres"
+    ]
   },
   {
     "title": "Just Another Inch Higher",
@@ -2071,11 +4303,25 @@
     ],
     "group": false,
     "open_list": false,
+    "page": "Just Another Inch Higher",
+    "date": "2025-12-05",
+    "credits": [
+      "Alexander Rudd"
+    ],
+    "subtitles": [],
+    "compilations": [],
     "events": [
       "未许之地"
     ],
     "occasion": "",
-    "match": "unique_title"
+    "match": "unique_title",
+    "video": "https://www.bilibili.com/video/av115664710797863",
+    "composers": [
+      "Alexander Rudd"
+    ],
+    "lyricists": [
+      "Alexander Rudd"
+    ]
   },
   {
     "title": "Slowly Flow, Hearthlight Glow",
@@ -2087,9 +4333,26 @@
     ],
     "group": false,
     "open_list": false,
+    "page": "Slowly Flow, Hearthlight Glow",
+    "date": "2025-12-24",
+    "credits": [
+      "Bonzie",
+      "何美臻 (Min He)",
+      "Simone Torres",
+      "Shengyuan Li"
+    ],
+    "subtitles": [],
+    "compilations": [],
     "events": [],
     "occasion": "【圣诞节】",
-    "match": "unique_title"
+    "match": "unique_title",
+    "video": "https://www.bilibili.com/video/av115773712434515",
+    "composers": [
+      "何美臻 (Min He)"
+    ],
+    "lyricists": [
+      "Simone Torres"
+    ]
   },
   {
     "title": "Wanna Know Me? (Too Bad)",
@@ -2099,11 +4362,32 @@
     ],
     "group": false,
     "open_list": false,
+    "page": "Wanna Know Me? (Too Bad)",
+    "date": "2026-01-09",
+    "credits": [
+      "Luke Shrestha",
+      "Brooke Williams",
+      "Lyra Blue",
+      "Simon Jay"
+    ],
+    "subtitles": [],
+    "compilations": [],
     "events": [
       "雅赛努斯复仇记"
     ],
     "occasion": "",
-    "match": "unique_title"
+    "match": "unique_title",
+    "video": "https://www.bilibili.com/video/av115862916828968",
+    "composers": [
+      "Luke Shrestha",
+      "Simon Jay",
+      "Brooke Williams"
+    ],
+    "lyricists": [
+      "Luke Shrestha",
+      "Simon Jay",
+      "Brooke Williams"
+    ]
   },
   {
     "title": "铁花飞",
@@ -2113,11 +4397,28 @@
     ],
     "group": false,
     "open_list": false,
+    "page": "铁花飞",
+    "date": "2026-02-09",
+    "credits": [
+      "Mili"
+    ],
+    "subtitles": [
+      "TIE HUA FEI"
+    ],
+    "compilations": [],
     "events": [
       "辞岁行"
     ],
     "occasion": "",
-    "match": "unique_title"
+    "match": "unique_title",
+    "video": "https://www.bilibili.com/video/av116034413527204",
+    "composers": [
+      "Yamato Kasai",
+      "Cassie Wei"
+    ],
+    "lyricists": [
+      "Cassie Wei"
+    ]
   },
   {
     "title": "无名策",
@@ -2127,11 +4428,24 @@
     ],
     "group": false,
     "open_list": false,
+    "page": "无名策",
+    "date": "2026-02-09",
+    "credits": [
+      "拾贰 12",
+      "黎明鑫（阿火）",
+      "Mi",
+      "骅翎"
+    ],
+    "subtitles": [
+      "The Nameless Gambit"
+    ],
+    "compilations": [],
     "events": [
       "辞岁行"
     ],
     "occasion": "",
-    "match": "unique_title"
+    "match": "unique_title",
+    "video": "https://www.bilibili.com/video/av116039597690860"
   },
   {
     "title": "花街迎春",
@@ -2141,9 +4455,29 @@
     ],
     "group": true,
     "open_list": false,
+    "page": "花街迎春",
+    "date": "2026-02-17",
+    "credits": [
+      "郭放东",
+      "z1on@ReStudio",
+      "Jing@ReStudio",
+      "Evan@ReStudio"
+    ],
+    "subtitles": [
+      "Spring Comes to Town"
+    ],
+    "compilations": [],
     "events": [],
     "occasion": "【春节】",
-    "match": "unique_title"
+    "match": "unique_title",
+    "video": "https://www.bilibili.com/video/av116063069015993",
+    "composers": [
+      "z1on@ReStudio",
+      "MSR Studio"
+    ],
+    "lyricists": [
+      "Evan@ReStudio"
+    ]
   },
   {
     "title": "Oath",
@@ -2153,11 +4487,28 @@
     ],
     "group": false,
     "open_list": false,
+    "page": "Oath",
+    "date": "2026-03-10",
+    "credits": [
+      "Elijah Ford",
+      "Hunter J. Pierce",
+      "Marlon Sexton"
+    ],
+    "subtitles": [],
+    "compilations": [],
     "events": [
       "十字路口"
     ],
     "occasion": "",
-    "match": "unique_title"
+    "match": "unique_title",
+    "video": "https://www.bilibili.com/video/av116202622028326",
+    "composers": [
+      "Hunter J. Pierce",
+      "Marlon Sexton"
+    ],
+    "lyricists": [
+      "Marlon Sexton"
+    ]
   },
   {
     "title": "One Fight",
@@ -2167,11 +4518,27 @@
     ],
     "group": false,
     "open_list": false,
+    "page": "One Fight",
+    "date": "2026-04-07",
+    "credits": [
+      "Stewart Mitchell",
+      "JULAIAH ZHUKOVA"
+    ],
+    "subtitles": [],
+    "compilations": [],
     "events": [
       "人们，我们"
     ],
     "occasion": "",
-    "match": "unique_title"
+    "match": "unique_title",
+    "video": "https://www.bilibili.com/video/av116361149811938",
+    "composers": [
+      "Stewart Mitchell"
+    ],
+    "lyricists": [
+      "JULAIAH ZHUKOVA",
+      "AOIFE O'CONNOR"
+    ]
   },
   {
     "title": "In Due Time",
@@ -2181,9 +4548,24 @@
     ],
     "group": false,
     "open_list": false,
+    "page": "In Due Time",
+    "date": "2026-04-12",
+    "credits": [
+      "Adam Gubman",
+      "Stephen Van Dorn"
+    ],
+    "subtitles": [],
+    "compilations": [],
     "events": [],
     "occasion": "",
-    "match": "unique_title"
+    "match": "unique_title",
+    "video": "https://www.bilibili.com/video/av116380242349023",
+    "composers": [
+      "Adam Gubman"
+    ],
+    "lyricists": [
+      "Adam Gubman"
+    ]
   },
   {
     "title": "Innocence",
@@ -2193,11 +4575,26 @@
     ],
     "group": false,
     "open_list": false,
+    "page": "Innocence",
+    "date": "2026-05-01",
+    "credits": [
+      "ユリカリパブリック",
+      "松林凜"
+    ],
+    "subtitles": [],
+    "compilations": [],
     "events": [
       "相变临界"
     ],
     "occasion": "",
-    "match": "unique_title"
+    "match": "unique_title",
+    "video": "https://www.bilibili.com/video/av116487566264319",
+    "composers": [
+      "松林凜"
+    ],
+    "lyricists": [
+      "ユリカリパブリック"
+    ]
   },
   {
     "title": "All by My Design",
@@ -2207,11 +4604,23 @@
     ],
     "group": false,
     "open_list": false,
+    "page": "All by My Design",
+    "date": "2026-05-02",
+    "credits": [
+      "Nina Storey"
+    ],
+    "subtitles": [],
+    "compilations": [],
     "events": [
       "相变临界"
     ],
     "occasion": "",
-    "match": "unique_title"
+    "match": "unique_title",
+    "video": "https://www.bilibili.com/video/av116499343739807",
+    "lyricists": [
+      "David Lin",
+      "陈雪燃"
+    ]
   },
   {
     "title": "Don't Miss It",
@@ -2221,11 +4630,28 @@
     ],
     "group": false,
     "open_list": false,
+    "page": "Don't Miss It",
+    "date": "2026-05-03",
+    "credits": [
+      "Timur Bekbosunov",
+      "Clay Agnew",
+      "Adam Gubman"
+    ],
+    "subtitles": [],
+    "compilations": [],
     "events": [
       "相变临界"
     ],
     "occasion": "",
-    "match": "unique_title"
+    "match": "unique_title",
+    "video": "https://www.bilibili.com/video/av116499394071491",
+    "composers": [
+      "Adam Gubman"
+    ],
+    "lyricists": [
+      "Timur Bekbosunov",
+      "Adam Gubman"
+    ]
   },
   {
     "title": "夏日远去之后",
@@ -2237,9 +4663,25 @@
     ],
     "group": false,
     "open_list": false,
+    "page": "夏日远去之后",
+    "date": "2026-06-08",
+    "credits": [
+      "桃子假象"
+    ],
+    "subtitles": [
+      "When Summer's Gone"
+    ],
+    "compilations": [],
     "events": [],
     "occasion": "【高考应援曲】",
-    "match": "unique_title"
+    "match": "unique_title",
+    "video": "https://www.bilibili.com/video/av116713588787899",
+    "composers": [
+      "桃子假象"
+    ],
+    "lyricists": [
+      "桃子假象"
+    ]
   },
   {
     "title": "悖反构成",
@@ -2249,11 +4691,32 @@
     ],
     "group": false,
     "open_list": false,
+    "page": "悖反构成",
+    "date": "2026-07-10",
+    "credits": [
+      "ReStudio",
+      "Visudy",
+      "林昱",
+      "z1on"
+    ],
+    "subtitles": [
+      "Conflicted Remedy"
+    ],
+    "compilations": [],
     "events": [
       "丛林症结"
     ],
     "occasion": "",
-    "match": "unique_title"
+    "match": "unique_title",
+    "video": "https://www.bilibili.com/video/av116893407054730",
+    "composers": [
+      "z1on",
+      "ReStudio"
+    ],
+    "lyricists": [
+      "林昱",
+      "ReStudio"
+    ]
   },
   {
     "title": "What an Electromagnetic Night",
@@ -2263,11 +4726,31 @@
     ],
     "group": false,
     "open_list": false,
+    "page": "What an Electromagnetic Night",
+    "date": "2026-07-17",
+    "credits": [
+      "Mackenzie Sol",
+      "Alec Justice",
+      "Luke Shrestha",
+      "Simon Jay"
+    ],
+    "subtitles": [],
+    "compilations": [],
     "events": [
       "沉沦者的黑流树海"
     ],
     "occasion": "",
-    "match": "unique_title"
+    "match": "unique_title",
+    "video": "https://www.bilibili.com/video/av116933017995019",
+    "composers": [
+      "Luke Shrestha",
+      "Simon Jay",
+      "Alec Justice"
+    ],
+    "lyricists": [
+      "Luke Shrestha",
+      "Simon Jay"
+    ]
   },
   {
     "title": "女士的游戏",
@@ -2277,11 +4760,26 @@
     ],
     "group": false,
     "open_list": false,
+    "page": "女士的游戏",
+    "date": "2026-07-20",
+    "credits": [
+      "Adam Gubman",
+      "Megan Colton"
+    ],
+    "subtitles": [],
+    "compilations": [],
     "events": [
       "红丝绒·复刻"
     ],
     "occasion": "",
-    "match": "unique_title"
+    "match": "unique_title",
+    "video": "https://www.bilibili.com/video/av116950030157255",
+    "composers": [
+      "Adam Gubman"
+    ],
+    "lyricists": [
+      "Adam Gubman"
+    ]
   },
   {
     "title": "酸橙色信笺",
@@ -2291,11 +4789,25 @@
     ],
     "group": false,
     "open_list": false,
+    "page": "酸橙色信笺",
+    "date": "2026-07-28",
+    "credits": [
+      "DAZBEE"
+    ],
+    "subtitles": [],
+    "compilations": [],
     "events": [
       "直到大地变成一颗酸橙"
     ],
     "occasion": "",
-    "match": "unique_title"
+    "match": "unique_title",
+    "video": "https://www.bilibili.com/video/av116980698843376",
+    "composers": [
+      "*Luna"
+    ],
+    "lyricists": [
+      "*Luna"
+    ]
   },
   {
     "title": "Every Road is a Yes",
@@ -2305,11 +4817,22 @@
     ],
     "group": false,
     "open_list": false,
+    "page": "Every Road is a Yes",
+    "date": "2026-08-01",
+    "credits": [
+      "橘猫烧鲷鱼"
+    ],
+    "subtitles": [],
+    "compilations": [],
     "events": [
       "直到大地变成一颗酸橙"
     ],
     "occasion": "",
-    "match": "unique_title"
+    "match": "unique_title",
+    "video": "https://www.bilibili.com/video/av117014555396405",
+    "composers": [
+      "Yocke"
+    ]
   },
   {
     "title": "Summer Calling",
@@ -2321,9 +4844,21 @@
     ],
     "group": false,
     "open_list": false,
+    "page": "Summer Calling",
+    "date": "2026-08-16",
+    "credits": [
+      "Jason Walsh",
+      "MAUMAUMAU"
+    ],
+    "subtitles": [],
+    "compilations": [],
     "events": [],
     "occasion": "",
-    "match": "unique_title"
+    "match": "unique_title",
+    "video": "https://www.bilibili.com/video/av117094884576694",
+    "composers": [
+      "Jason Walsh"
+    ]
   },
   {
     "title": "月明人间",
@@ -2335,9 +4870,18 @@
     ],
     "group": false,
     "open_list": false,
+    "page": "月明人间",
+    "date": "2026-09-25",
+    "credits": [],
+    "subtitles": [],
+    "compilations": [],
     "events": [],
     "occasion": "【中秋节】",
-    "match": "unique_title"
+    "match": "unique_title",
+    "video": "https://www.bilibili.com/video/av117326309494114",
+    "composers": [
+      "MSR Studio"
+    ]
   },
   {
     "title": "大地之盐",
@@ -2347,11 +4891,23 @@
     ],
     "group": false,
     "open_list": false,
+    "page": "大地之盐",
+    "date": "2026-10-09",
+    "credits": [
+      "何美臻 (Min He)"
+    ],
+    "subtitles": [],
+    "compilations": [],
     "events": [
       "昨日海"
     ],
     "occasion": "",
-    "match": "unique_title"
+    "match": "unique_title",
+    "video": "https://www.bilibili.com/video/av117405330244790",
+    "composers": [
+      "何美臻 (Min He)",
+      "Shengyuan Li"
+    ]
   },
   {
     "title": "A Necessary Message",
@@ -2361,11 +4917,26 @@
     ],
     "group": false,
     "open_list": false,
+    "page": "A Necessary Message",
+    "date": "2026-10-29",
+    "credits": [
+      "Chapters",
+      "Ben Hicks",
+      "Sofia Silvestri"
+    ],
+    "subtitles": [],
+    "compilations": [],
     "events": [
       "时间啊，向前！"
     ],
     "occasion": "",
-    "match": "unique_title"
+    "match": "unique_title",
+    "video": "https://www.bilibili.com/video/av117523525664920",
+    "composers": [
+      "Simon Jay",
+      "Luke Shrestha",
+      "Ben Hicks"
+    ]
   },
   {
     "title": "Тысячу лет спустя",
@@ -2375,11 +4946,26 @@
     ],
     "group": false,
     "open_list": false,
+    "page": "Тысячу лет спустя",
+    "date": "2026-11-01",
+    "credits": [
+      "Julia Avrutskaia",
+      "Sterling Maffe"
+    ],
+    "subtitles": [],
+    "compilations": [],
     "events": [
       "时间啊，向前！"
     ],
     "occasion": "",
-    "match": "unique_title"
+    "match": "unique_title",
+    "video": "https://www.bilibili.com/video/av117536662293551",
+    "composers": [
+      "Sterling Maffe"
+    ],
+    "lyricists": [
+      "Sterling Maffe"
+    ]
   },
   {
     "title": "[classified]entity.dominion.turmoil",
@@ -2389,11 +4975,27 @@
     ],
     "group": false,
     "open_list": false,
+    "page": "(classified)entity.dominion.turmoil",
+    "date": "2026-11-02",
+    "credits": [
+      "Denys Lyubimov.",
+      "迪悗",
+      "z1on",
+      "无糖宁宁子",
+      "ReStudio"
+    ],
+    "subtitles": [],
+    "compilations": [],
     "events": [
       "时间啊，向前！"
     ],
     "occasion": "",
-    "match": "unique_title"
+    "match": "unique_title",
+    "video": "https://www.bilibili.com/video/av117544396524097",
+    "composers": [
+      "迪悗",
+      "ReStudio"
+    ]
   },
   {
     "title": "午夜钟敲十三下",
@@ -2403,11 +5005,24 @@
     ],
     "group": false,
     "open_list": false,
+    "page": "午夜钟敲十三下",
+    "date": "2026-12-02",
+    "credits": [
+      "ゆっち",
+      "永島光(INSPION)",
+      "そうちょう"
+    ],
+    "subtitles": [],
+    "compilations": [],
     "events": [
       "星星不愿入睡"
     ],
     "occasion": "",
-    "match": "unique_title"
+    "match": "unique_title",
+    "video": "https://www.bilibili.com/video/av117711111850579",
+    "composers": [
+      "永島光(INSPION)"
+    ]
   },
   {
     "title": "December Will Shine",
@@ -2419,8 +5034,20 @@
     ],
     "group": false,
     "open_list": false,
+    "page": "December Will Shine",
+    "date": "2026-12-24",
+    "credits": [
+      "Alicia Santangeli",
+      "Joey Reda"
+    ],
+    "subtitles": [],
+    "compilations": [],
     "events": [],
     "occasion": "【圣诞节】",
-    "match": "unique_title"
+    "match": "unique_title",
+    "video": "https://www.bilibili.com/video/av117840094955551",
+    "composers": [
+      "Joey Reda"
+    ]
   }
 ]

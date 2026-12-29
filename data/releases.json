@@ -4,6 +4,8 @@
     "albumCid": "4527",
     "category": "游戏原声",
     "events": [],
+    "date": "2019-06-20",
+    "page": "明日方舟OST1",
     "match": "unique_title"
   },
   {
@@ -11,6 +13,8 @@
     "albumCid": "2469",
     "category": "游戏原声",
     "events": [],
+    "date": "2020-12-25",
+    "page": "明日方舟OST2",
     "match": "unique_title"
   },
   {
@@ -18,6 +22,8 @@
     "albumCid": "9399",
     "category": "游戏原声",
     "events": [],
+    "date": "2022-05-13",
+    "page": "明日方舟OST3",
     "match": "unique_title"
   },
   {
@@ -25,6 +31,8 @@
     "albumCid": "8939",
     "category": "游戏原声",
     "events": [],
+    "date": "2023-04-08",
+    "page": "明日方舟OST4",
     "match": "unique_title"
   },
   {
@@ -32,6 +40,8 @@
     "albumCid": "7772",
     "category": "游戏原声",
     "events": [],
+    "date": "2024-05-01",
+    "page": "慈悲灯塔OST",
     "match": "unique_title"
   },
   {
@@ -39,6 +49,8 @@
     "albumCid": "0239",
     "category": "游戏原声",
     "events": [],
+    "date": "2025-04-16",
+    "page": "明日方舟OST5",
     "match": "unique_title"
   },
   {
@@ -46,6 +58,8 @@
     "albumCid": "2443",
     "category": "游戏原声",
     "events": [],
+    "date": "2025-10-11",
+    "page": "反常光谱OST",
     "match": "unique_title"
   },
   {
@@ -53,6 +67,8 @@
     "albumCid": "4507",
     "category": "游戏原声",
     "events": [],
+    "date": "2026-05-04",
+    "page": "相变临界OST",
     "match": "unique_title"
   },
   {
@@ -62,6 +78,8 @@
     "events": [
       "骑兵与猎人"
     ],
+    "date": "2023-04-30",
+    "page": "骑兵与猎人OST",
     "match": "unique_title"
   },
   {
@@ -71,6 +89,8 @@
     "events": [
       "火蓝之心"
     ],
+    "date": "2019-10-18",
+    "page": "火蓝之心原声带",
     "match": "unique_title"
   },
   {
@@ -80,6 +100,8 @@
     "events": [
       "喧闹法则"
     ],
+    "date": "2023-04-30",
+    "page": "喧闹法则OST",
     "match": "unique_title"
   },
   {
@@ -89,6 +111,8 @@
     "events": [
       "生于黑夜"
     ],
+    "date": "2023-04-30",
+    "page": "生于黑夜OST",
     "match": "unique_title"
   },
   {
@@ -98,6 +122,8 @@
     "events": [
       "沃伦姆德的薄暮"
     ],
+    "date": "2023-04-30",
+    "page": "沃伦姆德的薄暮OST",
     "match": "unique_title"
   },
   {
@@ -107,6 +133,8 @@
     "events": [
       "密林悍将归来"
     ],
+    "date": "2023-04-30",
+    "page": "密林悍将归来OST",
     "match": "unique_title"
   },
   {
@@ -116,6 +144,8 @@
     "events": [
       "玛莉娅·临光"
     ],
+    "date": "2023-04-30",
+    "page": "玛莉娅·临光OST",
     "match": "unique_title"
   },
   {
@@ -125,6 +155,8 @@
     "events": [
       "孤岛风云"
     ],
+    "date": "2023-04-30",
+    "page": "孤岛风云OST",
     "match": "unique_title"
   },
   {
@@ -134,6 +166,8 @@
     "events": [
       "画中人"
     ],
+    "date": "2022-12-31",
+    "page": "画中人OST",
     "match": "unique_title"
   },
   {
@@ -143,6 +177,8 @@
     "events": [
       "源石尘行动"
     ],
+    "date": "2021-03-10",
+    "page": "源石尘行动OST",
     "match": "unique_title"
   },
   {
@@ -152,6 +188,8 @@
     "events": [
       "遗尘漫步"
     ],
+    "date": "2023-04-30",
+    "page": "遗尘漫步OST",
     "match": "unique_title"
   },
   {
@@ -161,6 +199,8 @@
     "events": [
       "覆潮之下"
     ],
+    "date": "2021-11-04",
+    "page": "Under Tides",
     "match": "unique_title"
   },
   {
@@ -170,6 +210,8 @@
     "events": [
       "覆潮之下"
     ],
+    "date": "2023-04-30",
+    "page": "覆潮之下OST",
     "match": "unique_title"
   },
   {
@@ -179,6 +221,8 @@
     "events": [
       "多索雷斯假日"
     ],
+    "date": "2022-07-27",
+    "page": "多索雷斯假日OST",
     "match": "unique_title"
   },
   {
@@ -188,6 +232,8 @@
     "events": [
       "长夜临光"
     ],
+    "date": "2022-09-23",
+    "page": "长夜临光OST",
     "match": "unique_title"
   },
   {
@@ -197,6 +243,8 @@
     "events": [
       "风雪过境"
     ],
+    "date": "2022-12-03",
+    "page": "风雪过境OST",
     "match": "unique_title"
   },
   {
@@ -206,6 +254,8 @@
     "events": [
       "将进酒"
     ],
+    "date": "2023-01-02",
+    "page": "将进酒OST",
     "match": "unique_title"
   },
   {
@@ -215,6 +265,8 @@
     "events": [
       "吾导先路"
     ],
+    "date": "2023-02-22",
+    "page": "吾导先路OST",
     "match": "unique_title"
   },
   {
@@ -224,6 +276,8 @@
     "events": [
       "愚人号"
     ],
+    "date": "2022-05-09",
+    "page": "愚人号OST",
     "match": "unique_title"
   },
   {
@@ -233,6 +287,8 @@
     "events": [
       "尘影余音"
     ],
+    "date": "2022-06-17",
+    "page": "尘影余音OST",
     "match": "unique_title"
   },
   {
@@ -242,6 +298,8 @@
     "events": [
       "绿野幻梦"
     ],
+    "date": "2022-07-13",
+    "page": "绿野幻梦OST",
     "match": "unique_title"
   },
   {
@@ -251,6 +309,8 @@
     "events": [
       "理想城：长夏狂欢季"
     ],
+    "date": "2022-08-19",
+    "page": "理想城：长夏狂欢季OST",
     "match": "unique_title"
   },
   {
@@ -260,6 +320,8 @@
     "events": [
       "叙拉古人"
     ],
+    "date": "2022-11-09",
+    "page": "叙拉古人OST",
     "match": "unique_title"
   },
   {
@@ -269,6 +331,8 @@
     "events": [
       "照我以火"
     ],
+    "date": "2022-12-23",
+    "page": "照我以火OST",
     "match": "unique_title"
   },
   {
@@ -278,6 +342,8 @@
     "events": [
       "登临意"
     ],
+    "date": "2023-01-25",
+    "page": "登临意OST",
     "match": "unique_title"
   },
   {
@@ -287,6 +353,8 @@
     "events": [
       "孤星"
     ],
+    "date": "2023-05-09",
+    "page": "孤星OST",
     "match": "unique_title"
   },
   {
@@ -296,6 +364,8 @@
     "events": [
       "空想花庭"
     ],
+    "date": "2023-06-16",
+    "page": "空想花庭OST",
     "match": "unique_title"
   },
   {
@@ -305,6 +375,8 @@
     "events": [
       "火山旅梦"
     ],
+    "date": "2023-08-09",
+    "page": "火山旅梦OST",
     "match": "unique_title"
   },
   {
@@ -314,6 +386,8 @@
     "events": [
       "不义之财"
     ],
+    "date": "2023-09-13",
+    "page": "不义之财OST",
     "match": "unique_title"
   },
   {
@@ -323,6 +397,8 @@
     "events": [
       "崔林特尔梅之金"
     ],
+    "date": "2023-11-09",
+    "page": "崔林特尔梅之金OST",
     "match": "unique_title"
   },
   {
@@ -332,6 +408,8 @@
     "events": [
       "银心湖列车"
     ],
+    "date": "2023-12-14",
+    "page": "银心湖列车OST",
     "match": "unique_title"
   },
   {
@@ -341,6 +419,8 @@
     "events": [
       "怀黍离"
     ],
+    "date": "2024-02-16",
+    "page": "怀黍离OST",
     "match": "unique_title"
   },
   {
@@ -350,6 +430,8 @@
     "events": [
       "水晶箭行动"
     ],
+    "date": "2024-03-15",
+    "page": "水晶箭行动OST",
     "match": "unique_title"
   },
   {
@@ -359,6 +441,8 @@
     "events": [
       "巴别塔"
     ],
+    "date": "2024-04-26",
+    "page": "巴别塔OST",
     "match": "unique_title"
   },
   {
@@ -368,6 +452,8 @@
     "events": [
       "生路"
     ],
+    "date": "2024-06-13",
+    "page": "生路OST",
     "match": "unique_title"
   },
   {
@@ -377,6 +463,8 @@
     "events": [
       "太阳甩在身后"
     ],
+    "date": "2024-08-09",
+    "page": "太阳甩在身后OST",
     "match": "unique_title"
   },
   {
@@ -386,6 +474,8 @@
     "events": [
       "泰拉饭"
     ],
+    "date": "2024-09-10",
+    "page": "泰拉饭OST",
     "match": "unique_title"
   },
   {
@@ -395,16 +485,20 @@
     "events": [
       "揭幕者们"
     ],
+    "date": "2024-11-16",
+    "page": "揭幕者们OST",
     "match": "unique_title"
   },
   {
     "title": "出苍白海OST",
-    "albumCid": null,
+    "albumCid": "8926",
     "category": "游戏原声",
     "events": [
       "出苍白海"
     ],
-    "match": "unlinked"
+    "date": "2024-12-13",
+    "page": "出苍白海OST",
+    "match": "alias"
   },
   {
     "title": "相见欢OST",
@@ -413,6 +507,8 @@
     "events": [
       "相见欢"
     ],
+    "date": "2025-01-30",
+    "page": "相见欢OST",
     "match": "unique_title"
   },
   {
@@ -422,6 +518,8 @@
     "events": [
       "挽歌燃烧殆尽"
     ],
+    "date": "2025-03-15",
+    "page": "挽歌燃烧殆尽OST",
     "match": "unique_title"
   },
   {
@@ -431,6 +529,8 @@
     "events": [
       "众生行记"
     ],
+    "date": "2025-05-04",
+    "page": "众生行记OST",
     "match": "unique_title"
   },
   {
@@ -440,6 +540,8 @@
     "events": [
       "红丝绒"
     ],
+    "date": "2025-06-07",
+    "page": "红丝绒OST",
     "match": "unique_title"
   },
   {
@@ -449,6 +551,8 @@
     "events": [
       "墟"
     ],
+    "date": "2025-08-04",
+    "page": "墟OST",
     "match": "unique_title"
   },
   {
@@ -458,6 +562,8 @@
     "events": [
       "无忧梦呓"
     ],
+    "date": "2025-09-07",
+    "page": "无忧梦呓OST",
     "match": "unique_title"
   },
   {
@@ -467,6 +573,8 @@
     "events": [
       "雪山降临1101"
     ],
+    "date": "2025-11-04",
+    "page": "雪山降临1101 OST",
     "match": "unique_title"
   },
   {
@@ -476,6 +584,8 @@
     "events": [
       "未许之地"
     ],
+    "date": "2025-12-07",
+    "page": "未许之地OST",
     "match": "unique_title"
   },
   {
@@ -485,6 +595,8 @@
     "events": [
       "雅赛努斯复仇记"
     ],
+    "date": "2026-01-11",
+    "page": "雅赛努斯复仇记OST",
     "match": "unique_title"
   },
   {
@@ -494,6 +606,8 @@
     "events": [
       "辞岁行"
     ],
+    "date": "2026-02-13",
+    "page": "辞岁行OST",
     "match": "unique_title"
   },
   {
@@ -503,6 +617,8 @@
     "events": [
       "人们，我们"
     ],
+    "date": "2026-04-09",
+    "page": "人们，我们OST",
     "match": "unique_title"
   },
   {
@@ -512,6 +628,8 @@
     "events": [
       "直到大地变成一颗酸橙"
     ],
+    "date": "2026-08-03",
+    "page": "直到大地变成一颗酸橙OST",
     "match": "unique_title"
   },
   {
@@ -521,6 +639,8 @@
     "events": [
       "月行水上"
     ],
+    "date": "2026-09-06",
+    "page": "月行水上OST",
     "match": "alias"
   },
   {
@@ -530,6 +650,8 @@
     "events": [
       "昨日海"
     ],
+    "date": "2026-10-11",
+    "page": "昨日海OST",
     "match": "unique_title"
   },
   {
@@ -539,6 +661,8 @@
     "events": [
       "时间啊，向前！"
     ],
+    "date": "2026-11-03",
+    "page": "时间啊，向前！OST",
     "match": "alias"
   },
   {
@@ -548,6 +672,8 @@
     "events": [
       "星星不愿入睡"
     ],
+    "date": "2026-12-04",
+    "page": "星星不愿入睡OST",
     "match": "unique_title"
   },
   {
@@ -557,6 +683,8 @@
     "events": [
       "踏寻往昔之风"
     ],
+    "date": "2021-11-04",
+    "page": "Rewinding Breeze",
     "match": "unique_title"
   },
   {
@@ -566,6 +694,8 @@
     "events": [
       "红松林"
     ],
+    "date": "2023-04-30",
+    "page": "红松林OST",
     "match": "unique_title"
   },
   {
@@ -575,6 +705,8 @@
     "events": [
       "阴云火花"
     ],
+    "date": "2023-04-30",
+    "page": "阴云火花OST",
     "match": "unique_title"
   },
   {
@@ -584,6 +716,8 @@
     "events": [
       "未尽篇章"
     ],
+    "date": "2023-04-30",
+    "page": "未尽篇章OST",
     "match": "unique_title"
   },
   {
@@ -593,6 +727,8 @@
     "events": [
       "日暮寻路"
     ],
+    "date": "2023-04-30",
+    "page": "日暮寻路OST",
     "match": "unique_title"
   },
   {
@@ -602,6 +738,8 @@
     "events": [
       "春分"
     ],
+    "date": "2023-02-15",
+    "page": "春分OST",
     "match": "unique_title"
   },
   {
@@ -611,6 +749,8 @@
     "events": [
       "去咧嘴谷"
     ],
+    "date": "2024-01-10",
+    "page": "去咧嘴谷OST",
     "match": "unique_title"
   },
   {
@@ -620,6 +760,8 @@
     "events": [
       "我们明日见"
     ],
+    "date": "2025-02-15",
+    "page": "我们明日见OST",
     "match": "unique_title"
   },
   {
@@ -629,6 +771,8 @@
     "events": [
       "镜中集"
     ],
+    "date": "2025-07-09",
+    "page": "镜中集OST",
     "match": "unique_title"
   },
   {
@@ -638,6 +782,8 @@
     "events": [
       "十字路口"
     ],
+    "date": "2026-03-12",
+    "page": "十字路口OST",
     "match": "unique_title"
   },
   {
@@ -647,6 +793,8 @@
     "events": [
       "丛林症结"
     ],
+    "date": "2026-07-12",
+    "page": "丛林症结OST",
     "match": "unique_title"
   },
   {
@@ -658,6 +806,8 @@
       "利刃行动",
       "燃灰行动"
     ],
+    "date": "2021-03-06",
+    "page": "危机合约 黄铁·利刃·燃灰OST",
     "match": "unique_title"
   },
   {
@@ -669,16 +819,20 @@
       "光谱行动",
       "蛮鳞行动"
     ],
+    "date": "2021-11-09",
+    "page": "危机合约铅封·光谱·蛮鳞OST",
     "match": "unique_title"
   },
   {
     "title": "危机合约松烟行动OST",
-    "albumCid": null,
+    "albumCid": "2464",
     "category": "游戏原声",
     "events": [
       "松烟行动"
     ],
-    "match": "unlinked"
+    "date": "2021-11-23",
+    "page": "危机合约松烟行动OST",
+    "match": "alias"
   },
   {
     "title": "危机合约寻昼行动OST",
@@ -687,6 +841,8 @@
     "events": [
       "寻昼行动"
     ],
+    "date": "2022-02-25",
+    "page": "危机合约寻昼行动OST",
     "match": "unique_title"
   },
   {
@@ -696,6 +852,8 @@
     "events": [
       "渊默行动"
     ],
+    "date": "2022-05-20",
+    "page": "危机合约渊默行动OST",
     "match": "unique_title"
   },
   {
@@ -705,6 +863,8 @@
     "events": [
       "尘环行动"
     ],
+    "date": "2022-08-26",
+    "page": "危机合约尘环行动OST",
     "match": "unique_title"
   },
   {
@@ -714,6 +874,8 @@
     "events": [
       "赝波行动"
     ],
+    "date": "2022-11-16",
+    "page": "危机合约赝波行动OST",
     "match": "unique_title"
   },
   {
@@ -723,6 +885,8 @@
     "events": [
       "起源行动"
     ],
+    "date": "2023-03-22",
+    "page": "危机合约起源行动OST",
     "match": "unique_title"
   },
   {
@@ -732,6 +896,8 @@
     "events": [
       "浊燃作战"
     ],
+    "date": "2023-11-22",
+    "page": "危机合约浊燃作战OST",
     "match": "unique_title"
   },
   {
@@ -741,6 +907,8 @@
     "events": [
       "潮曦作战"
     ],
+    "date": "2024-04-09",
+    "page": "危机合约潮曦作战OST",
     "match": "unique_title"
   },
   {
@@ -750,6 +918,8 @@
     "events": [
       "净罪作战"
     ],
+    "date": "2025-02-06",
+    "page": "危机合约净罪作战OST",
     "match": "unique_title"
   },
   {
@@ -759,6 +929,8 @@
     "events": [
       "弧光作战"
     ],
+    "date": "2025-08-17",
+    "page": "危机合约弧光作战OST",
     "match": "unique_title"
   },
   {
@@ -768,6 +940,8 @@
     "events": [
       "涤墨作战"
     ],
+    "date": "2026-06-29",
+    "page": "危机合约涤墨作战OST",
     "match": "alias"
   },
   {
@@ -777,6 +951,8 @@
     "events": [
       "傀影与猩红孤钻"
     ],
+    "date": "2022-06-01",
+    "page": "傀影与猩红孤钻OST",
     "match": "unique_title"
   },
   {
@@ -786,6 +962,8 @@
     "events": [
       "水月与深蓝之树"
     ],
+    "date": "2023-04-03",
+    "page": "水月与深蓝之树OST",
     "match": "unique_title"
   },
   {
@@ -795,6 +973,8 @@
     "events": [
       "刻俄柏的灰蕈迷境"
     ],
+    "date": "2023-07-08",
+    "page": "刻俄柏的灰蕈迷境OST",
     "match": "unique_title"
   },
   {
@@ -804,6 +984,8 @@
     "events": [
       "探索者的银凇止境"
     ],
+    "date": "2023-12-29",
+    "page": "探索者的银凇止境OST",
     "match": "unique_title"
   },
   {
@@ -813,6 +995,8 @@
     "events": [
       "萨卡兹的无终奇语"
     ],
+    "date": "2025-04-02",
+    "page": "萨卡兹的无终奇语OST",
     "match": "unique_title"
   },
   {
@@ -822,6 +1006,8 @@
     "events": [
       "岁的界园志异"
     ],
+    "date": "2026-03-23",
+    "page": "岁的界园志异OST",
     "match": "unique_title"
   },
   {
@@ -831,6 +1017,8 @@
     "events": [
       "沙中之火"
     ],
+    "date": "2023-01-30",
+    "page": "沙中之火OST",
     "match": "unique_title"
   },
   {
@@ -840,6 +1028,8 @@
     "events": [
       "重启锚点"
     ],
+    "date": "2026-05-17",
+    "page": "重启锚点OST",
     "match": "unique_title"
   },
   {
@@ -849,6 +1039,8 @@
     "events": [
       "促融共竞 #1"
     ],
+    "date": "2025-03-21",
+    "page": "促融共竞1 OST",
     "match": "unique_title"
   },
   {
@@ -858,6 +1050,8 @@
     "events": [
       "促融共竞 #2"
     ],
+    "date": "2025-10-23",
+    "page": "促融共竞2 OST",
     "match": "unique_title"
   },
   {
@@ -867,6 +1061,8 @@
     "events": [
       "矢量突破"
     ],
+    "date": "2024-09-28",
+    "page": "矢量突破OST",
     "match": "unique_title"
   },
   {
@@ -876,6 +1072,8 @@
     "events": [
       "矢量突破#1「无机物」"
     ],
+    "date": "2025-05-17",
+    "page": "矢量突破无机物OST",
     "match": "unique_title"
   },
   {
@@ -885,6 +1083,8 @@
     "events": [
       "矢量突破#2「巫术之夜」"
     ],
+    "date": "2026-02-27",
+    "page": "矢量突破巫术之夜OST",
     "match": "unique_title"
   },
   {
@@ -894,6 +1094,8 @@
     "events": [
       "矢量突破#3「拟生态」"
     ],
+    "date": "2026-10-02",
+    "page": "矢量突破拟生态OST",
     "match": "unique_title"
   },
   {
@@ -903,6 +1105,8 @@
     "events": [
       "卫戍协议"
     ],
+    "date": "2024-11-17",
+    "page": "卫戍协议OST",
     "match": "unique_title"
   },
   {
@@ -912,6 +1116,8 @@
     "events": [
       "卫戍协议：盟约"
     ],
+    "date": "2025-11-16",
+    "page": "卫戍协议：盟约OST",
     "match": "alias"
   },
   {
@@ -921,6 +1127,8 @@
     "events": [
       "卫戍协议·规程"
     ],
+    "date": "2026-11-10",
+    "page": "卫戍协议：规程OST",
     "match": "unique_title"
   },
   {
@@ -930,6 +1138,8 @@
     "events": [
       "争锋频道：青草城"
     ],
+    "date": "2025-04-27",
+    "page": "争锋频道：青草城OST",
     "match": "unique_title"
   },
   {
@@ -939,6 +1149,8 @@
     "events": [
       "次生预案"
     ],
+    "date": "2025-09-27",
+    "page": "次生预案OST",
     "match": "unique_title"
   },
   {
@@ -948,6 +1160,8 @@
     "events": [
       "阵地足球锦标"
     ],
+    "date": "2026-06-10",
+    "page": "阵地足球锦标OST",
     "match": "unique_title"
   },
   {
@@ -957,6 +1171,8 @@
     "events": [
       "奇象巡展"
     ],
+    "date": "2026-08-10",
+    "page": "奇象巡展OST",
     "match": "unique_title"
   },
   {
@@ -966,6 +1182,8 @@
     "events": [
       "逐影集趣"
     ],
+    "date": "2026-09-22",
+    "page": "逐影集趣OST",
     "match": "unique_title"
   },
   {
@@ -975,6 +1193,8 @@
     "events": [
       "视相博物馆：演化"
     ],
+    "date": "2026-10-26",
+    "page": "视相博物馆：演化OST",
     "match": "alias"
   },
   {
@@ -984,25 +1204,31 @@
     "events": [
       "泰拉 说唱之夜！"
     ],
+    "date": "2021-04-02",
+    "page": "Loyal to the beat",
     "match": "unique_title"
   },
   {
     "title": "狂弹要塞！罗德大兵集结",
-    "albumCid": null,
+    "albumCid": "7778",
     "category": "游戏原声",
     "events": [
       "狂弹要塞！罗德大兵集结！"
     ],
-    "match": "unlinked"
+    "date": "2023-04-01",
+    "page": "狂弹要塞！罗德大兵集结",
+    "match": "alias"
   },
   {
     "title": "最后的全能系美少女！ 主播U的每日泰拉分享 (真没跑路)",
-    "albumCid": null,
+    "albumCid": "4511",
     "category": "游戏原声",
     "events": [
       "主播U：全能系美少女"
     ],
-    "match": "unlinked"
+    "date": "2023-04-02",
+    "page": "最后的全能系美少女！主播U的每日泰拉分享 (真没跑路)",
+    "match": "alias"
   },
   {
     "title": "好得不能再好了！泰拉投资大师课",
@@ -1011,6 +1237,8 @@
     "events": [
       "好得不能再好了！泰拉投资大师课"
     ],
+    "date": "2024-04-02",
+    "page": "好得不能再好了！泰拉投资大师课",
     "match": "unique_title"
   },
   {
@@ -1020,6 +1248,8 @@
     "events": [
       "ARKnoNIGHTS"
     ],
+    "date": "2025-04-02",
+    "page": "ARKnoNIGHTS",
     "match": "unique_title"
   },
   {
@@ -1029,6 +1259,8 @@
     "events": [
       "Rhodes Island Epic 黑色博士坠落"
     ],
+    "date": "2026-04-02",
+    "page": "Rhodes Island Epic 黑色博士坠落",
     "match": "unique_title"
   },
   {
@@ -1036,6 +1268,8 @@
     "albumCid": null,
     "category": "SP专辑",
     "events": [],
+    "date": "2019-06-20",
+    "page": "龙门EP",
     "match": "unlinked"
   },
   {
@@ -1045,6 +1279,8 @@
     "events": [
       "音律联觉"
     ],
+    "date": "2021-06-12",
+    "page": "音律联觉原声EP",
     "match": "unique_title"
   },
   {
@@ -1054,6 +1290,8 @@
     "events": [
       "灯下定影"
     ],
+    "date": "2022-12-10",
+    "page": "音律联觉-灯下定影原声EP",
     "match": "alias"
   },
   {
@@ -1063,6 +1301,8 @@
     "events": [
       "愚夜密函"
     ],
+    "date": "2023-05-12",
+    "page": "音律联觉-愚夜密函原声EP",
     "match": "unique_title"
   },
   {
@@ -1072,6 +1312,8 @@
     "events": [
       "不觅浪尘"
     ],
+    "date": "2024-07-25",
+    "page": "音律联觉-不觅浪尘原声EP",
     "match": "unique_title"
   },
   {
@@ -1081,6 +1323,8 @@
     "events": [
       "熠曲丰碑"
     ],
+    "date": "2025-07-25",
+    "page": "音律联觉-熠曲丰碑原声EP",
     "match": "unique_title"
   },
   {
@@ -1090,6 +1334,8 @@
     "events": [
       "昔时我见"
     ],
+    "date": "2026-07-18",
+    "page": "音律联觉-昔时我见原声EP",
     "match": "unique_title"
   },
   {
@@ -1099,6 +1345,8 @@
     "events": [
       "焰烬曙明"
     ],
+    "date": "2025-09-06",
+    "page": "明日方舟：焰烬曙明OST",
     "match": "reviewed_album"
   },
   {
@@ -1108,6 +1356,8 @@
     "events": [
       "小刻的画图写话"
     ],
+    "date": "2024-01-12",
+    "page": "小刻的画图写话OST",
     "match": "reviewed_album"
   },
   {
@@ -1117,6 +1367,8 @@
     "events": [
       "冬隐归路"
     ],
+    "date": "2023-11-25",
+    "page": "明日方舟：冬隐归路OST",
     "match": "reviewed_album"
   },
   {
@@ -1126,6 +1378,8 @@
     "events": [
       "鲤氏侦探事务所"
     ],
+    "date": "2023-02-03",
+    "page": "鲤氏侦探事务所OST",
     "match": "reviewed_album"
   },
   {
@@ -1135,6 +1389,8 @@
     "events": [
       "明日方舟：黎明前奏"
     ],
+    "date": "2022-12-17",
+    "page": "明日方舟：黎明前奏OST",
     "match": "reviewed_album"
   }
 ]

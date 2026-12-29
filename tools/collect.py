@@ -10,10 +10,12 @@ import unicodedata
 from urllib.parse import quote, urlencode
 from urllib.request import Request, urlopen
 
+from .music_sources import PATH, page_name
+
 ROOT = Path(__file__).resolve().parents[1]
 CACHE, OUT = ROOT / ".cache", ROOT / "data"
 MSR = "https://monster-siren.hypergryph.com"
-# Keep the spelling in the catalog. Only group these variants for repeat avoidance.
+# Keep the MSR spelling. Each pairing is checked against its album in metadata.enrich.
 PAIR_HINTS = {
     "779457": "697684", "514532": "125061", "880336": "306818", "232282": "461171",
     "779487": "048794", "232203": "048746",
@@ -155,8 +157,24 @@ def bgm_rows(text, songs, by_name, page_id):
                    story_refs=len(links(story)), source=f"https://prts.wiki/id/{page_id}#{file}")
 
 
+def iso_date(value, year=""):
+    match = re.search(r"(\d{4})年\s*(\d+)月\s*(\d+)日", year + value)
+    return datetime(*map(int, match.groups())).date().isoformat() if match else None
+
+
+def credits(value):
+    names = re.split(r"<br\s*/?>|/|、", value)
+    return list(dict.fromkeys(plain(n).removeprefix("feat. ") for n in names
+                              if plain(n) not in ("", "-", "—", "塞壬唱片-MSR")))
+
+
 def ep_rows(text, by_name):
-    for title, _, cast, occasion, _, _ in table_lines(text):
+    for year, body in re.findall(r"(?ms)^=== (\d{4}) ===(.*?)(?=^=== |\Z)", text):
+        yield from ep_year(body, year, by_name)
+
+
+def ep_year(text, year, by_name):
+    for title, artist, cast, occasion, date, albums in table_lines(text):
         name = first_label(title)
         cid = unique(by_name, name)
         aliases = {"ManiFesto:": "ManiFesto", "碧い瞳の中に": "in your blue eyes"}
@@ -166,7 +184,10 @@ def ep_rows(text, by_name):
         names = re.split(r"[、，]", plain(re.sub(r"<br\s*/?>", "、", cast)))
         roles = [n.strip().removesuffix(" 等") for n in names if n.strip() not in ("", "-")]
         group = ":分类:" in cast or cast == "Alive Until Sunset"
+        subtitles = [plain(s) for s in re.split(r"<br\s*/?>", title)[1:] if "]]" not in s and plain(s)]
         yield dict(title=name, cid=cid, mv_cast=roles, group=group, open_list="等" in cast,
+                   page=page_name(title), date=iso_date(date, year+"年"), credits=credits(artist),
+                   subtitles=subtitles, compilations=links(albums),
                    events=links(occasion), occasion=occasion if occasion.startswith("【") else "",
                    match="unlinked" if not cid else "alias_review" if alias else "unique_title")
 
@@ -179,18 +200,26 @@ def albums_info(text, albums):
         "危机合约涤墨作战OST": "涤墨作战OST", "卫戍协议：盟约OST": "卫戍协议盟约OST",
         "视相博物馆：演化OST": "视相博物馆：演化",
         "音律联觉-灯下定影原声EP": "2022明日方舟音律联觉-灯下定影原声EP",
+        "出苍白海OST": "A Toda Vela", "危机合约松烟行动OST": "Operation Pine Soot",
+        "狂弹要塞！罗德大兵集结": "8-bit弹雨与断罪之拳",
+        "最后的全能系美少女！ 主播U的每日泰拉分享 (真没跑路)": "冉冉升起，直播新星",
     }
     ost = text.split("== OST ==")[1].split("== 单曲 ==")[0]
     sp = text.split("=== SP专辑 ===")[1].split("=== 黑胶唱片 ===")[0]
     for part, category in ((ost, "游戏原声"), (sp, "SP专辑")):
-        for title, _, last in table_lines(part):
+        for title, second, last in table_lines(part):
             name = first_label(title)
             aid = unique(album_names, aliases.get(name, name))
             yield dict(title=name, albumCid=aid, category=category, events=links(last),
-                       match="alias" if name in aliases else "unique_title" if aid else "unlinked")
+                       date=iso_date(second) or iso_date(last), page=page_name(title),
+                       match="unlinked" if not aid else "alias" if name in aliases else "unique_title")
+    dates = {first_label(title): iso_date(date) for title, date, *_ in
+             table_lines(text.split("=== 原声带 ===")[1])}
     for aid, name in albums.items():
         if name in {"明日方舟：黎明前奏OST", "冬隐归路OST", "焰烬曙明OST", "鲤氏侦探事务所OST", "小刻的画图写话OST"}:
-            yield dict(title=name, albumCid=aid, category="动画原声", events=[name[:-3]], match="reviewed_album")
+            page = "明日方舟：" + name if name in {"冬隐归路OST", "焰烬曙明OST"} else name
+            yield dict(title=name, albumCid=aid, category="动画原声", events=[name[:-3]],
+                       date=dates[page], page=page, match="reviewed_album")
 
 
 def singles(text, extra, by_name):
@@ -214,10 +243,15 @@ def singles(text, extra, by_name):
             if category == "纪念曲":
                 if len(cols) == 5:
                     event = plain(re.sub(r'^rowspan="\d+" \| ', '', cols.pop(0)))
-                yield row(first_label(cols[0]), category, event=event,
-                          role_refs=re.findall(r"\[\[([^|\]]+)\|", cols[1]))
+                yield row(first_label(cols[0]), category, event=event, date=iso_date(cols[2]),
+                          artist=plain(cols[1]), role_refs=re.findall(r"\[\[([^|\]]+)", cols[1]))
+            elif category == "季节单曲":
+                yield row(first_label(cols[1]), category, artist="梁邦彦", event=cols[0][0],
+                          date=iso_date(cols[2]), page=page_name(cols[1]))
             else:
-                yield row(first_label(cols[1 if category == "季节单曲" else 0]), category)
+                yield row(first_label(cols[0]), category, artist=plain(cols[1]),
+                          date=iso_date(cols[3 if category == "单曲" else 2]), page=page_name(cols[0]),
+                          event=plain(cols[3]) if category == "合作曲" else None)
     # Animation title themes have many releases per song. Retain a single
     # reference per show, theme and name, without merging e.g. Alive and ALIVE.
     seen = set()
@@ -230,7 +264,9 @@ def singles(text, extra, by_name):
             title = first_label(line.split("||")[0])
             if (show, use, title) not in seen:
                 seen.add((show, use, title))
-                yield dict(title=title, category="动画主题歌", show=show, use=use, name_candidate=None)
+                yield dict(title=title, category="动画主题歌", show=show, use=use, name_candidate=None,
+                           artist=plain(re.sub(r'^rowspan="\d+" \| ', '', line.split("||")[1].strip())),
+                           date=iso_date(line.split("||")[-1]), page=page_name(line))
 
 
 def build(inputs):
@@ -294,6 +330,8 @@ def build(inputs):
                            ep=ep.get("title"), mv_cast=ep.get("mv_cast", []),
                            ep_events=ep.get("events", []), bgm_rows=[x["row"] for x in rows],
                            flags=flags))
+    from .metadata import enrich
+    sources, album_refs = enrich(tracks, bgms, releases, eps, extras, json.loads(PATH.read_bytes()))
     linked = [r for r in bgms if r["cid"] in songs]
     # Exclude *all* ambiguous versions of the same ID from these screen counts.
     consistent = [r for r in linked if len(refs[r["cid"]]) == 1 and r["match"] == "consistent"
@@ -305,6 +343,7 @@ def build(inputs):
                 ("战斗", "剧情", "首页场景", "主界面", "地图", "登录", "结算", "基建", "采购中心"))}
     print_counts = {
         "msr_tracks": len(tracks), "msr_albums": len(albums),
+        "netease_album_links": sum("netease" in ref for ref in album_refs.values()),
         "distinct_titles": len(set(t["name"] for t in tracks)),
         "instrumental_suffix": sum(norm(t["name"]).endswith("(instrumental)") for t in tracks),
         "instrumentals_including_hints": sum(t["instrumental"] for t in tracks),
@@ -325,11 +364,13 @@ def build(inputs):
         "release_categories": dict(Counter(t["category"] for t in tracks if t["category"])),
         "release_events": sum(bool(t["release_contexts"]) for t in tracks),
         "extra_refs": dict(Counter(e["category"] for e in extras)),
+        "track_metadata": {key: sum(bool(t.get(key)) for t in tracks) for key in
+                           ("source", "date", "credits", "composers", "seconds", "anime", "concert")},
     }
     provenance = {
         "sources": {key: {"url": url, "fetched_utc": datetime.fromtimestamp(
             (CACHE / key).stat().st_mtime, timezone.utc).isoformat(timespec="seconds")}
-                    for key, url in URLS.items()},
+                    for key, url in URLS.items() if key in ("msr", "albums", "prts-html", *PAGES)},
         "wiki": {key: {"page": p["title"], "revision": p["revid"],
                        "url": f"https://prts.wiki/index.php?oldid={p['revid']}"}
                  for key, p in pages.items()},
@@ -337,8 +378,8 @@ def build(inputs):
                   "曲目和游戏素材权利归各权利人，未包含音频。",
         "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
     }
-    return {"summary": dict(counts=print_counts, **provenance), "tracks": tracks,
-            "bgm": bgms, "ep": eps, "releases": releases, "extra": extras,
+    return {"summary": dict(counts=print_counts, **provenance), "tracks": tracks, "sources": sources,
+            "bgm": bgms, "ep": eps, "releases": releases, "extra": extras, "album_links": album_refs,
             "pools": {"game_context": sorted(bgm_pool), "single_mv_cast": sorted(role_pool)}}
 
 
@@ -348,7 +389,11 @@ if __name__ == "__main__":
     modes.add_argument("--refresh", action="store_true", help="refetch public metadata sources")
     modes.add_argument("--offline", action="store_true", help="read cached responses only")
     args = parser.parse_args()
-    result = build({k: load(k, args.refresh, args.offline) for k in URLS})
+    inputs = {k: load(k, args.refresh, args.offline) for k in URLS}
+    if not args.offline and (args.refresh or not PATH.exists()):
+        from .music_sources import fetch
+        fetch()
+    result = build(inputs)
     OUT.mkdir(exist_ok=True)
     for key, data in result.items():
         (OUT / f"{key}.json").write_text(json.dumps(data, indent=2, ensure_ascii=False) + "\n", encoding="utf-8", newline="\n")
