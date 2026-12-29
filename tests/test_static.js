@@ -103,6 +103,18 @@ for(const engine of [quiz,fallback]) {
   }
 }
 const lib=quiz.library
+const setup={library:lib}
+require("node:vm").runInNewContext(load("web/setup.js"),setup)
+const defaults=setup.defaultSettings()
+assert.equal(defaults.mode,"fill")
+assert.equal(defaults.bank.preset,"event")
+const quickMenu=setup.presetOptions(defaults.mode,defaults.bank)
+assert.deepEqual([...quickMenu.matchAll(/value="([^"]+)"/g)].map(m=>m[1]),["all","event","ep","rogue"])
+assert.match(quickMenu,/value="event" selected>活动曲/)
+assert.ok(!quickMenu.includes("首"))
+assert.equal((setup.presetOptions("fill",{},true).match(/<option /g)||[]).length,lib.presets.length)
+assert.match(setup.presetOptions("fill",{preset:"boss"}),/value="boss" selected>BOSS 战/)
+assert.match(setup.presetOptions("fill",{include:["048713"]}),/selected value="custom">导入题库/)
 const all=lib.filter("title")
 const mixed=lib.filter("mixed")
 assert.deepEqual(lib.filter("fill"),mixed)

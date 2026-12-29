@@ -966,18 +966,21 @@ if (typeof module!=="undefined") module.exports=createStaticQuiz
 "use strict"
 
 function defaultSettings(){
-  return {mode:'mixed',length:10,seconds:15,limit:60,fromStart:false,bank:{}}
+  return {mode:'fill',length:10,seconds:15,limit:60,fromStart:false,bank:{preset:'event'}}
 }
 
 function presetOptions(mode,spec,editing=false){
+  const quick=['all','event','ep','rogue']
   const chosen=editing ? (spec.include?'import':spec.preset||'all') : library.describe(spec)
   const custom=editing ? chosen==='import' : !library.presets.some(([,label])=>label===chosen)
   let html=custom?'<option selected value="custom">'+(editing?'导入题库':chosen)+'</option>':''
   for(const [key,name] of library.presets){
-    const n=library.filter(mode,{preset:key}).length
     const selected=chosen===(editing?key:name)
+    // Keep an advanced preset visible only while it is the active deck.
+    if(!editing&&!selected&&!quick.includes(key))continue
+    const n=library.filter(mode,{preset:key}).length
     if(!n&&!selected)continue
-    html+='<option value="'+key+'" '+(selected?'selected':'')+'>'+name+(selected&&!editing?'':'　'+n+' 首')+'</option>'
+    html+='<option value="'+key+'" '+(selected?'selected':'')+'>'+name+(editing?'　'+n+' 首':'')+'</option>'
   }
   return html
 }
@@ -1045,6 +1048,11 @@ function initSetup(){
   const choices={length:[1,3,5,10,15,20,30,50],seconds:[3,5,10,15,20,30,45,60],limit:[10,15,20,30,45,60,90,120,180,300,0]}
   const defaults=defaultSettings()
   if(!Object.hasOwn(library.modes,settings.mode))settings=defaults
+  // The previous setup saved its defaults even when no controls were touched.
+  if(settings.mode==='mixed'&&!Object.keys(settings.bank).length){
+    settings.mode=defaults.mode
+    settings.bank=defaults.bank
+  }
   for(const [key,values] of Object.entries(choices)){
     const select=$(key)
     select.innerHTML=values.map(n=>'<option value="'+n+'">'+(n?n+(key==='length'?' 首':' 秒'):'不限时')+'</option>').join('')
@@ -1160,7 +1168,7 @@ function editBank(){
     setInfo('')
     resetControls()
   }
-  $('resetBank').onclick=()=>{spec={};mode=settings.mode;setInfo('');resetControls()}
+  $('resetBank').onclick=()=>{spec={preset:'all'};mode=settings.mode;setInfo('');resetControls()}
   $('clearFilters').onclick=()=>{
     spec=spec.include?{include:spec.include,exclude:spec.exclude}:{preset:spec.preset,exclude:spec.exclude}
     resetControls()
