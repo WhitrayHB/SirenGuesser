@@ -88,6 +88,7 @@ function createStaticQuiz(db, storage, endpoint="") {
     const deck=shuffle(library.filter(mode,bank))
     if (!deck.length) throw Error("请先选择有可用曲目的题库")
     game={game:token(),mode,length:Math.min(length,library.capacity(deck)),seconds,limit,fromStart,
+          bankLabel:library.describe(bank),
           deck,used:[],history:[]}
     nextRound()
   }
@@ -126,7 +127,7 @@ function createStaticQuiz(db, storage, endpoint="") {
       total:scores.reduce((n,v)=>n+v,0), limit:game.limit,number:history.length+Number(stage==="guess")}
     if (stage==="guess") Object.assign(state,{names,groups,remaining:remaining(),started:started!==null,canReplace:started===null && available()>0})
     if (stage==="result") state.result=history.at(-1)
-    if (stage==="end") state.history=history
+    if (stage==="end") Object.assign(state,{history,bankLabel:game.bankLabel,fromStart:game.fromStart})
     return state
   }
   function request(action, data) {

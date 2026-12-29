@@ -119,11 +119,12 @@ def render(data):
         return "data:" + kind + ";base64," + base64.b64encode(source(name).encode("utf-8")).decode()
 
     page = source("index.html").replace('"/icon.svg"', '"' + embed("icon.svg", "image/svg+xml") + '"')
-    for name in ["font.css", "ui.css", "setup.css"]:
+    for name in ["font.css", "ui.css", "setup.css", "library.css"]:
         page = page.replace(f'<link rel="stylesheet" href="/{name}">', "<style>" + source(name) + "</style>")
     scripts = ['<script src="./config.js"></script>',
                '<script type="application/json" id="catalog">' + pack(data) + '</script>']
-    for name in ["deck.js", "library.js", "static-engine.js", "setup.js", "client.js"]:
+    for name in ["texture.js", "deck.js", "library.js", "static-engine.js", "setup.js",
+                 "score-card.js", "score-share.js", "score-review.js", "client.js"]:
         page = page.replace(f'<script src="/{name}" defer></script>', "")
         body = source(name).replace('href="/OFL.txt" target="_blank"',
                                     'href="' + embed("OFL.txt", "text/plain") + '" download="OFL.txt"')

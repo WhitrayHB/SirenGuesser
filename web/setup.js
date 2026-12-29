@@ -26,7 +26,7 @@ function updateSetup(){
   const desc={
     title:'四选一猜歌名。答对 +10，答错或留空 0。',
     mixed:'选歌名、分类和出处。答对 +10，答错 −5，留空 0。',
-    fill:'从完整信息库搜索选填。答对 +10，答错或留空 0。'
+    fill:'搜索并选填信息。答对 +10，答错或留空 0。'
   }
   $('modeHelp').textContent=desc[mode]
   $('bankCount').textContent=list.length+' 首可选'
@@ -48,6 +48,7 @@ function syncSetup(){
 }
 
 function showSetup(){
+  clearResults()
   const returning=!!state
   if(dialog.open)dialog.close()
   if(returning){
@@ -75,6 +76,7 @@ function showSetup(){
 }
 
 function launch(){
+  $('toast').hidden=true
   change('new',settings)
   if(state?.stage==='guess')play()
 }
@@ -107,6 +109,18 @@ function initSetup(){
   $('resetSetup').onclick=()=>{settings=defaultSettings();syncSetup();notice('已恢复默认设置')}
   $('startGame').onclick=launch
   $('editBank').onclick=()=>editBank()
+  // Keep both ends of a long song list reachable from the bottom bar.
+  const jump=$('jumpBank')
+  const listObserver=new IntersectionObserver(([entry])=>{
+    jump.textContent=entry.isIntersecting?'改筛选':'看曲目'
+    jump.setAttribute('aria-controls',entry.isIntersecting?'bankTitle':'preview')
+  },{rootMargin:'0px 0px -115px'})
+  listObserver.observe($('preview'))
+  jump.onclick=()=>{
+    const target=$(jump.getAttribute('aria-controls'))
+    target.focus({preventScroll:true})
+    target.scrollIntoView({block:'start'})
+  }
 }
 
 function downloadBank(mode,list,format){
@@ -281,6 +295,24 @@ function openPicker(field){
   showModal('选填'+esc(field),'<div class="findLine"><input type="search" id="find" autocomplete="off" role="combobox" aria-controls="suggestions" aria-autocomplete="list" aria-expanded="true" aria-label="搜索'+esc(field)+'" placeholder="'+esc(placeholder)+'"><span id="timeLeft"></span></div>'+
     '<div id="found" role="status"></div><div id="suggestions" role="listbox" aria-label="'+esc(field)+'候选项"></div>')
   const input=$('find'), results=$('suggestions')
+  // Some mobile keyboards resize only the visual viewport, leaving the dialog behind them.
+  const viewport=window.visualViewport
+  if(viewport){
+    const fitPicker=()=>{
+      const bottom=Math.max(0,window.innerHeight-viewport.offsetTop-viewport.height)
+      dialog.style.setProperty('--keyboard-offset',bottom+'px')
+      dialog.style.setProperty('--visible-height',viewport.height+'px')
+    }
+    fitPicker()
+    viewport.addEventListener('resize',fitPicker)
+    viewport.addEventListener('scroll',fitPicker)
+    dialog.addEventListener('close',()=>{
+      viewport.removeEventListener('resize',fitPicker)
+      viewport.removeEventListener('scroll',fitPicker)
+      dialog.style.removeProperty('--keyboard-offset')
+      dialog.style.removeProperty('--visible-height')
+    },{once:true})
+  }
   function highlight(index){
     const prev=results.children[cursor]
     if(prev)prev.setAttribute('aria-selected','false')

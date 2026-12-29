@@ -1,172 +1,350 @@
-/* Pre-game controls share the turntable's footprint with the quiz. */
-::selection{background:#854124;color:#fff}
-:root{accent-color:var(--orange);caret-color:var(--orange);scrollbar-color:#66686e #1b1d20}
-input::placeholder{color:#aaacb4}
-input[type=checkbox]{width:18px;height:18px;flex:none;margin:0;cursor:pointer}
-input[type=search]{width:100%;min-width:0;min-height:46px;border:1px solid #484a51;border-radius:8px;background:#17181b;padding:9px 12px;font-size:16px}
-select{min-height:46px;padding:9px 12px;font-size:15px;border-color:#45474d}
-button,select,summary,input{scroll-margin-top:86px}
-button.quiet,.secondary{min-height:44px;font-size:14px;white-space:nowrap;gap:6px}
-button.quiet{color:#bbbcc4}
-.secondary{border:1px solid #494b51;border-radius:8px;padding:0 15px;background:#212327}
-.secondary:disabled,.quiet:disabled{opacity:.55}
-.quiet svg,.secondary svg{width:17px;height:17px}
-@media(hover:hover){
-  .quiet:enabled:hover{color:#fff}
-  .secondary:enabled:hover,select:hover,.fillField button:hover{background:#292b2f;border-color:#787b84}
-  .track:hover,[role=option]:hover{background:#2b2d31}
+/* The title and current draw stay together beneath the waveform.
+   In a round the same space belongs to the live turntable. */
+main:has(.preparing:not([hidden])) {
+  width: calc(100% - 2 * var(--gutter));
+  padding-block: 18px 32px;
 }
-.preparing{align-items:center}
-.preparing .deck{position:relative;top:0}
-.preparing :is(.discButton,.status,.controls){display:none}
-#deckSummary{display:flex;align-items:center;justify-content:space-between;gap:9px 18px;padding:20px 25px;min-height:94px;border-top:1px solid #ffffff10;background:linear-gradient(145deg,#242629,#191b1e)}
-#deckSummary>div:first-child{display:grid;gap:4px}
-#deckSummary strong{font-size:20px;font-weight:620;line-height:1.4}
-#clipSummary,#bankName{font-size:14px;line-height:1.5;color:#c4c6cc;font-variant-numeric:tabular-nums}
-#setup{min-width:0;align-self:stretch;display:flex;flex-direction:column;justify-content:space-between;gap:21px}
-#setup h1,#bankEditor h1{font-size:27px;font-weight:650;line-height:1.35;outline:none}
-#setup fieldset{margin:0;min-width:0}
-#setup legend,.lineLabel,#settingsGrid label,.filters>label,#facetFilters label{display:block;font-weight:550;font-size:15px}
-#setup legend,.lineLabel{padding:0;margin-bottom:9px}
-.lineLabel{display:flex;align-items:center;justify-content:space-between}
-.lineLabel span{font-size:13px;font-weight:500;color:#bbbdc6}
-#modes{padding:4px;border-radius:11px;gap:3px;background:#222428;border:1px solid #35373c}
-#modes span{display:grid;place-items:center;min-height:44px;border-color:transparent;background:transparent;color:#c4c6cc;font-weight:560;font-size:15px;padding:6px}
-#modes input:checked+span{background:#42454b;color:#fff;box-shadow:0 2px 6px #0003}
-#modes input:checked+span:before{content:"";position:absolute;height:3px;width:20px;bottom:0;border-radius:3px;background:var(--orange)}
-#modes input:focus-visible+span,#catFilters input:focus-visible+span{outline:2px solid #ffad86;outline-offset:1px}
-#modeHelp,#capacityHelp,#fileInfo{font-size:14px;line-height:1.65;color:#b7bac3;margin-top:10px}
-#capacityHelp{margin:0 0 10px;color:#ffb692}
-.bankLine{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:12px}
-#settingsGrid,#facetFilters,#catFilters{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
-#settingsGrid select,.filters select,.filters input[type=search]{margin-top:9px;font-weight:500}
-.toggle{display:flex;align-items:center;gap:10px;font-size:14px;color:#c9cbd1;cursor:pointer;min-height:44px;width:fit-content;margin-top:3px}
-#startGame{width:100%;min-height:55px;font-size:17px;gap:9px}
-#startGame svg{width:22px;height:22px}
-#steps{min-width:0;overflow:hidden}
-.modalHead button,nav button{min-width:44px;min-height:44px}
-#toast{max-width:92vw;width:max-content}
-#volumeBtn,.replay{width:44px;height:44px}
-.controls{gap:10px}
-#mediaError button{min-height:44px}
-#quiz .detailRow{flex-wrap:wrap}
-#quiz .detailRow label{flex:1 1 130px}
+#board.preparing {
+  grid-template-columns: minmax(0,1fr) clamp(456px,42vw,640px);
+  gap: 2vw;
+  align-items: end;
+}
+#deckSummary {
+  min-width: 0;
+  color: #fff;
+  text-shadow: 0 3px 12px #0009;
+}
+.edition,.spec { display: flex; align-items: center }
+.edition { gap: 15px; font-size: clamp(12px,1vw,16px); font-weight: 650; letter-spacing: .26em }
+.edition svg { color: var(--signal); width: 3.8em }
+#deckSummary h1 {
+  margin: .16em 0 .34em -.04em;
+  font-size: clamp(38px,5.25vw,94px);
+  letter-spacing: .005em;
+  line-height: 1.15;
+  font-weight: 900;
+  -webkit-text-stroke: .025em;
+}
+#deckSummary h1 span { color: var(--signal); margin-left: .06em }
+.spec { flex-wrap: wrap; gap: 6px 13px; font-size: clamp(15px,1.15vw,18px); font-weight: 500 }
+.spec svg { width: 1.45em; height: 1.45em }
+#bankName { font-size: 1.12em }
+.spec span { border-left: 1px solid #ffffff85; padding-left: 13px; line-height: 1.05 }
+#setup {
+  --pad: clamp(20px,1.8vw,30px);
+  --section: clamp(12px,1.8svh,20px);
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: var(--section);
+}
+.modePanel,.parameters,#startGame {
+  box-shadow: 0 9px 24px #03040638;
+}
+.modePanel,.parameters {
+  background: linear-gradient(105deg,#22262bf5,#15181ced);
+  border: 1px solid var(--rule);
+  padding: 0 var(--pad);
+  backdrop-filter: blur(14px);
+}
+#setup .label { min-height: clamp(58px,7svh,74px) }
+#setup .label h2 { font-size: clamp(21px,1.65vw,27px); letter-spacing: .045em }
+#setup h2::before { margin-right: 2px }
+#setup fieldset { min-width: 0; padding: 0; margin: 0; border: 0 }
+#modes,#settingsGrid,.bankLine { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 10px }
+#modes label { cursor: pointer; position: relative }
+#modes input { position: absolute; width: 100%; height: 100%; inset: 0; opacity: 0; margin: 0; cursor: pointer }
+#modes span {
+  display: flex;
+  flex-direction: column;
+  min-height: clamp(96px,12svh,132px);
+  height: 100%;
+  padding: 10px 5px;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  background: linear-gradient(120deg,#41454b,#303338);
+  border: 1px solid #ffffff26;
+  font-size: clamp(17px,1.32vw,21px);
+  font-weight: 700;
+  letter-spacing: .04em;
+  transition: color .16s, border-color .16s;
+}
+#modes svg:first-child { width: clamp(46px,5.7svh,64px); transition: transform .24s var(--ease) }
+#modes svg:last-child {
+  position: absolute;
+  display: none;
+  width: 17px;
+  height: 17px;
+  top: 1px;
+  right: 1px;
+  stroke-width: 3.5;
+}
+@media (hover:hover) {
+  #modes label:hover span { border-color: var(--ink) }
+  #modes label:hover svg:first-child { transform: translateY(-3px) }
+}
+#modes input:checked+span {
+  background: var(--ink);
+  border-color: transparent;
+  color: var(--ground);
+  box-shadow: inset 0 -4px var(--signal);
+}
+#modes input:checked+span::after {
+  position: absolute;
+  content: "";
+  right: 0;
+  top: 0;
+  border: 17px solid transparent;
+  border-color: var(--signal) var(--signal) transparent transparent;
+}
+#modes input:checked+span svg:last-child { display: block; z-index: 1 }
+#modes input:focus-visible+span { outline: 3px solid var(--focus); outline-offset: 3px }
+.ruleNote {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  line-height: 1.55;
+  min-height: clamp(50px,6svh,64px);
+  padding-block: 9px;
+  font-size: 14px;
+  color: #d7d9dc;
+}
+.ruleNote svg { width: 17px; height: 17px }
+.parameters { padding-bottom: 8px }
+.parameters .label { border-bottom: 1px solid var(--rule); margin-bottom: var(--section) }
+#settingsGrid { margin-top: var(--section) }
+#settingsGrid label,.parameters .lineLabel { font-size: 15px; font-weight: 550; color: #e1e3e6 }
+#settingsGrid select { margin-top: 7px }
+#bankCount { color: var(--signal); font-size: 14px; font-weight: 600 }
+.bankLine { margin-top: 7px }
+#preset { grid-column: span 2 }
+#setup select { color: var(--ink); font-weight: 600; border-color: #ffffff24; min-height: 48px }
+#setup select:hover { border-color: var(--muted) }
+#editBank { font-size: 15px; font-weight: 550; padding-inline: 6px; background: transparent; border-color: #ffffff75 }
+#editBank:hover { background: var(--ink); color: var(--ground) }
+.toggle { display: flex; align-items: center; width: fit-content; gap: 10px; min-height: 44px; margin-top: 6px; cursor: pointer; font-size: 14px }
+#fromStart { appearance: none; width: 36px; height: 18px; background: var(--edge); padding: 3px }
+#fromStart::before { content: ""; display: block; background: var(--ink); width: 14px; height: 100%; transition: transform .2s var(--ease) }
+#fromStart:checked { background: var(--signal) }
+#fromStart:checked::before { transform: translateX(16px); background: var(--ground) }
+#capacityHelp { padding: 10px var(--pad); background: var(--ground); font-size: 14px; color: var(--accent) }
+#startGame {
+  position: relative;
+  width: 100%;
+  justify-content: start;
+  min-height: clamp(70px,8.7svh,96px);
+  padding-inline: var(--pad);
+  font-size: clamp(28px,2.1vw,36px);
+  letter-spacing: .08em;
+  isolation: isolate;
+}
+#startGame small { font-size: .45em; margin-top: .62em; letter-spacing: .14em }
+#startGame svg { margin-left: auto; width: 1.38em; height: 1.38em; transition: transform .24s var(--ease) }
+#startGame:enabled:hover svg { transform: translateX(5px) }
+#startGame::after {
+  content: "";
+  position: absolute;
+  inset: 0 0 0 auto;
+  z-index: -1;
+  width: 44%;
+  background: linear-gradient(117deg,transparent 0 38%,#12141617 38% 40%,transparent 40% 42%,#12141617 42% 48%,transparent 48% 50%,#12141617 50%);
+}
+body:has(.preparing:not([hidden])) footer {
+  background: transparent;
+  justify-content: flex-start;
+  padding: 0 var(--gutter) max(10px,env(safe-area-inset-bottom));
+  color: #dadce0;
+}
 
-/* Deck editor */
-main:has(#bankEditor:not([hidden])){margin-top:0;padding-top:0}
-.bankHead{padding:12px 0;position:sticky;top:0;background:var(--bg);z-index:3;border-bottom:1px solid var(--line)}
-.bankHead h1{flex:1;margin-left:15px}
-.bankHead .primary{flex:none;min-height:44px;padding:9px 20px}
-.bankTools,.pager{display:flex;align-items:center;gap:10px}
-.bankTools{margin:20px 0}
-#draftName{margin-right:auto;color:#c4c6cc;font-size:14px;font-variant-numeric:tabular-nums}
-#fileInfo{margin:0 0 20px}
-#fileInfo.bad{color:#ff967f}
-.bankBody{display:grid;grid-template-columns:minmax(310px,36%) 1fr;gap:clamp(36px,5vw,74px);align-items:start}
-.bankBody h2{font-size:18px}
-.filters,#preview,.track>span,.filters label{min-width:0}
-.filters{display:grid;grid-template-columns:100%;gap:18px}
-#facetFilters,#catFilters{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}
-#catFilters label{cursor:pointer;position:relative}
-#catFilters input{position:absolute;opacity:0}
-#catFilters span{border:1px solid #42444b;display:grid;place-items:center;font-size:14px;color:#d3d5db;min-height:44px;border-radius:8px;background:var(--panel)}
-#catFilters :checked+span{border-color:var(--orange);color:#ff946a;background:#32211b}
-#catFilters svg,.category svg:last-child{display:none;position:absolute;width:16px;height:16px;stroke-width:2.3}
-#catFilters :checked+span svg{display:block;left:10px}
-#moreFilters{border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
-#moreFilters summary{padding:15px 0}
-#facetFilters{padding:5px 0 20px;gap:14px}
-#facetFilters label{font-size:14px}
-#clearFilters{justify-self:start;margin-top:-14px}
-#preview{scroll-margin-top:80px}
-#draftName{line-height:1.6}
-.category{position:relative;min-width:0}
-.category[aria-pressed=true] svg:last-child{display:block;right:5px;top:5px}
-#dialog:has(#find){overflow:hidden}
-#dialog:has(#find) .modalHead{margin-bottom:10px}
-#dialog:has(#find) #suggestions{max-height:clamp(45px,calc(80dvh - 190px),360px)}
-@media(max-height:360px){#dialog:has(#find){max-height:96dvh;overflow:auto;padding:12px}}
-.track{display:flex;gap:14px;align-items:center;padding:12px 4px;border-bottom:1px solid var(--line);cursor:pointer;min-height:61px}
-.track>span{display:grid;gap:5px;flex:1;overflow-wrap:anywhere}
-.track b{font-weight:550;font-size:16px}
-.track small,.empty,.pager,#found{font-size:13px;color:#b0b2bc;line-height:1.5}
-.track small:last-child{font-variant-numeric:tabular-nums}
-.track:has(input:not(:checked)) b{color:var(--muted);text-decoration:line-through}
-.empty{text-align:center;font-size:15px;padding:48px 15px;background:#ffffff04}
-.pager{padding:20px 0;justify-content:space-between}
+/* Search picker */
+.fillField,.findLine { display: flex; gap: 9px; align-items: center; min-width: 0 }
+.fillField button:first-child { flex: 1; justify-content: start; text-align: left; min-width: 0; overflow-wrap: anywhere; padding: 10px 13px }
+.fillField button+button { min-width: 46px }
+.fillField button:only-child,.fillField svg { color: var(--muted) }
+.fillGroup { display: grid; gap: 12px; border-top: 1px solid var(--rule); padding-top: 18px; margin-top: 18px }
+.fillGroup h3 { font-size: 16px }
+.fillGroup>div { display: grid; grid-template-columns: minmax(104px,30%) minmax(0,1fr); align-items: center; gap: 10px }
+.fillGroup>div>span { font-size: 14px; color: var(--muted) }
+.findLine span { white-space: nowrap; color: var(--signal) }
+#found { padding: 12px 0; font-size: 13px; line-height: 1.5; color: var(--muted) }
+#suggestions { max-height: clamp(48px, 80dvh - 200px, 380px); overflow: auto; overscroll-behavior: contain }
+[role=option] { min-height: 46px; padding: 12px; line-height: 1.35; overflow-wrap: anywhere; cursor: pointer; scroll-margin: 0 }
+@media (hover:hover) { [role=option]:hover { background: var(--field) } }
+[role=option][aria-selected=true] { background: var(--ink); color: var(--ground); font-weight: 600 }
 
-/* Filling answers */
-.fillField,.findLine{display:flex;gap:9px;align-items:center;min-width:0}
-.fillField button{background:var(--panel);border:1px solid #474a51;border-radius:8px;min-height:46px}
-.fillField button:first-child{flex:1;justify-content:start;text-align:left;min-width:0;overflow-wrap:anywhere;padding:10px 13px}
-.fillField button+button{min-width:44px;color:#bfc2cb}
-.fillField button:only-child,.fillField svg{color:#b9bcc5}
-.fillGroup{display:grid;gap:12px;border-top:1px solid var(--line);padding-top:18px;margin-top:18px}
-.fillGroup h3{font-size:16px}
-.fillGroup>div{display:grid;grid-template-columns:minmax(104px,30%) minmax(0,1fr);align-items:center;gap:10px}
-.fillGroup>div>span{font-size:14px;color:#cbccd0}
-.findLine span{font-variant-numeric:tabular-nums;white-space:nowrap;color:#ffae89}
-#found{padding:12px 0}
-#suggestions{max-height:min(38dvh,350px);overflow:auto;overscroll-behavior:contain}
-[role=option]{min-height:44px;padding:12px;line-height:1.35;border-radius:6px;overflow-wrap:anywhere;cursor:pointer}
-[role=option][aria-selected=true]{background:#493025;color:#ffb494;outline:1px solid #f99362;outline-offset:-1px}
-@media(max-width:1000px){#setup{gap:15px}#deckSummary{padding:16px}#settingsGrid{gap:9px}}
-@media(max-width:890px){
-  .preparing{margin-top:19px;gap:17px}
-  #deckSummary{flex:1;align-self:stretch;justify-content:center;flex-direction:column;align-items:start;background:none;padding:11px 15px;gap:3px;border:none}
-  #bankName,#clipSummary{font-size:13px}
-  #setup h1,#bankEditor h1{font-size:23px}
-  #setup{gap:17px}
-  #modeHelp{margin-top:7px}
-  .bankBody{display:block}
-  .filters{gap:15px}
-  .bankHead h1{margin:0;text-align:center}
-  .bankTools{flex-wrap:wrap;gap:8px;margin:14px 0}
-  .bankTools span{width:100%;margin-bottom:4px}
-  .bankTools button{flex:1;padding:0 7px;font-size:13px}
-  #preview{border-top:1px solid var(--line);margin-top:10px;padding-top:8px}
-  #quiz .detailRow label{flex-basis:120px}
-  #steps:has(:nth-child(31)){gap:1px}
-  #mediaError{gap:6px}
-  #mediaError button{margin:1px;padding:4px 7px}
-  #dialog{padding:20px}
+@media (min-width: 761px) and (max-height: 790px) {
+  main:has(.preparing:not([hidden])) { padding-block: 12px 18px }
+  #setup { --section: 12px }
+  #setup .label { min-height: 52px }
+  #modes span { min-height: 92px; gap: 3px }
+  #modes svg:first-child { width: 44px }
+  .ruleNote { min-height: 44px }
+  #setup select { min-height: 44px }
+  .toggle { margin-top: 3px }
+  #startGame { min-height: 66px }
 }
-@media(max-width:610px){
-  nav{gap:0}
-  #setup{gap:14px}
-  #setup legend,.lineLabel,#settingsGrid label{font-size:14px}
-  #setup legend,.lineLabel{margin-bottom:7px}
-  #settingsGrid select{margin-top:7px}
-  select{padding:8px 7px}
-  .bankLine{gap:8px}
-  .bankLine button{padding:0 10px}
-  #setup .toggle{margin-top:0}
-  #startGame{min-height:51px}
-  .bankTools button svg{display:none}
-  .bankHead .primary{font-size:14px;padding:8px 12px}
-  #steps{gap:1px}
-  .track{gap:10px}
-  #cats{grid-template-columns:repeat(4,minmax(0,1fr))}
-  .category{line-height:1.35;text-wrap:balance}
-  #progress{scroll-margin-top:0}
-  #modeHelp{min-height:3.3em;text-wrap:balance}
-  #catFilters span{font-size:13px}
-  #catFilters :checked+span svg{left:6px}
-  .category svg:last-child{width:14px;height:14px;top:4px;right:4px}
+@media (min-width: 761px) and (max-width: 1020px) {
+  :root { --gutter: 3.5vw }
+  #board.preparing { grid-template-columns: minmax(0,1fr) max(390px,48vw) }
+  #deckSummary h1 { font-size: 5.8vw }
+  .spec { font-size: 14px; gap: 6px 9px }
+  .spec span { padding-left: 9px }
+  #clipSummary { width: 100%; border: 0; padding: 6px 0 0 }
+  #setup { --pad: 16px }
+  #modes,#settingsGrid,.bankLine { gap: 7px }
+  #editBank { font-size: 14px; gap: 5px }
+  #settingsGrid select { padding-left: 9px; padding-right: 24px; background-position: right 8px center }
 }
-@media(max-width:380px){
-  .brand{font-size:18px;gap:4px}
-  .brand img{width:25px}
-  #setup h1,#bankEditor h1{font-size:21px}
-  #modes span{font-size:14px;padding:4px}
-  #clipSummary{font-size:12px}
-  .bankHead .primary{padding:8px}
-  .bankBody h2{font-size:16px}
-  .bankTools button{font-size:12px;padding:0 4px}
-  #cats{grid-template-columns:repeat(4,minmax(0,1fr));gap:6px}
-  #steps{display:none}
-  #progress{justify-content:space-between}
-  #volumeBtn,.replay{width:38px}
-  .controls{padding:8px}
-  #mediaError button{min-height:34px}
+@media (min-width: 761px) and (max-height: 670px) {
+  #board.preparing { align-items: center }
+  #setup { --section: 9px }
+  #setup .label { min-height: 44px }
+  #modes span { flex-direction: row; gap: 6px; min-height: 58px; font-size: 16px }
+  #modes svg:first-child { width: 29px }
+  #modes input:checked+span::after { border-width: 10px }
+  #modes svg:last-child { width: 11px; height: 11px }
+  #startGame { min-height: 54px; font-size: 24px }
+  .startBar { position: sticky; bottom: 6px; z-index: 1 }
+}
+@media (max-width: 760px) {
+  body:has(.preparing:not([hidden])) {
+    --cover: clamp(244px,min(40svh,100svh - 554px),420px);
+    background: var(--ground);
+  }
+  body:has(.preparing:not([hidden])) #texture {
+    position: absolute;
+    height: calc(var(--cover) + env(safe-area-inset-top));
+    mask-image: linear-gradient(black 45%, transparent 98%);
+  }
+  main:has(.preparing:not([hidden])) { width: min(100%,var(--measure)); padding: 0 }
+  #board.preparing { align-items: stretch; gap: 0 }
+  #deckSummary {
+    display: flex;
+    flex-direction: column;
+    justify-content: end;
+    padding: 0 var(--inset) 10px;
+    min-height: calc(var(--cover) - 56px);
+  }
+  .edition { font-size: 10px; gap: 9px }
+  .edition svg { height: 15px }
+  #deckSummary h1 { font-size: clamp(32px,9.8vw,48px); margin: .12em 0 .26em }
+  .spec { font-size: 13px; gap: 6px 8px; line-height: 1.2 }
+  .spec span { padding-left: 8px }
+  .spec svg { width: 18px; height: 18px }
+  #setup { --pad: var(--inset); --section: 12px; flex: 1; gap: 0 }
+  #setup .label { min-height: 47px }
+  #setup .label h2 { font-size: 18px; gap: 8px }
+  .modePanel,.parameters { background: transparent; backdrop-filter: none; box-shadow: none; border: 0 }
+  .parameters .label { border-block: 1px solid var(--rule) }
+  #modes,#settingsGrid,.bankLine { gap: 7px }
+  #modes span { font-size: 15px; min-height: 80px; gap: 4px; padding: 6px 2px }
+  #modes svg:first-child { width: 38px }
+  #modes input:checked+span::after { border-width: 13px }
+  #modes svg:last-child { width: 13px; height: 13px }
+  .ruleNote { font-size: 13px; min-height: 44px; gap: 6px }
+  .ruleNote svg { width: 15px; height: 15px }
+  #settingsGrid label,.parameters .lineLabel,#bankCount { font-size: 14px }
+  #settingsGrid select,.bankLine,.toggle { margin-top: 5px }
+  #setup select { min-height: 44px }
+  select { padding: 8px 24px 8px 9px; background-position: right 8px center; background-size: 11px 7px }
+  #editBank { font-size: 14px; padding: 0 3px; gap: 5px }
+  .parameters { padding-bottom: 0 }
+  .startBar { margin-top: auto; position: sticky; bottom: 0; padding: 7px var(--pad) var(--safe); background: var(--ground); z-index: 2 }
+  #startGame { min-height: 56px; font-size: 22px; gap: 10px }
+  #capacityHelp { padding: 3px 0 10px }
+  body:has(.preparing:not([hidden])) footer { justify-content: center; gap: 0 10px; padding: 0 8px env(safe-area-inset-bottom) }
+  #suggestions { height: clamp(48px, var(--visible-height,100dvh) - 220px, 330px); max-height: none }
+}
+@media (max-width: 380px) {
+  .spec { font-size: 12px; gap: 5px }
+  .spec span { padding-left: 6px }
+  #editBank { font-size: 13px }
+  #editBank svg { display: none }
+  #settingsGrid select { font-size: 15px; padding-left: 7px }
+  .ruleNote svg { display: none }
+}
+@media (max-width: 760px) and (max-height: 750px) {
+  body:has(.preparing:not([hidden])) { --cover: 34svh }
+  #setup { --section: 8px }
+  #setup .label { min-height: 44px }
+  #deckSummary { padding-bottom: 0 }
+  #deckSummary h1 { font-size: clamp(28px,8.4vw,38px) }
+  .edition { display: none }
+  #modes span { min-height: 54px; flex-direction: row; font-size: 14px }
+  #modes svg:first-child { width: 24px }
+  #modes input:checked+span::after { border-width: 9px }
+  #modes svg:last-child { width: 10px; height: 10px }
+  .ruleNote { min-height: 36px; padding: 6px 0 }
+  .toggle { margin-top: 0 }
+  #startGame { min-height: 48px; font-size: 20px }
+  .startBar { padding-top: 2px }
+}
+@media (max-width: 760px) and (max-height: 620px) {
+  body:has(.preparing:not([hidden])) { --cover: max(150px,29svh) }
+  .parameters .label { display: none }
+  #modes span { min-height: 44px }
+  .ruleNote { margin-bottom: 5px }
+  #deckSummary h1 { font-size: 26px }
+}
+@media (max-width: 360px) and (max-height: 750px) {
+  #modes svg:first-child { display: none }
+}
+/* Keep all controls alongside the waveform on short landscape screens. */
+@media (min-width: 650px) and (max-height: 540px) {
+  body:has(.preparing:not([hidden])) {
+    --gutter: 2.5vw;
+    --menu: max(334px,48vw);
+    --cover: 100svh;
+  }
+  body:has(.preparing:not([hidden])) #texture { position: fixed; mask-image: none }
+  body:has(.preparing:not([hidden])) header {
+    position: absolute;
+    inset: 0 calc(var(--menu) + 5vw + env(safe-area-inset-right)) auto env(safe-area-inset-left);
+    z-index: 1;
+  }
+  .headerInner:has(#toSetup[hidden]) { min-height: 56px; padding: 0 0 0 var(--gutter) }
+  .headerInner:has(#toSetup[hidden]) .brand { gap: 6px; font-size: 19px }
+  .headerInner:has(#toSetup[hidden]) .brand img { width: 32px }
+  .headerInner:has(#toSetup[hidden]) nav button { padding: 0 }
+  .headerInner:has(#toSetup[hidden]) nav span { display: none }
+  main:has(.preparing:not([hidden])) {
+    padding-block: max(6px,env(safe-area-inset-top)) max(6px,env(safe-area-inset-bottom));
+    width: calc(100% - 2 * var(--gutter));
+    min-height: 100svh;
+    display: grid;
+    align-items: center;
+    flex: none;
+  }
+  #board.preparing { display: grid; grid-template-columns: minmax(0,1fr) var(--menu); gap: 2.5vw; align-items: end }
+  #deckSummary { display: block; min-height: 0; padding: 0 0 8px; position: sticky; bottom: 0 }
+  #deckSummary h1 { font-size: 4.6vw }
+  .edition { display: flex; font-size: 10px }
+  .spec { font-size: 13px; gap: 5px }
+  #clipSummary { width: 100%; border: none; padding: 3px 0 0 }
+  #setup { --pad: 13px; --section: 6px; gap: 6px }
+  .modePanel,.parameters { background: var(--panel); padding-inline: var(--pad) }
+  #setup .label { min-height: 44px }
+  #setup .label h2 { font-size: 17px }
+  #modes { gap: 6px }
+  #modes span { min-height: 44px; padding: 4px 1px; font-size: 14px; flex-direction: row }
+  #modes svg:first-child { width: 22px }
+  #modes svg:last-child { width: 10px; height: 10px }
+  #modes input:checked+span::after { border-width: 9px }
+  .ruleNote { min-height: 32px; margin: 0; padding: 4px 0; font-size: 13px }
+  .ruleNote svg,.parameters .label { display: none }
+  .parameters { padding-block: 7px 0 }
+  .parameters .lineLabel,#settingsGrid label,#bankCount,#editBank { font-size: 13px }
+  .bankLine,#settingsGrid select { margin-top: 3px }
+  #editBank svg { display: none }
+  #setup select,#editBank { min-height: 44px }
+  .toggle { margin: 0; font-size: 13px }
+  .startBar { padding: 0; position: static }
+  #startGame { min-height: 46px; font-size: 21px; padding-block: 6px }
+}
+@media (max-height: 360px) { dialog:has(#find) { max-height: 96dvh; padding-block: 6px } }
+@media (forced-colors: active) {
+  #fromStart { appearance: auto }
+  #fromStart::before { display: none }
+  #modes input:checked+span { outline: 2px solid Highlight; outline-offset: -3px }
 }

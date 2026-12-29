@@ -2,91 +2,124 @@
 <html lang="zh-CN">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="theme-color" content="#111214">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,interactive-widget=resizes-content">
+<meta name="theme-color" content="#101114">
 <title>SirenGuesser · 明日方舟猜歌</title>
 <link rel="icon" href="/icon.svg">
 <link rel="stylesheet" href="/font.css">
 <link rel="stylesheet" href="/ui.css">
 <link rel="stylesheet" href="/setup.css">
+<link rel="stylesheet" href="/library.css">
+<script src="/texture.js" defer></script>
 <script src="/deck.js" defer></script>
+<script src="/score-card.js" defer></script>
+<script src="/score-share.js" defer></script>
+<script src="/score-review.js" defer></script>
 <script src="/client.js" defer></script>
 </head>
 <body>
+<canvas id="texture" aria-hidden="true"></canvas>
+<a class="skip" href="#game">跳到游戏</a>
 <header><div class="headerInner">
-  <div class="brand"><img src="/icon.svg" width="38" height="36" alt="">SirenGuesser<span>明日方舟猜歌</span></div>
+  <div class="brand"><img src="/icon.svg" width="48" height="44" alt="">SirenGuesser</div>
   <nav aria-label="游戏菜单">
-    <button data-action="history" title="本机战绩" aria-label="本机战绩"><i data-icon="history"></i><span>战绩</span></button>
+    <button data-action="history" title="本机战绩" aria-label="本机战绩"><i data-icon="trophy"></i><span>战绩</span></button>
     <button data-action="rules" title="玩法说明" aria-label="玩法说明"><i data-icon="help"></i><span>玩法说明</span></button>
     <button id="toSetup" data-action="settings" title="返回设置" aria-label="返回设置" hidden><i data-icon="settings"></i><span>返回设置</span></button>
   </nav>
 </div></header>
-<main>
+<main id="game">
   <div id="progress" hidden>
     <div id="counter"></div><div id="steps" aria-hidden="true"></div>
     <div id="score" aria-live="polite"><i data-icon="trophy"></i><span>本局得分</span><strong>0</strong></div>
   </div>
-  <div class="ts-spotlight" id="board" hidden>
+  <div id="board" hidden>
+    <section id="deckSummary" hidden aria-label="本局概览">
+      <div class="edition" aria-hidden="true">
+        <svg viewBox="0 0 58 24" width="58" height="24" fill="none" stroke="currentColor" stroke-width="3">
+          <path d="M2 9v6m5-9v12m5-15v18m5-14v10m5-8v6m5-10v14m5-19v24m5-21v18m5-14v10m5-9v8m5-11v14m5-10v6"/>
+        </svg>
+        ARKNIGHTS MUSIC QUIZ
+      </div>
+      <h1>明日方舟<span>猜歌</span></h1>
+      <div class="spec"><i data-icon="album"></i><strong id="bankName"></strong><span id="drawCount"></span><span id="clipSummary"></span></div>
+    </section>
     <section class="deck" aria-label="片段播放器">
       <div class="turntable">
         <canvas id="surface" width="1180" height="950" aria-hidden="true"></canvas>
         <div class="disc" aria-hidden="true"><canvas id="disc" width="1040" height="1040"></canvas></div>
+        <canvas id="light" width="1180" height="950" aria-hidden="true"></canvas>
         <canvas id="arm" width="1180" height="950" aria-hidden="true"></canvas>
-        <button class="discButton" data-action="play" title="播放或暂停" aria-label="播放或暂停"></button>
-        <div class="status"><span></span><span id="status" role="status">准备播放</span></div>
-        <div id="mediaError" hidden><b>片段暂时无法播放</b><span>可以重试，或免费换一首。</span><div><button data-action="retry">重试</button><button data-action="replace">换一首</button></div></div>
+        <button class="discButton" data-action="play" title="播放或暂停" aria-label="播放或暂停"><i data-icon="play"></i></button>
       </div>
+      <div id="mediaError" hidden><b>片段暂时无法播放</b><span>可以重试，或免费换一首。</span><div><button data-action="retry">重试</button><button data-action="replace">换一首</button></div></div>
       <div class="controls">
         <button id="play" data-action="play" aria-label="播放片段" title="播放片段（空格）"><i data-icon="play"></i></button>
-        <div class="timeline"><canvas id="wave" width="760" height="96" aria-hidden="true"></canvas><div><span id="elapsed">0:00</span><span id="duration">0:15</span></div></div>
+        <div class="timeline"><canvas id="wave" width="760" height="96" aria-hidden="true"></canvas><div><span id="elapsed">0:00</span><span id="status" role="status">准备播放</span><span id="duration">0:15</span></div></div>
         <button class="replay" data-action="replay" title="从头重听片段" aria-label="重听片段"><i data-icon="replay"></i></button>
         <div class="loud"><button data-action="mute" id="volumeBtn" title="静音或恢复" aria-label="静音或恢复"><i data-icon="volume"></i></button>
           <div class="slider"><input aria-label="播放音量" id="volume" type="range" min="0" max="1" step=".01" value=".55"></div>
         </div>
       </div>
-      <div id="deckSummary" hidden>
-        <div><span id="bankName"></span><strong id="drawCount"></strong></div>
-        <div id="clipSummary"></div>
-      </div>
       <audio id="audio" preload="metadata" playsinline></audio>
     </section>
     <section id="setup" aria-labelledby="setupTitle" hidden>
-      <div class="label"><h1 id="setupTitle" tabindex="-1">准备开局</h1>
-        <button class="quiet" id="resetSetup"><i data-icon="reload"></i>恢复默认</button>
-      </div>
-      <fieldset aria-describedby="modeHelp">
-        <legend>游戏模式</legend>
-        <div id="modes">
-          <label><input type="radio" name="mode" value="title"><span>猜歌名</span></label>
-          <label><input type="radio" name="mode" value="mixed"><span>猜信息</span></label>
-          <label><input type="radio" name="mode" value="fill"><span>填充信息</span></label>
+      <div class="modePanel">
+        <div class="label">
+          <h2 id="setupTitle" tabindex="-1">游戏模式<small aria-hidden="true">MODE</small></h2>
+          <button class="quiet" id="resetSetup"><i data-icon="reload"></i>恢复默认</button>
         </div>
-        <p id="modeHelp" aria-live="polite"></p>
-      </fieldset>
-      <div>
-        <div class="lineLabel"><label for="preset">题库</label><span id="bankCount" role="status"></span></div>
-        <div class="bankLine"><select id="preset"></select><button id="editBank" class="secondary"><i data-icon="filter"></i>筛选与导出</button></div>
+        <fieldset aria-labelledby="setupTitle" aria-describedby="modeHelp">
+          <div id="modes">
+            <label><input type="radio" name="mode" value="title"><span>
+              <svg aria-hidden="true" viewBox="0 0 64 56" fill="currentColor">
+                <path fill-rule="evenodd" d="M40 8a23 23 0 1 0-8 42c-10-8-2-18 6-19V12l5-2zM36 28a9 9 0 1 1-18 0 9 9 0 0 1 18 0M12 28h-3a18 18 0 0 1 18-18v3a15 15 0 0 0-15 15"/>
+                <circle cx="27" cy="28" r="3"/>
+                <path d="M42 15 60 8v9l-12 5v19c0 9-17 12-17 3 0-5 5-9 11-9z"/>
+              </svg>猜歌名<i data-icon="check"></i>
+            </span></label>
+            <label><input type="radio" name="mode" value="mixed"><span>
+              <svg aria-hidden="true" viewBox="0 0 64 56" fill="currentColor">
+                <path d="m4 27 6-3 22 11 22-11 6 3-28 15zm0 10 6-3 22 11 22-11 6 3-28 15z"/>
+                <path fill-rule="evenodd" d="M32 3 60 17 32 32 4 17zM21 15v5h3v-5zm5-3v11h3V12zm5-4v19h3V8zm5 5v9h3v-9zm5 2v5h3v-5z"/>
+              </svg>猜信息<i data-icon="check"></i>
+            </span></label>
+            <label><input type="radio" name="mode" value="fill"><span>
+              <svg aria-hidden="true" viewBox="0 0 64 56" fill="currentColor">
+                <path d="M9 6h34l-6 6H15v32h31V34l6-6v22H9zm10 11h14l-5 5h-9z"/>
+                <path fill-rule="evenodd" d="m22 40 3-11L46 8l8 8-21 21zm5-5 4-1-3-3zM48 6l4-4 8 8-4 4z"/>
+              </svg>填充信息<i data-icon="check"></i>
+            </span></label>
+          </div>
+          <div class="ruleNote"><i data-icon="info"></i><p id="modeHelp" aria-live="polite"></p></div>
+        </fieldset>
       </div>
-      <div>
+      <div class="parameters">
+        <div class="label"><h2>对局设置<small aria-hidden="true">SETUP</small></h2></div>
+        <div class="lineLabel"><label for="preset">曲目题库</label><span id="bankCount" role="status"></span></div>
+        <div class="bankLine"><select id="preset"></select><button id="editBank" class="secondary"><i data-icon="filter"></i>筛选与导出</button></div>
         <div id="settingsGrid">
           <label>每局题数<select id="length"></select></label>
           <label>片段长度<select id="seconds"></select></label>
           <label>作答时长<select id="limit"></select></label>
         </div>
-        <label class="toggle"><input type="checkbox" id="fromStart">从歌曲开头播放</label>
+        <label class="toggle"><input type="checkbox" id="fromStart" role="switch">从歌曲开头播放</label>
       </div>
-      <div>
+      <div class="startBar">
         <p id="capacityHelp" role="status" hidden></p>
-        <button id="startGame" class="primary"><i data-icon="play"></i>开始游戏</button>
+        <button id="startGame" class="primary"><span>开始游戏</span><small aria-hidden="true">START</small><i data-icon="go"></i></button>
       </div>
     </section>
     <section id="quiz" hidden aria-label="答题区" aria-live="polite"></section>
   </div>
   <section id="bankEditor" aria-labelledby="bankTitle" hidden>
     <div class="label bankHead">
-      <button class="quiet" id="cancelBank"><i data-icon="back"></i>返回</button>
-      <h1 id="bankTitle" tabindex="-1">编辑题库</h1>
-      <button class="primary" id="applyBank">应用题库</button>
+      <h1 id="bankTitle" tabindex="-1">编辑题库<small aria-hidden="true">LIBRARY</small></h1>
+      <div class="bankActions">
+        <button class="quiet" id="cancelBank"><i data-icon="back"></i>返回</button>
+        <button class="secondary" id="jumpBank" aria-controls="preview">看曲目</button>
+        <button class="primary" id="applyBank">应用题库</button>
+      </div>
     </div>
     <div class="bankTools">
       <span id="draftName"></span>
@@ -105,7 +138,7 @@
         <details id="moreFilters"><summary>更多条件</summary><div id="facetFilters"></div></details>
         <button id="clearFilters" class="quiet">清除筛选条件</button>
       </div>
-      <div id="preview">
+      <div id="preview" tabindex="-1">
         <div class="label"><h2 id="matchCount" role="status"></h2><button class="quiet" id="selectAll">全选匹配项</button></div>
         <div id="songList"></div>
         <div class="pager"><button class="secondary" id="prevPage">上一页</button><span id="pageNumber"></span><button class="secondary" id="nextPage">下一页</button></div>

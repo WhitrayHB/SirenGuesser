@@ -1,8 +1,10 @@
 "use strict";
 const $ = id => document.getElementById(id)
 const paths = {
+  info:'<circle cx="12" cy="12" r="9"/><path d="M12 11v6m0-10h.01" stroke-width="2.3"/>',
+  go:'<path fill="currentColor" stroke="none" d="M1 3h6l7 9-7 9H1l7-9zm9 0h6l7 9-7 9h-6l7-9z"/>',
   back:'<path d="M20 12H4m7-7-7 7 7 7"/>',
-  filter:'<path d="M3 5h18M6 12h12M9 19h6"/>',
+  filter:'<path d="M2 4h20l-8 9v6l-4 2v-8z"/>',
   upload:'<path d="M4 15v5h16v-5M12 15V3M7 8l5-5 5 5"/>',
   download:'<path d="M4 15v5h16v-5M12 3v12m-5-5 5 5 5-5"/>',
   search:'<circle cx="10" cy="10" r="6.8"/><path d="m15 15 6 6"/>',
@@ -15,7 +17,6 @@ const paths = {
   volume:'<path d="M3 9h4l5-4v14l-5-4H3zM16 9q2.5 3 0 6m3-9q5 6 0 12"/>',
   mute:'<path d="M3 9h4l5-4v14l-5-4H3zM16 10l5 5m0-5-5 5"/>',
   trophy:'<path d="M7 3h10v6c0 4-2.2 6-5 6S7 13 7 9zM7 5H3v2q0 5 5 5m9-7h4v2q0 5-5 5m-4 3v5m-4 1h8"/>',
-  history:'<path d="M3 5v5h5M3.2 10a9 9 0 1 1 1 7M12 7v5l3 2"/>',
   replay:'<path d="M4 10a8 8 0 1 0 8-6H8m3-3L7 4l4 4"/>',
   help:'<circle cx="12" cy="12" r="9"/><path d="M9.4 9a2.7 2.7 0 1 1 4.1 2.2q-1.5 1-1.5 2.6M12 17h.01"/>',
   settings:'<path d="M4 6h3m4 0h9M4 12h9m4 0h3M4 18h5m4 0h7"/><circle cx="9" cy="6" r="2"/><circle cx="15" cy="12" r="2"/><circle cx="11" cy="18" r="2"/>',
@@ -91,6 +92,7 @@ function startTime(){
   deadline=state.limit?Date.now()+started.remaining*1000:-1
   saveDraft()
   $('submit').disabled=false
+  $('submit').innerHTML='提交答案 '+icon('next')
   updateTime()
 }
 function updateTime(){
@@ -125,13 +127,14 @@ function canEdit() {
 // The same random offset is reused for pause, replay and reload.
 let offset=0, clip=15, prepared=false, wanted=false, ended=false
 let playDeadline, drawFrame, initKey=0, envelope=[]
+const waveColor=getComputedStyle(document.documentElement).getPropertyValue('--signal').trim()
 function wave(progress=0){
   const canvas=$('wave'), ctx=canvas.getContext('2d')
   const w=canvas.width, h=canvas.height, step=w/envelope.length
   ctx.clearRect(0,0,w,h)
   envelope.forEach((height,i)=>{
-    ctx.fillStyle=i/envelope.length<progress?'#ff7947':'#85888f'
-    ctx.beginPath();ctx.roundRect(i*step,(h-height)/2,step*.53,height,step*.22);ctx.fill()
+    ctx.fillStyle=i/envelope.length<progress?waveColor:'#a1afba'
+    ctx.fillRect(i*step,(h-height)/2,step*.56,height)
   })
 }
 function showProgress(t=0){
@@ -143,15 +146,22 @@ function showProgress(t=0){
 function playerUI(label,playing=false){
   $('status').textContent=label
   $('board').classList.toggle('playing',playing)
-  $('play').innerHTML=icon(playing?'pause':ended?'replay':'play')
-  $('play').setAttribute('aria-label',playing?'暂停播放':ended?'重新播放':'播放片段')
-  $('play').title=$('play').getAttribute('aria-label')+'（空格）'
+  const action=playing?'暂停播放':ended?'重新播放':'播放片段'
+  const symbol=icon(playing?'pause':ended?'replay':'play')
+  $('play').innerHTML=symbol
+  $('play').setAttribute('aria-label',action)
+  $('play').title=action+'（空格）'
+  const discButton=document.querySelector('.discButton')
+  discButton.innerHTML=symbol
+  discButton.setAttribute('aria-label',action)
+  discButton.classList.toggle('waiting',!wanted&&!deadline&&state?.stage==='guess')
 }
 function audioFail(){
   if(!state||state.stage==='end')return
   pause()
   prepared=false
   $('mediaError').hidden=false
+  document.querySelector('.discButton').disabled=true
   $('mediaError').querySelector('[data-action=replace]').hidden=!state.canReplace||!!deadline||state.stage!=='guess'
   $('mediaError').querySelector('span').textContent=!state.canReplace||deadline||state.stage!=='guess'?'请检查网络后重试。':'可以重试，或免费换一首。'
   playerUI('加载失败')
@@ -161,6 +171,7 @@ function setupAudio(){
   const key=++initKey
   ended=false;prepared=false;offset=0;clip=state.seconds
   $('mediaError').hidden=true
+  document.querySelector('.discButton').disabled=false
   envelope=Array.from({length:79},(_,i)=>9+(20+Math.random()*49)*(.68+.21*Math.sin(i*.21)+.17*Math.cos(i*.49)))
   showProgress()
   playerUI('点击播放')
@@ -236,6 +247,7 @@ function volume(n) {
   audio.volume=n
   $('volume').value=n
   $('volumeBtn').innerHTML=icon(n?'volume':'mute')
+  $('volumeBtn').setAttribute('aria-pressed',String(!n))
   if(n)store('lastVolume',n)
   store('volume',n)
 }
@@ -260,7 +272,7 @@ function renderGuess(){
   const cats=Object.keys(state.groups).map((cat,i)=>'<button class="category" data-action="category" data-index="'+i+'">'+icon(choiceIcons[i]||'note')+esc(cat)+icon('check')+'</button>').join('')
   quiz.innerHTML='<div class="questions">'+heading(state.mode==='fill'?'填充信息':'猜歌名','<span class="reward">'+(state.mode==='fill'?'每项 +10 分':'+10 分')+'</span>')+'<div id="names">'+opts+'</div>'+
     (title?'':'<div class="classification">'+heading('曲目分类','<span>可多选 · 额外答对 +5 分</span>')+'<div id="cats">'+cats+'</div><div id="more"></div></div>')+
-    '</div><div class="actions"><button class="textButton" data-action="clear">清空选择</button><button id="submit" class="primary ts-button" data-action="submit" '+(!deadline?'disabled':'')+'>提交答案 '+icon('next')+'</button></div>'
+    '</div><div class="actions"><button class="textButton" data-action="clear">清空选择</button><button id="submit" class="primary ts-button" data-action="submit" '+(!deadline?'disabled':'')+'>'+(deadline?'提交答案 '+icon('next'):'播放后可提交')+'</button></div>'
   paint()
 }
 function paint(){
@@ -297,18 +309,91 @@ function links(r) {
 function renderResult(){
   const r=state.result
   quiz.innerHTML='<div class="results">'+heading(r.timedOut?'时间到，已交卷':'本题得分','<strong class="delta '+(r.score<0?'bad':'')+'">'+signed(r.score)+'<small> / '+r.possible+'</small></strong>')+
-    feedback(r)+'</div><div class="actions">'+links(r)+'<button class="primary ts-button" data-action="next">'+(state.number===state.length?'查看结算':'下一首')+icon('next')+'</button></div>'
+    feedback(r)+links(r)+'</div><div class="actions"><button class="primary" data-action="next">'+(state.number===state.length?'查看结算':'下一首')+icon('next')+'</button></div>'
 }
 function renderEnd(){
   const h=state.history,possible=h.reduce((sum,r)=>sum+r.possible,0)
   const record={id:state.game,date:Date.now(),mode:state.mode,total:state.total,length:state.length,possible}
   let history=historyList()
   if(!history.some(row=>row.id===state.game))store('history',[record,...history].slice(0,30))
-  $('summary').innerHTML='<div class="endHead"><div><h1>本局结束</h1><p>共 '+state.length+' 首，完整答对 '+h.filter(r=>r.score===r.possible).length+' 首</p></div><div><strong>'+state.total+'</strong> / '+possible+' 分</div></div><div class="recap">'+
-    h.map((r,i)=>'<details><summary><span>'+(i+1)+'</span><b>'+esc(r.name)+'</b><strong class="'+(r.score<0?'bad':'')+'">'+signed(r.score)+' 分</strong>'+icon('next')+'</summary>'+feedback(r)+links(r)+'</details>').join('')+
-    '</div><div class="actions"><button data-action="settings">更改设置</button><button data-action="again" class="primary">再来一局 '+icon('reload')+'</button></div>'
+  $('summary').innerHTML='<div class="endHead"><div><h1>对局结算<small aria-hidden="true">RESULT</small></h1><p>'+esc([library.modes[state.mode],state.bankLabel,'共 '+h.length+' 首'].filter(Boolean).join(' · '))+'</p></div><div><strong>'+state.total+'</strong> / '+possible+' 分</div></div>'+
+    '<section id="scoreView" aria-label="本局表现"></section>'+
+    '<section class="scoreShare" aria-label="战绩分享">'+
+      '<details'+(compact.matches?'':' open')+'><summary>战绩图预览<small>不含曲名和答案</small>'+icon('next')+'</summary>'+
+      '<div data-score-preview role="img" aria-label="本局战绩分享图"></div></details>'+
+      '<div class="scoreButtons">'+
+        '<button class="secondary" data-action="save-score" disabled>'+icon('download')+'<span data-score-label>保存 PNG</span></button>'+
+        '<button class="secondary" data-action="share-score" disabled>'+icon('upload')+'<span data-score-label>分享战绩</span></button>'+
+      '</div>'+
+    '</section><div class="actions"><button data-action="settings">'+icon('settings')+'更改设置</button><button data-action="again" class="primary">再来一局 '+icon('reload')+'</button></div>'
+}
+// The export buttons and their pre-rendered image stay mounted when paging.
+function renderScoreView(report,view){
+  const detail=view.kind==='detail'
+  $('summary').dataset.scoreView=view.kind
+  const tabs='<div class="reviewTabs" role="group" aria-label="结算视图">'+
+    '<button data-review="summary" aria-pressed="'+!detail+'">'+icon('trophy')+'摘要</button>'+
+    '<button data-review="detail" aria-pressed="'+detail+'">'+icon('album')+'逐题复盘</button></div>'
+  const context=detail
+    ? '<label class="missedOnly"><input type="checkbox" data-review="missed"'+(view.onlyMissed?' checked':'')+(view.missed?'':' disabled')+'>只看失分题</label>'
+    : '<span class="timeoutCount">'+icon('time')+'超时 '+view.timedOut+' 首</span>'
+  $('scoreView').innerHTML='<div class="reviewTools">'+tabs+context+'</div>'+
+    (detail?reviewSong(view):reviewTotals(report,view))
+}
+function reviewTotals(report,view){
+  const totals=[['全对',view.perfect],['部分得分',view.partial],['零分',view.zero]]
+  if(report.mode==='mixed')totals.push(['负分',view.negative])
+  const fields=view.fields.length>4?view.groups:view.fields
+  return '<dl class="songTotals" aria-label="各类得分的曲目数">'+totals.map(([label,n])=>
+    '<div><dt>'+label+'</dt><dd>'+n+'<small> 首</small></dd></div>').join('')+'</dl>'+
+    '<table class="scoreBreakdown"><thead><tr><th scope="col">计分项</th><th scope="col">全对 / 总项</th><th scope="col">未答</th><th scope="col">得分 / 满分</th></tr></thead><tbody>'+
+    fields.filter(f=>f.count).map(f=>'<tr><th scope="row">'+esc(f.label)+'</th><td>'+f.correct+' / '+f.count+'</td><td>'+f.blank+'</td>'+
+      '<td><strong'+(f.score<0?' class="bad"':'')+'>'+f.score+'</strong> / '+f.possible+'</td></tr>').join('')+
+    '</tbody></table>'
+}
+function reviewSong(view){
+  const r=view.current
+  if(!r)return '<p class="noMissed" role="status">本局全部答对，没有失分题。</p>'
+  const options=view.choices.map(q=>'<option value="'+q.number+'"'+(q.number===view.number?' selected':'')+'>第 '+q.number+' 首 · '+esc(q.name)+'</option>').join('')
+  const rows=r.details.map(f=>{
+    const mine=Array.isArray(f.value)?f.value.join('、'):f.value
+    const correct=f.correct.join(Array.isArray(f.value)?'、':' / ')
+    const tone=f.points===f.possible?'good':f.points>0?'partial':mine?'bad':'blank'
+    return '<tr><th scope="row">'+esc(f.label)+'</th>'+
+      '<td>'+(mine?esc(mine):'<span class="unanswered">未作答</span>')+'</td>'+
+      '<td class="expected">'+esc(correct)+'</td>'+
+      '<td class="'+tone+'"><strong>'+signed(f.points)+'</strong> / '+f.possible+'</td></tr>'
+  }).join('')
+  return '<div class="songPager">'+
+    '<button class="secondary" aria-label="上一首" data-review="prev"'+(view.hasPrev?'':' disabled')+'>'+icon('back')+'<span>上一首</span></button>'+
+    '<select data-review="jump" aria-label="选择复盘题目">'+options+'</select>'+
+    '<button class="secondary" aria-label="下一首" data-review="next"'+(view.hasNext?'':' disabled')+'><span>下一首</span>'+icon('next')+'</button></div>'+
+    '<div class="reviewMeta" role="status"><span>'+(view.onlyMissed?'失分题':'全部曲目')+' '+view.position+' / '+view.count+'</span>'+
+    (r.timedOut?'<span class="bad">超时交卷</span>':'')+'<b>本题 '+signed(r.score)+' / '+r.possible+' 分</b></div>'+
+    '<table class="reviewAnswers"><thead><tr><th scope="col">计分项</th><th scope="col">我的答案</th><th scope="col">正确答案</th><th scope="col">得分</th></tr></thead><tbody>'+rows+'</tbody></table>'+
+    '<div class="reviewSources"><span>'+esc(r.album)+'</span>'+links(r)+'</div>'
+}
+// Move the original controls into thumb reach. Playback and focus keep one source of truth.
+const compact=matchMedia('(max-width: 760px)')
+const transport=document.querySelector('.controls')
+const playButton=$('play'),replayButton=transport.querySelector('.replay')
+function placeTransport(){
+  const actions=quiz.querySelector('.actions')
+  if(compact.matches && actions){
+    actions.prepend(playButton,replayButton)
+  }else{
+    transport.prepend(playButton)
+    transport.querySelector('.timeline').after(replayButton)
+  }
+}
+compact.addEventListener('change',placeTransport)
+let disposeResults
+function clearResults(){
+  disposeResults?.()
+  disposeResults=null
 }
 function render(){
+  clearResults()
   $('loading').hidden=true
   $('board').classList.remove('preparing')
   $('setup').hidden=$('deckSummary').hidden=true
@@ -316,10 +401,18 @@ function render(){
   const end=state.stage==='end'
   $('progress').hidden=$('board').hidden=$('hints').hidden=end
   $('summary').hidden=!end
-  if(end){renderEnd();return}
+  if(end){
+    renderEnd()
+    const result=scoreReport(state,library.modes)
+    const review=bindScoreReview($('summary'),state.history,result,renderScoreView)
+    const share=bindScoreShare($('summary'),result,drawScoreCard,notice)
+    disposeResults=()=>{review();share()}
+    return
+  }
   renderProgress()
   if(state.stage==='guess')renderGuess()
   else renderResult()
+  placeTransport()
   $('shortcut').hidden=state.stage!=='guess'||state.mode==='fill'
   $('pointHint').textContent=state.stage==='guess'?(state.mode==='mixed'?'答对 +10　答错 −5　留空 0':'答对 +10　答错或留空 0'):'可以重听本题片段'
 }

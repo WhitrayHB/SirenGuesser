@@ -10,7 +10,10 @@ const endpoint = configured || "https://example.invalid/song.php"
 const questions = JSON.parse(load("data/questions.json"))
 const tracks = JSON.parse(load("data/tracks.json"))
 assert.equal(Object.keys(db.songs).length,tracks.length)
-assert.ok(page.includes('src="./config.js"') && !page.includes('href="/'))
+assert.ok(page.includes('src="./config.js"'))
+// GitHub Pages serves the game in a subdirectory. The build must inline its UI assets.
+assert.ok(!/\b(?:src|href)="\//.test(page))
+assert.ok(page.includes(load("web/texture.js").replaceAll("\r\n","\n")))
 assert.ok(!page.includes("127.0.0.1") && !page.includes(".hycdn.cn/"))
 assert.ok(!page.includes("/api/play") && !page.includes("/listen/") && !page.includes('accept="audio'))
 assert.ok(page.includes('type="file" accept=".json,application/json"'))

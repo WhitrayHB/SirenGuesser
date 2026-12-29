@@ -41,23 +41,25 @@ function grain(x,y,w,h,alpha,n) {
 }
 const silver=['#56595e','#d9dcdb','#62646a','#494c51','#939596','#e0e0e0','#8e9192','#33353b','#56595e']
 const X=263,Y=244,R=211
-// Plinth and recessed platter
-rect(0,0,590,475,0,line(60,0,500,425,'#393b3e','#292b2e','#212225'))
-grain(0,0,590,475,.066,165000)
-for(const [x,y] of [[21,451],[563,451],[563,22]]){
-  circle(x,y,4.6,'#ffffff20');circle(x,y-.5,4.4,'#131417')
-  metal(x,y,3.4,['#242526','#44464a','#343438','#57585a','#242526'])
-  c.save();c.translate(x,y);c.rotate(-.58);rect(-2.3,-.55,4.6,1,0,'#141419');c.restore()
+// Registration marks and the graduated rim stay still under the record.
+const signal=getComputedStyle(document.documentElement).getPropertyValue('--signal').trim()
+c.save()
+c.translate(X,Y)
+circle(0,0,228,'#edf7ff83',.85)
+for(let i=0;i<180;i++){
+  const major=i%15===0
+  rect(-.65,-228,major?2:1,major?8:3,0,major?'#f6fcff':'#eff7ff9c')
+  c.rotate(tau/180)
 }
-shadow(7,14,.65)
-circle(X,Y,220,'#0c0d0f')
+for(const [start,end,color] of [[-.23,.09,'#e4f1f7'],[.25,.43,signal],[.58,.88,'#e4f1f7'],[1.07,1.32,signal]]){
+  c.beginPath();c.arc(0,0,228,start*pi,end*pi)
+  c.lineWidth=2.5;c.strokeStyle=color;c.stroke()
+}
+c.restore()
+shadow(10,14,.65)
+circle(X,Y,217,'#0c0d0f')
 shadow(0,0,0)
-metal(X,Y,219,['#19191b','#08090b','#515257','#1c1d20','#242326','#595b60','#131418','#19191b'])
-circle(X,Y,217,'#111215')
-for(let i=0;i<380;i++){
-  const t=i/380*tau
-  circle(X+215*Math.sin(t),Y+215*Math.cos(t),.77,'#777a7e')
-}
+metal(X,Y,216,['#19191b','#83898e','#e5eff6','#414855','#242326','#969fa8','#131418','#19191b'])
 circle(X,Y,213,'#030405')
 c = context('disc')
 c.translate(260,260)
@@ -73,33 +75,27 @@ for(const r of [254,249,214,173,132,104,93]){
 circle(0,0,91,'#171719')
 circle(0,0,87,'#08080a')
 circle(0,0,85,'#17181a',2)
-// Printed orange label
+// Two-colour print. The graphic above the spindle echoes the site mark.
 c.save()
-circle(0,0,83,line(-60,-75,70,66,'#ff9060','#ff6e35','#f05c29'))
+circle(0,0,83,signal)
 c.clip()
-grain(-84,-84,168,168,.15,35000)
-c.fillStyle='#211b1a'
+grain(-84,-84,168,168,.17,18000)
+const ink='#171a1c'
+c.fillStyle=ink
 c.textAlign='center'
-c.font='bold 59px Arial'
-c.fillText('?',0,-13)
-for(let i=0;i<14;i++){
-  c.beginPath()
-  for(let x=-88;x<88;x++){
-    const y=23+i*2.2+Math.sin(x*.065+i*.09)*6+Math.sin(x*.036-i*.09)*8
-    c.lineTo(x,y)
-  }
-  c.strokeStyle='#251c1ce0';c.lineWidth=1.2;c.stroke()
-}
-for(let i=0;i<84;i++){
-  c.save();c.rotate(i*tau/84)
-  rect(-.5,-79,1,i%7===0?5:1.5,0,'#2c1b1a88');c.restore()
-}
-c.font='bold 8px Arial';c.fillText('S I R E N',0,66)
-c.font='bold 7px Arial';c.fillText('SIDE',-54,2);c.fillText('A',55,2)
+c.save()
+c.translate(-30,-61);c.scale(1.25,1.25)
+c.fill(new Path2D('M0 34 20 3h6L6 34zm10 0L30 3h6L16 34zm10 0 11-17 3 6-7 11z M33 15l4-6 11 25h-7zm-2 19 4-6 3 6z M0 37h48v2H0z'))
 c.restore()
-circle(0,0,81,'#29171399',.63)
-circle(0,0,9,'#4f2418')
-c=context('arm')
+circle(0,0,77,ink,1.2)
+c.font='900 italic 23px Arial'
+c.fillText('SIREN',0,36)
+c.font='bold 8px Arial';c.fillText('G U E S S E R',0,48)
+c.font='bold 9px Arial';c.fillText('SIDE',-53,3);c.fillText('A',53,3)
+for(let i=0;i<20;i++)rect(-22+i*2.25,55,i%3===0?1.9:1,9,0,ink)
+c.restore()
+circle(0,0,9,ink)
+c=context('light')
 // Soft, stationary reflections across the moving grooves
 c.save()
 circle(X,Y,R,grad(c.createConicGradient(-.5,X,Y),
@@ -113,6 +109,7 @@ c.restore()
 circle(X,Y,8.5,'#1b1313')
 metal(X,Y,7.2,silver);circle(X-1,Y-1,3.8,radial(X-2,Y-2,5,'#fcfcfa','#afafad','#4d4b4a'))
 // Tonearm bearings, brushed tube and cartridge
+c=context('arm')
 shadow(6,11,.65)
 circle(519,80,42,'#0d0e10')
 shadow(0,0,0)
@@ -146,14 +143,10 @@ rect(-8,-22,16,32,3,line(-8,0,8,0,'#131416','#62636a','#131416'))
 rect(-13,-6,26,56,4,'#090a0d')
 shadow(0,0,0)
 rect(-12,-7,24,51,3,line(-11,0,13,0,'#3b3c40','#252629','#151619'))
-rect(-9,35,18,14,2,'#fa6a34')
+rect(-9,35,18,14,2,signal)
 rect(-12,28,24,12,1,'#0c0d0e')
 rect(10,6,20,4,2,'#101114');rect(10,6,20,1,1,'#878888')
 for(let x of [-6,6]){metal(x,5,2.7,silver);rect(x-1.8,4.6,3.6,1,0,'#16181b')}
 for(let i=0;i<4;i++)rect(-8,13+i*3.2,16,1,0,'#090a0c')
 c.restore()
-// Plinth power lamp and selector
-rect(498,398,53,22,6,'#121316');rect(500,400,49,18,4,'#303136')
-rect(504,403,20,12,2,'#101114');rect(505,404,18,3,1,'#ff713b')
-for(let i=0;i<4;i++)rect(531+i*3,405,1,8,.5,'#141518')
 })()
