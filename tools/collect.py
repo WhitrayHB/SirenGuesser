@@ -15,13 +15,16 @@ from .music_sources import PATH, page_name
 ROOT = Path(__file__).resolve().parents[1]
 CACHE, OUT = ROOT / ".cache", ROOT / "data"
 MSR = "https://monster-siren.hypergryph.com"
+GAME = "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/"
 # Keep the MSR spelling. Each pairing is checked against its album in metadata.enrich.
 PAIR_HINTS = {
     "779457": "697684", "514532": "125061", "880336": "306818", "232282": "461171",
     "779487": "048794", "232203": "048746",
 }
-PAGES = {"prts2": "音乐鉴赏/游戏内音乐一览", "prts-ep": "衍生作品/音乐", "ep": "音乐鉴赏/独立单曲"}
+PAGES = {"prts2": "音乐鉴赏/游戏内音乐一览", "prts-ep": "衍生作品/音乐", "ep": "音乐鉴赏/独立单曲",
+         "prts-movements": "关卡一览/曲谱"}
 URLS = {"msr": MSR + "/api/songs", "albums": MSR + "/api/albums"}
+URLS.update(stage=GAME + "excel/stage_table.json", story_review_table=GAME + "excel/story_review_table.json")
 URLS["prts-html"] = "https://prts.wiki/w/" + quote("音乐鉴赏")
 for key, page in PAGES.items():
     URLS[key] = "https://prts.wiki/api.php?" + urlencode(dict(
@@ -104,7 +107,7 @@ def mark_boss(html_page, bgms):
             r["boss_tag_match"] = "title_candidate"
 
 
-def bgm_rows(text, songs, by_name, page_id):
+def bgm_rows(text, songs, by_name, page_id, stage_index=None):
     # Only read named fields of the Music List template. Keep stage mentions
     # as evidence, not an assertion that the entire stage plays a single track.
     text = re.sub(r"<!--.*?-->", "", text, flags=re.S).split("\n|}")[0]
@@ -146,12 +149,18 @@ def bgm_rows(text, songs, by_name, page_id):
             uses.append("其他")
         stages = list(dict.fromkeys(re.findall(
             r"\[\[([A-Z0-9]+(?:-[A-Z0-9]+)*-[A-Z]*\d+)(?=[ _|\]])", battle)))
+        stage_events = {}
+        if stage_index:
+            for target in re.findall(r"\[\[([^|\]]+)", battle):
+                key = target.replace("_", " ").strip()
+                if key in stage_index:
+                    stage_events[key.split()[0]] = stage_index[key]
         homes = re.findall(r"首页场景\]\]“([^”]+)”", other)
         menus = [name for part in re.split(r"<br\s*/?>", other) if "主界面" in part
                  for name in re.findall(r"\[\[([^|\]]+)(?:\|.*?)?\]\]", part.split("主界面")[0])]
         yield dict(row=i, file=file, title=title, version=version.strip(), cid=cid,
                    match=status, name_candidate=unique(by_name, title) if not cid else None,
-                   uses=uses, stages=stages, home_scenes=homes, menu_refs=menus,
+                   uses=uses, stages=stages, stage_events=stage_events, home_scenes=homes, menu_refs=menus,
                    is_battles=list(dict.fromkeys(re.findall(r"ISW-DF[ _]([^|\]]+)", battle))),
                    battle_has_conditions=bool(re.search(r"[（(]|<del>", battle)),
                    story_refs=len(links(story)), source=f"https://prts.wiki/id/{page_id}#{file}")
@@ -278,10 +287,15 @@ def build(inputs):
     pages = {k: inputs[k]["parse"] for k in PAGES}
     music = re.sub(r"<!--.*?-->", "", pages["prts-ep"]["wikitext"], flags=re.S)
     extra = re.sub(r"<!--.*?-->", "", pages["ep"]["wikitext"], flags=re.S)
-    bgms = list(bgm_rows(pages["prts2"]["wikitext"], songs, by_name, pages["prts2"]["pageid"]))
+    from .movements import label_contracts, movement_index, stage_events, tag_movements
+    story = inputs["story_review_table"]
+    movements = movement_index(pages["prts-movements"], story)
+    stage_index = stage_events(inputs["stage"]["stages"], story, movements)
+    bgms = list(bgm_rows(pages["prts2"]["wikitext"], songs, by_name, pages["prts2"]["pageid"], stage_index))
     mark_boss(inputs["prts-html"], bgms)
     eps = list(ep_rows(music.split("== OST ==")[0], by_name))
     releases = list(albums_info(music, albums))
+    label_contracts(releases, eps, bgms)
     extras = list(singles(music, extra, by_name))
     if not all((bgms, eps, releases, extras)):
         raise ValueError("Missing PRTS source, check table markup")
@@ -331,7 +345,15 @@ def build(inputs):
                            ep_events=ep.get("events", []), bgm_rows=[x["row"] for x in rows],
                            flags=flags))
     from .metadata import enrich
-    sources, album_refs = enrich(tracks, bgms, releases, eps, extras, json.loads(PATH.read_bytes()))
+    from .discography import annotate, animation, concerts, external
+    works = json.loads(PATH.read_bytes())
+    notes = json.loads((OUT / "credit_notes.json").read_bytes())
+    sources, album_refs = enrich(tracks, bgms, releases, eps, extras, works, notes)
+    shows = list(concerts(works, tracks))
+    themes = list(animation(works, tracks))
+    annotate(tracks, shows, themes)
+    tag_movements(tracks, bgms, movements)
+    singles_index = external(music, extras)
     linked = [r for r in bgms if r["cid"] in songs]
     # Exclude *all* ambiguous versions of the same ID from these screen counts.
     consistent = [r for r in linked if len(refs[r["cid"]]) == 1 and r["match"] == "consistent"
@@ -344,6 +366,9 @@ def build(inputs):
     print_counts = {
         "msr_tracks": len(tracks), "msr_albums": len(albums),
         "netease_album_links": sum("netease" in ref for ref in album_refs.values()),
+        "live_items": sum(len(show["songs"]) for show in shows),
+        "live_tracks": len({cid for show in shows for entry in show["songs"] for cid in entry["cids"]}),
+        "animation_versions": len(themes), "special_singles": len(singles_index),
         "distinct_titles": len(set(t["name"] for t in tracks)),
         "instrumental_suffix": sum(norm(t["name"]).endswith("(instrumental)") for t in tracks),
         "instrumentals_including_hints": sum(t["instrumental"] for t in tracks),
@@ -363,14 +388,15 @@ def build(inputs):
         "ep_single_cast_pool": len(role_pool), "game_or_single_cast_pool": len(role_pool | bgm_pool),
         "release_categories": dict(Counter(t["category"] for t in tracks if t["category"])),
         "release_events": sum(bool(t["release_contexts"]) for t in tracks),
+        "movements": {name: sum(name in t["movements"] for t in tracks) for name in movements["groups"]},
         "extra_refs": dict(Counter(e["category"] for e in extras)),
         "track_metadata": {key: sum(bool(t.get(key)) for t in tracks) for key in
-                           ("source", "date", "credits", "composers", "seconds", "anime", "concert")},
+                           ("source", "date", "credits", "composers", "seconds", "anime", "concert", "movements")},
     }
     provenance = {
         "sources": {key: {"url": url, "fetched_utc": datetime.fromtimestamp(
             (CACHE / key).stat().st_mtime, timezone.utc).isoformat(timespec="seconds")}
-                    for key, url in URLS.items() if key in ("msr", "albums", "prts-html", *PAGES)},
+                    for key, url in URLS.items() if key in ("msr", "albums", "prts-html", "stage", "story_review_table", *PAGES)},
         "wiki": {key: {"page": p["title"], "revision": p["revid"],
                        "url": f"https://prts.wiki/index.php?oldid={p['revid']}"}
                  for key, p in pages.items()},
@@ -380,6 +406,7 @@ def build(inputs):
     }
     return {"summary": dict(counts=print_counts, **provenance), "tracks": tracks, "sources": sources,
             "bgm": bgms, "ep": eps, "releases": releases, "extra": extras, "album_links": album_refs,
+            "concerts": shows, "animation": themes, "singles": singles_index, "movements": movements,
             "pools": {"game_context": sorted(bgm_pool), "single_mv_cast": sorted(role_pool)}}
 
 

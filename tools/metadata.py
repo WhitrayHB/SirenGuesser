@@ -106,13 +106,13 @@ def album_links(tracks, pages):
     return links
 
 
-def enrich(tracks, bgm, releases, eps, extras, pages):
+def enrich(tracks, bgm, releases, eps, extras, pages, credit_notes):
     by_id = {s["cid"]: s for s in tracks}
     by_album = {a["albumCid"]: a for a in releases if a["albumCid"]}
     by_ep = {e["cid"]: e for e in eps if e["cid"]}
     themes = {e["title"]: e for e in extras if e["category"] == "动画主题歌"}
     tables = {}
-    sources = {name: f"https://prts.wiki/index.php?oldid={page['revision']}" for name, page in pages.items()}
+    sources = {name: f"https://prts.wiki/index.php?oldid={pages[name]['revision']}" for name in sorted(pages)}
     for name, page in pages.items():
         table = tables[name] = {}
         for title, detail in track_lists(page["text"]):
@@ -153,7 +153,7 @@ def enrich(tracks, bgm, releases, eps, extras, pages):
             tags.extend([ep["title"], *ep["subtitles"], *ep["compilations"], ep["occasion"].strip("【】")])
         if album.get("category") == "动画原声":
             song["anime"] = album["events"][0].removeprefix("明日方舟：")
-            song["anime_use"] = "片尾曲" if song["name"].startswith("刻俄柏号，出发！") else "原声配乐"
+            song["anime_use"] = "原声配乐"
         if aid in THEMES:
             page, artist = THEMES[aid]
             theme = themes[page]
@@ -162,8 +162,6 @@ def enrich(tracks, bgm, releases, eps, extras, pages):
             song.update(category="动画主题歌", anime=show, anime_use=LABELS[theme["use"]], release_contexts=[show])
             if page == "Fleeting Wish":
                 tags.extend(["第16话", "霜星"])
-        if song.get("anime"):
-            tags.extend([song["anime"], song["anime_use"]])
         if album.get("category") == "SP专辑" and "音律联觉" in album["title"]:
             song["concert"] = f"{date[:4]} · {album['events'][0]}"
             song["concert_source"] = sources[CONCERTS[int(date[:4])-2021]]
@@ -192,7 +190,18 @@ def enrich(tracks, bgm, releases, eps, extras, pages):
                 song["composers"] = ["David Westbom"]
             if page in ("Fleeting Wish", "Truth", "ACHE in PULSE"):
                 song["composers"] = ["林友树"] if page == "Fleeting Wish" else names
+        notes = credit_notes.get(aid, {})
+        if cid in notes.get("artists", {}):
+            names = notes["artists"][cid]
+            song["credit_source"] = notes["source"]
         song.update(date=date, source=sources.get(page),
                     credits=list(dict.fromkeys(names + song.get("credits", []) + song.get("composers", []))),
                     tags=list(dict.fromkeys(k for k in tags if k and k != song["name"])))
+    # Same title, album, and media asset in the MSR detail responses. Do not
+    # coalesce the two unrelated pairs of recordings that share a title.
+    duplicate, canonical = by_id["232226"], by_id["880398"]
+    if (duplicate["name"], duplicate["albumCid"]) != (canonical["name"], canonical["albumCid"]):
+        raise ValueError("Recheck the two MSR entries for 意难平")
+    duplicate.update(same_recording_as=canonical["cid"], credits=canonical["credits"],
+                     composers=canonical["composers"], seconds=canonical["seconds"])
     return sources, album_links(tracks, {sources[k]: v["text"] for k, v in pages.items()})

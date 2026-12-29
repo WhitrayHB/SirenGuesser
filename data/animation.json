@@ -1,0 +1,235 @@
+[
+  {
+    "show": "黎明前奏",
+    "title": "Alive",
+    "use": "片头曲",
+    "cid": null,
+    "source": "https://prts.wiki/index.php?oldid=433992#主题歌",
+    "vocals": "ReoNa",
+    "lyricists": "rui (fade)、ReoNa",
+    "composition": "rui (fade)",
+    "arrangement": "堀江晶太（SACRA MUSIC）"
+  },
+  {
+    "show": "黎明前奏",
+    "title": "Alive (Monster Siren Records)",
+    "use": "片头曲",
+    "cid": null,
+    "source": "https://prts.wiki/index.php?oldid=433992#主题歌",
+    "vocals": "ReoNa"
+  },
+  {
+    "show": "黎明前奏",
+    "title": "BE ME",
+    "use": "片尾曲",
+    "cid": null,
+    "source": "https://prts.wiki/index.php?oldid=433992#主题歌",
+    "vocals": "Doul",
+    "lyricists": "Doul、Konnie Aoki",
+    "arrangement": "Doul、URUl",
+    "composition": "URU、Doul"
+  },
+  {
+    "show": "黎明前奏",
+    "title": "BE ME (Monster Siren Records)",
+    "use": "片尾曲",
+    "cid": null,
+    "source": "https://prts.wiki/index.php?oldid=433992#主题歌",
+    "vocals": "左乙",
+    "lyricists": "左乙"
+  },
+  {
+    "show": "冬隐归路",
+    "title": "ACHE in PULSE",
+    "use": "片头曲",
+    "cid": "048706",
+    "source": "https://prts.wiki/index.php?oldid=433988#主题歌",
+    "vocals": "MYTH & ROID",
+    "lyricists": "MYTH & ROID",
+    "composition": "MYTH & ROID",
+    "arrangement": "MYTH & ROID"
+  },
+  {
+    "show": "冬隐归路",
+    "title": "ACHE in PULSE (Monster Siren Records)",
+    "use": "片头曲",
+    "cid": "514548",
+    "source": "https://prts.wiki/index.php?oldid=433988#主题歌",
+    "vocals": "MYTH & ROID"
+  },
+  {
+    "show": "冬隐归路",
+    "title": "R.I.P.",
+    "use": "片尾曲",
+    "cid": null,
+    "source": "https://prts.wiki/index.php?oldid=433988#主题歌",
+    "vocals": "ReoNa",
+    "lyricists": "ハヤシケイ（LIVE LAB.）",
+    "composition": "毛蟹（LIVE LAB.）",
+    "arrangement": "毛蟹（LIVE LAB.）"
+  },
+  {
+    "show": "冬隐归路",
+    "title": "R.I.P. (Monster Siren Records)",
+    "use": "片尾曲",
+    "cid": null,
+    "source": "https://prts.wiki/index.php?oldid=433988#主题歌",
+    "vocals": "ReoNa"
+  },
+  {
+    "show": "冬隐归路",
+    "title": "Fleeting Wish",
+    "use": "片尾曲",
+    "cid": "048703",
+    "source": "https://prts.wiki/index.php?oldid=433988#主题歌",
+    "episode": "第16话",
+    "vocals": "高垣彩阳",
+    "lyricists": "藤泽仁",
+    "composition": "林友树",
+    "arrangement": "林友树"
+  },
+  {
+    "show": "冬隐归路",
+    "title": "Fleeting Wish (Monster Siren Records)",
+    "use": "片尾曲",
+    "cid": "514546",
+    "source": "https://prts.wiki/index.php?oldid=433988#主题歌",
+    "episode": "第16话",
+    "vocals": "kiyo"
+  },
+  {
+    "show": "冬隐归路",
+    "title": "Lullabye",
+    "use": "插曲",
+    "cid": null,
+    "source": "https://prts.wiki/index.php?oldid=433988#主题歌",
+    "related_cid": "125014",
+    "episode": "第10、16话",
+    "vocals": "高垣彩阳",
+    "composition": "Obadiah Brown-Beach",
+    "arrangement": "林友树"
+  },
+  {
+    "show": "冬隐归路",
+    "title": "Lullabye (Monster Siren Records)",
+    "use": "插曲",
+    "cid": null,
+    "source": "https://prts.wiki/index.php?oldid=433988#主题歌",
+    "related_cid": "125014",
+    "episode": "第10、16话",
+    "vocals": "kiyo"
+  },
+  {
+    "show": "焰烬曙明",
+    "title": "End of Days",
+    "use": "片头曲",
+    "cid": null,
+    "source": "https://prts.wiki/index.php?oldid=433990#主题歌",
+    "vocals": "ReoNa",
+    "lyricists": "ハヤシケイ（LIVE LAB.）、ReoNa、rui（fade）",
+    "composition": "rui（fade）",
+    "arrangement": "堀江晶太"
+  },
+  {
+    "show": "焰烬曙明",
+    "title": "End of Days (Monster Siren Records)",
+    "use": "片头曲",
+    "cid": null,
+    "source": "https://prts.wiki/index.php?oldid=433990#主题歌",
+    "vocals": "ReoNa"
+  },
+  {
+    "show": "焰烬曙明",
+    "title": "Truth",
+    "use": "片尾曲",
+    "cid": "880306",
+    "source": "https://prts.wiki/index.php?oldid=433990#主题歌",
+    "vocals": "糸奇はな",
+    "lyricists": "糸奇はな",
+    "composition": "糸奇はな",
+    "arrangement": "兼松众"
+  },
+  {
+    "show": "焰烬曙明",
+    "title": "生命換装",
+    "use": "片尾曲",
+    "cid": null,
+    "source": "https://prts.wiki/index.php?oldid=433990#主题歌",
+    "episode": "第26话",
+    "vocals": "ReoNa",
+    "lyricists": "傘村トータ（LIVE LAB.）",
+    "composition": "傘村トータ（LIVE LAB.）",
+    "arrangement": "宫野幸子（SHANGRI-LA INC.）"
+  },
+  {
+    "show": "鲤氏侦探事务所",
+    "title": "A Day in Lungmen",
+    "use": "片头曲",
+    "cid": "232274",
+    "source": "https://prts.wiki/index.php?oldid=265004#主题歌",
+    "arrangement": "Lawrence Ku 顾忠山、Damien Banzigou",
+    "composition": "Lawrence Ku 顾忠山"
+  },
+  {
+    "show": "鲤氏侦探事务所",
+    "title": "Home Service",
+    "use": "片尾曲",
+    "cid": "779400",
+    "source": "https://prts.wiki/index.php?oldid=265004#主题歌",
+    "episode": "第1、2、5、6话",
+    "composition": "Damien Banzigou、Lawrence Ku 顾忠山",
+    "arrangement": "Damien Banzigou、Lawrence Ku 顾忠山"
+  },
+  {
+    "show": "鲤氏侦探事务所",
+    "title": "Last Pill",
+    "use": "片尾曲",
+    "cid": "306829",
+    "source": "https://prts.wiki/index.php?oldid=265004#主题歌",
+    "episode": "第3话",
+    "arrangement": "Lawrence Ku 顾忠山、Damien Banzigou",
+    "composition": "Lawrence Ku 顾忠山"
+  },
+  {
+    "show": "鲤氏侦探事务所",
+    "title": "Jobimesque",
+    "use": "片尾曲",
+    "cid": "514558",
+    "source": "https://prts.wiki/index.php?oldid=265004#主题歌",
+    "episode": "第4话",
+    "arrangement": "Lawrence Ku 顾忠山、Damien Banzigou",
+    "composition": "Lawrence Ku 顾忠山"
+  },
+  {
+    "show": "鲤氏侦探事务所",
+    "title": "秋绪",
+    "use": "插曲",
+    "cid": null,
+    "source": "https://prts.wiki/index.php?oldid=265004#主题歌",
+    "related_cid": "125013",
+    "episode": "番外篇2",
+    "lyricists": "Juno",
+    "composition": "山川惠津子",
+    "vocals": "タイナカサチ（日文版） / 龟娘（中文版）"
+  },
+  {
+    "show": "小刻的画图写话",
+    "title": "刻俄柏号，出发！",
+    "use": "片头曲",
+    "cid": "779482",
+    "source": "https://prts.wiki/index.php?oldid=433971#主题歌",
+    "composition": "陈珩",
+    "lyricists": "77、靖",
+    "arrangement": "陈珩",
+    "vocals": "刘伃芳"
+  },
+  {
+    "show": "小刻的画图写话",
+    "title": "刻俄柏号，出发！ (ED ver.)",
+    "use": "片尾曲",
+    "cid": "461140",
+    "source": "https://prts.wiki/index.php?oldid=433971#主题歌",
+    "composition": "陈珩",
+    "arrangement": "陈珩"
+  }
+]

@@ -8,9 +8,11 @@ import re
 from urllib.parse import quote
 from urllib.request import Request, urlopen
 
-from .game import BANKS, BGM, CATEGORIES, CATEGORY, FIXED, GROUP, LABELS, POOLS, TRACKS, WEB, display_answers
+from .game import (BANKS, BGM, CATEGORIES, CATEGORY, FIXED, GROUP, LABELS, POOLS, TRACKS, WEB,
+                   display_answers, recording_root)
 from .quiz import POINTS, EXTRA_CATEGORY, PENALTY
 from .check_streams import check_url
+from .movements import ALTERNATES
 
 ROOT = WEB.parent
 STREAMS = ROOT / "data" / "streams.json"
@@ -85,18 +87,23 @@ def catalog(streams):
         source = track.get("source")
         if source and not source.startswith("https://prts.wiki/"):
             raise ValueError(f"Unexpected credit source for {cid}")
-        song = dict(name=track["name"], album=track["album"], root=track["instrumental_of"] or cid,
+        song = dict(name=track["name"], album=track["album"], root=recording_root(track),
                     instrumental=track["instrumental"], media=urls, wiki=rows[0]["source"] if rows else source,
                     artists=track["artists"], release=track["category"], cast=track["mv_cast"],
                     credits=track.get("credits", []), date=track.get("date"), tags=track.get("tags", []),
-                    events=list(dict.fromkeys(track["release_contexts"] + track["ep_events"])),
+                    movements=track.get("movements", []),
+                    events=list(dict.fromkeys(track["release_contexts"] + track["ep_events"] + track.get("game_events", []))),
                     stages=sorted({stage for row in rows for stage in row["stages"]}))
         if cid in BANKS["mixed"]:
             # Keep the canonical answer set for both choice and search modes.
             song["fields"] = {LABELS[k]: display_answers(k, spec["accept"])
                               for k, spec in BANKS["mixed"][cid].items() if k != "歌名"}
         songs[cid] = song
-    return dict(songs=songs, categories=CATEGORIES, category=CATEGORY, title=LABELS["歌名"],
+    groups = json.loads((ROOT / "data" / "movements.json").read_bytes())["groups"]
+    keywords = {event: [name, *group["aliases"]] for name, group in groups.items() for event in group["events"]}
+    for alias, event in ALTERNATES.items():
+        keywords[alias] = keywords[event]
+    return dict(songs=songs, eventKeywords=keywords, categories=CATEGORIES, category=CATEGORY, title=LABELS["歌名"],
                 fixed={LABELS[k]: v for k, v in FIXED.items()},
                 groups={LABELS[k]: v for k, v in GROUP.items()},
                 pools={LABELS[k]: v for k, v in POOLS.items()},

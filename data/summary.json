@@ -3,6 +3,10 @@
     "msr_tracks": 946,
     "msr_albums": 307,
     "netease_album_links": 300,
+    "live_items": 187,
+    "live_tracks": 151,
+    "animation_versions": 23,
+    "special_singles": 70,
     "distinct_titles": 943,
     "instrumental_suffix": 133,
     "instrumentals_including_hints": 135,
@@ -50,7 +54,23 @@
       "动画主题歌": 5,
       "特别发行": 5
     },
-    "release_events": 552,
+    "release_events": 574,
+    "movements": {
+      "为了明日": 91,
+      "方舟": 30,
+      "燎原": 28,
+      "那被祝福的": 25,
+      "山雪与银铁": 23,
+      "七丘的新芽": 25,
+      "霓虹之下": 25,
+      "岁岁今朝": 53,
+      "摘取未来之人": 33,
+      "自海渊的一瞥": 40,
+      "高塔迷影": 26,
+      "薪火重燃": 13,
+      "夏日律动": 72,
+      "泰拉奇谈": 78
+    },
     "extra_refs": {
       "独立单曲": 177,
       "外服单曲": 18,
@@ -64,11 +84,12 @@
     "track_metadata": {
       "source": 946,
       "date": 946,
-      "credits": 893,
-      "composers": 668,
-      "seconds": 939,
+      "credits": 938,
+      "composers": 669,
+      "seconds": 940,
       "anime": 83,
-      "concert": 29
+      "concert": 29,
+      "movements": 524
     }
   },
   "sources": {
@@ -79,6 +100,14 @@
     "albums": {
       "url": "https://monster-siren.hypergryph.com/api/albums",
       "fetched_utc": "2026-12-28T14:48:59+00:00"
+    },
+    "stage": {
+      "url": "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/excel/stage_table.json",
+      "fetched_utc": "2026-12-28T14:58:37+00:00"
+    },
+    "story_review_table": {
+      "url": "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/excel/story_review_table.json",
+      "fetched_utc": "2026-12-29T08:36:10+00:00"
     },
     "prts-html": {
       "url": "https://prts.wiki/w/%E9%9F%B3%E4%B9%90%E9%89%B4%E8%B5%8F",
@@ -95,6 +124,10 @@
     "ep": {
       "url": "https://prts.wiki/api.php?action=parse&page=%E9%9F%B3%E4%B9%90%E9%89%B4%E8%B5%8F%2F%E7%8B%AC%E7%AB%8B%E5%8D%95%E6%9B%B2&prop=wikitext%7Crevid&format=json&formatversion=2",
       "fetched_utc": "2026-12-28T14:54:37+00:00"
+    },
+    "prts-movements": {
+      "url": "https://prts.wiki/api.php?action=parse&page=%E5%85%B3%E5%8D%A1%E4%B8%80%E8%A7%88%2F%E6%9B%B2%E8%B0%B1&prop=wikitext%7Crevid&format=json&formatversion=2",
+      "fetched_utc": "2026-12-29T08:30:18+00:00"
     }
   },
   "wiki": {
@@ -112,6 +145,11 @@
       "page": "音乐鉴赏/独立单曲",
       "revision": 460305,
       "url": "https://prts.wiki/index.php?oldid=460305"
+    },
+    "prts-movements": {
+      "page": "关卡一览/曲谱",
+      "revision": 460154,
+      "url": "https://prts.wiki/index.php?oldid=460154"
     }
   },
   "credit": "PRTS 各页面贡献者。社区资料经抽取、整理与关联，适用 CC BY-NC-SA 4.0。曲目和游戏素材权利归各权利人，未包含音频。",

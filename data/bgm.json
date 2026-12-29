@@ -11,6 +11,7 @@
       "剧情"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -31,6 +32,7 @@
       "剧情"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -61,6 +63,7 @@
       "PM-10",
       "PM-11"
     ],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -86,6 +89,7 @@
       "PM-9",
       "PM-12"
     ],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -107,6 +111,7 @@
       "主界面"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [
       "演化"
     ],
@@ -131,6 +136,7 @@
       "宣传片"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -151,6 +157,7 @@
       "其他"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -172,6 +179,7 @@
       "宣传片"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [
       "卫戍协议：盟约"
@@ -194,6 +202,7 @@
       "主界面"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [
       "引航者试炼"
@@ -233,6 +242,7 @@
       "VEC-SP15",
       "VEC-SP16"
     ],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -267,6 +277,7 @@
       "VEC-11",
       "VEC-12"
     ],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -287,6 +298,7 @@
       "战斗"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -307,6 +319,7 @@
       "战斗"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -328,6 +341,7 @@
       "宣传片"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [
       "卫戍协议·规程"
@@ -366,6 +380,7 @@
       "VEC-SP09",
       "VEC-SP12"
     ],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -386,6 +401,7 @@
       "战斗"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -407,6 +423,7 @@
       "宣传片"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [
       "危机合约/浊燃作战"
@@ -429,6 +446,7 @@
       "战斗"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -449,6 +467,7 @@
       "战斗"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -470,6 +489,7 @@
       "宣传片"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [
       "危机合约/潮曦作战"
@@ -492,6 +512,7 @@
       "战斗"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -513,6 +534,7 @@
       "宣传片"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [
       "危机合约/净罪作战"
@@ -535,6 +557,7 @@
       "战斗"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -556,6 +579,7 @@
       "宣传片"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [
       "危机合约/弧光作战"
@@ -578,6 +602,7 @@
       "战斗"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -599,6 +624,7 @@
       "宣传片"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [
       "危机合约/涤墨作战"
@@ -621,6 +647,7 @@
       "主界面"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [
       "逐影集趣"
@@ -644,6 +671,7 @@
       "宣传片"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [
       "争锋频道"
@@ -666,6 +694,7 @@
       "主界面"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [
       "阵地足球锦标"
@@ -697,6 +726,16 @@
       "14-19",
       "H14-2"
     ],
+    "stage_events": {
+      "TR-25": "慈悲灯塔",
+      "14-12": "慈悲灯塔",
+      "14-14": "慈悲灯塔",
+      "14-15": "慈悲灯塔",
+      "14-16": "慈悲灯塔",
+      "14-17": "慈悲灯塔",
+      "14-19": "慈悲灯塔",
+      "H14-2": "慈悲灯塔"
+    },
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -729,6 +768,19 @@
       "14-11",
       "H14-1"
     ],
+    "stage_events": {
+      "14-2": "慈悲灯塔",
+      "14-3": "慈悲灯塔",
+      "14-4": "慈悲灯塔",
+      "14-5": "慈悲灯塔",
+      "14-6": "慈悲灯塔",
+      "14-7": "慈悲灯塔",
+      "14-8": "慈悲灯塔",
+      "14-9": "慈悲灯塔",
+      "14-10": "慈悲灯塔",
+      "14-11": "慈悲灯塔",
+      "H14-1": "慈悲灯塔"
+    },
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -752,6 +804,10 @@
       "14-18",
       "H14-3"
     ],
+    "stage_events": {
+      "14-18": "慈悲灯塔",
+      "H14-3": "慈悲灯塔"
+    },
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -774,6 +830,9 @@
     "stages": [
       "14-22"
     ],
+    "stage_events": {
+      "14-22": "慈悲灯塔"
+    },
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -796,6 +855,9 @@
     "stages": [
       "14-20"
     ],
+    "stage_events": {
+      "14-20": "慈悲灯塔"
+    },
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -820,6 +882,10 @@
       "14-21",
       "H14-4"
     ],
+    "stage_events": {
+      "14-21": "慈悲灯塔",
+      "H14-4": "慈悲灯塔"
+    },
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -840,6 +906,7 @@
       "主界面"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [
       "慈悲灯塔"
@@ -866,6 +933,7 @@
       "IG-FT-2",
       "IG-S-4"
     ],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -887,6 +955,7 @@
       "宣传片"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [
       "促融共竞"
@@ -909,6 +978,7 @@
       "战斗"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -929,6 +999,7 @@
       "战斗"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -949,6 +1020,7 @@
       "战斗"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -969,6 +1041,7 @@
       "战斗"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -989,6 +1062,7 @@
       "战斗"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -1009,6 +1083,7 @@
       "主界面"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [
       "沙中之火",
@@ -1033,6 +1108,7 @@
       "地图"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [
       "旷漠"
     ],
@@ -1055,6 +1131,7 @@
       "地图"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -1076,6 +1153,7 @@
       "宣传片"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [
       "卫戍协议"
@@ -1098,6 +1176,7 @@
       "战斗"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -1123,6 +1202,7 @@
       "VEC-05",
       "VEC-08"
     ],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -1157,6 +1237,7 @@
       "VEC-SP07",
       "VEC-SP08"
     ],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -1177,6 +1258,7 @@
       "主界面"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [
       "矢量突破"
@@ -1199,6 +1281,7 @@
       "战斗"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -1219,6 +1302,7 @@
       "战斗"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -1240,6 +1324,7 @@
       "宣传片"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [
       "次生预案"
@@ -1266,6 +1351,7 @@
       "IG-OR-2",
       "IG-S-4"
     ],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -1286,6 +1372,7 @@
       "主界面"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [
       "罗德岛促融共竞"
@@ -1313,6 +1400,7 @@
       "BF-2",
       "BF-3"
     ],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [
       "愚人节活动#2022"
@@ -1335,6 +1423,7 @@
       "主界面"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [
       "愚人节活动#2023"
@@ -1365,6 +1454,13 @@
       "17-5",
       "17-6"
     ],
+    "stage_events": {
+      "17-2": "相变临界",
+      "17-3": "相变临界",
+      "17-4": "相变临界",
+      "17-5": "相变临界",
+      "17-6": "相变临界"
+    },
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -1401,6 +1497,22 @@
       "H17-2",
       "H17-3"
     ],
+    "stage_events": {
+      "17-7": "相变临界",
+      "17-8": "相变临界",
+      "17-9": "相变临界",
+      "17-10": "相变临界",
+      "17-11": "相变临界",
+      "17-12": "相变临界",
+      "17-13": "相变临界",
+      "17-14": "相变临界",
+      "17-15": "相变临界",
+      "17-16": "相变临界",
+      "17-17": "相变临界",
+      "H17-1": "相变临界",
+      "H17-2": "相变临界",
+      "H17-3": "相变临界"
+    },
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -1424,6 +1536,10 @@
       "17-18",
       "H17-4"
     ],
+    "stage_events": {
+      "17-18": "相变临界",
+      "H17-4": "相变临界"
+    },
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -1446,6 +1562,9 @@
     "stages": [
       "17-18"
     ],
+    "stage_events": {
+      "17-18": "相变临界"
+    },
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -1466,6 +1585,7 @@
       "主界面"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [
       "相变临界"
@@ -1488,6 +1608,7 @@
       "首页场景"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [
       "执着"
     ],
@@ -1510,6 +1631,7 @@
       "剧情"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -1530,6 +1652,7 @@
       "剧情"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -1551,6 +1674,7 @@
       "主界面"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [
       "好久不见"
@@ -1573,6 +1697,7 @@
       "剧情"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -1593,6 +1718,7 @@
       "剧情"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -1631,6 +1757,21 @@
       "BW-4",
       "TB-DB-3"
     ],
+    "stage_events": {
+      "CB-1": "喧闹法则",
+      "CB-2": "喧闹法则",
+      "CB-3": "喧闹法则",
+      "CB-4": "喧闹法则",
+      "CB-6": "喧闹法则",
+      "CB-7": "喧闹法则",
+      "CB-EX1": "喧闹法则",
+      "CB-EX2": "喧闹法则",
+      "CB-EX3": "喧闹法则",
+      "CB-EX4": "喧闹法则",
+      "PL-2": "灯火序曲",
+      "TB-9": "阴云火花",
+      "TC-7": "未尽篇章"
+    },
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -1660,6 +1801,14 @@
       "CB-EX8",
       "BW-S-1"
     ],
+    "stage_events": {
+      "CB-5": "喧闹法则",
+      "CB-8": "喧闹法则",
+      "CB-9": "喧闹法则",
+      "CB-EX5": "喧闹法则",
+      "CB-EX6": "喧闹法则",
+      "CB-EX8": "喧闹法则"
+    },
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -1685,6 +1834,11 @@
       "CB-EX7",
       "BH-8"
     ],
+    "stage_events": {
+      "CB-10": "喧闹法则",
+      "CB-EX7": "喧闹法则",
+      "BH-8": "此地之外"
+    },
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -1706,6 +1860,7 @@
       "主界面"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [
       "喧闹法则"
@@ -1728,6 +1883,7 @@
       "主界面"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [
       "愚人节活动#2024"
@@ -1761,6 +1917,7 @@
       "AK-S-1",
       "AK-S-2"
     ],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -1781,6 +1938,7 @@
       "主界面"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [
       "愚人节活动#2025"
@@ -1810,6 +1968,7 @@
       "RE-5",
       "RE-6"
     ],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -1830,6 +1989,7 @@
       "主界面"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [
       "愚人节活动#2026"
@@ -1852,6 +2012,7 @@
       "主界面"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [
       "危机合约/蛮鳞行动"
@@ -1874,6 +2035,7 @@
       "战斗"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -1895,6 +2057,7 @@
       "宣传片"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [
       "危机合约/松烟行动"
@@ -1917,6 +2080,7 @@
       "战斗"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -1938,6 +2102,7 @@
       "宣传片"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [
       "危机合约/寻昼行动"
@@ -1961,6 +2126,7 @@
       "其他"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -1982,6 +2148,7 @@
       "其他"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -2002,6 +2169,7 @@
       "剧情"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -2023,6 +2191,7 @@
       "主界面"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [
       "日暮寻路"
@@ -2046,6 +2215,7 @@
       "宣传片"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -2067,6 +2237,7 @@
       "宣传片"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -2087,6 +2258,7 @@
       "剧情"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -2107,6 +2279,7 @@
       "剧情"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -2128,6 +2301,7 @@
       "其他"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -2148,6 +2322,7 @@
       "剧情"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -2169,6 +2344,7 @@
       "主界面"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [
       "灯火序曲"
@@ -2191,6 +2367,7 @@
       "剧情"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -2211,6 +2388,7 @@
       "剧情"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -2234,6 +2412,9 @@
     "stages": [
       "DM-MO-1"
     ],
+    "stage_events": {
+      "DM-MO-1": "生于黑夜"
+    },
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -2261,6 +2442,12 @@
       "DM-EX-2",
       "BW-3"
     ],
+    "stage_events": {
+      "DM-1": "生于黑夜",
+      "DM-6": "生于黑夜",
+      "DM-EX-1": "生于黑夜",
+      "DM-EX-2": "生于黑夜"
+    },
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -2290,6 +2477,14 @@
       "TB-5",
       "AW-8"
     ],
+    "stage_events": {
+      "DM-7": "生于黑夜",
+      "DM-8": "生于黑夜",
+      "DM-EX-5": "生于黑夜",
+      "DM-EX-6": "生于黑夜",
+      "TB-5": "阴云火花",
+      "AW-8": "日暮寻路"
+    },
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -2319,6 +2514,15 @@
       "DM-EX-4",
       "BH-2"
     ],
+    "stage_events": {
+      "DM-2": "生于黑夜",
+      "DM-3": "生于黑夜",
+      "DM-4": "生于黑夜",
+      "DM-5": "生于黑夜",
+      "DM-EX-3": "生于黑夜",
+      "DM-EX-4": "生于黑夜",
+      "BH-2": "此地之外"
+    },
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -2339,6 +2543,7 @@
       "主界面"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [
       "生于黑夜"
@@ -2361,6 +2566,7 @@
       "剧情"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -2399,6 +2605,25 @@
       "H7-3",
       "TB-7"
     ],
+    "stage_events": {
+      "7-6": "苦难摇篮",
+      "7-8": "苦难摇篮",
+      "7-9": "苦难摇篮",
+      "7-10": "苦难摇篮",
+      "7-11": "苦难摇篮",
+      "7-12": "苦难摇篮",
+      "7-13": "苦难摇篮",
+      "7-14": "苦难摇篮",
+      "7-15": "苦难摇篮",
+      "7-16": "苦难摇篮",
+      "7-17": "苦难摇篮",
+      "S7-1": "苦难摇篮",
+      "S7-2": "苦难摇篮",
+      "H7-1": "苦难摇篮",
+      "H7-2": "苦难摇篮",
+      "H7-3": "苦难摇篮",
+      "TB-7": "阴云火花"
+    },
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -2425,6 +2650,12 @@
       "7-4",
       "7-5"
     ],
+    "stage_events": {
+      "7-2": "苦难摇篮",
+      "7-3": "苦难摇篮",
+      "7-4": "苦难摇篮",
+      "7-5": "苦难摇篮"
+    },
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -2450,6 +2681,10 @@
       "VI-7",
       "TN-4"
     ],
+    "stage_events": {
+      "7-18": "苦难摇篮",
+      "VI-7": "如我所见"
+    },
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -2472,6 +2707,9 @@
     "stages": [
       "H7-4"
     ],
+    "stage_events": {
+      "H7-4": "苦难摇篮"
+    },
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -2492,6 +2730,7 @@
       "主界面"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [
       "红松林"
@@ -2514,6 +2753,7 @@
       "战斗"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -2535,6 +2775,7 @@
       "宣传片"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [
       "危机合约/渊默行动"
@@ -2557,6 +2798,7 @@
       "战斗"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -2577,6 +2819,7 @@
       "战斗"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -2598,6 +2841,7 @@
       "宣传片"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [
       "危机合约/黄铁行动"
@@ -2620,6 +2864,7 @@
       "主界面"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [
       "乌萨斯的孩子们"
@@ -2642,6 +2887,7 @@
       "主界面"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [
       "乌萨斯的孩子们"
@@ -2664,6 +2910,7 @@
       "主界面"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [
       "乌萨斯的孩子们"
@@ -2686,6 +2933,7 @@
       "战斗"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -2707,6 +2955,7 @@
       "宣传片"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [
       "危机合约/尘环行动"
@@ -2735,6 +2984,11 @@
       "TW-S-2",
       "TW-EX-8"
     ],
+    "stage_events": {
+      "TW-8": "沃伦姆德的薄暮",
+      "TW-S-2": "沃伦姆德的薄暮",
+      "TW-EX-8": "沃伦姆德的薄暮"
+    },
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -2772,6 +3026,22 @@
       "TB-1",
       "TB-8"
     ],
+    "stage_events": {
+      "TW-TR-1": "沃伦姆德的薄暮",
+      "TW-5": "沃伦姆德的薄暮",
+      "TW-6": "沃伦姆德的薄暮",
+      "TW-7": "沃伦姆德的薄暮",
+      "TW-S-1": "沃伦姆德的薄暮",
+      "TW-EX-1": "沃伦姆德的薄暮",
+      "TW-EX-2": "沃伦姆德的薄暮",
+      "TW-EX-5": "沃伦姆德的薄暮",
+      "TW-EX-6": "沃伦姆德的薄暮",
+      "TW-EX-7": "沃伦姆德的薄暮",
+      "TW-MO-1": "沃伦姆德的薄暮",
+      "BH-7": "此地之外",
+      "TB-1": "阴云火花",
+      "TB-8": "阴云火花"
+    },
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -2800,6 +3070,15 @@
       "TW-EX-4",
       "AW-2"
     ],
+    "stage_events": {
+      "TW-1": "沃伦姆德的薄暮",
+      "TW-2": "沃伦姆德的薄暮",
+      "TW-3": "沃伦姆德的薄暮",
+      "TW-4": "沃伦姆德的薄暮",
+      "TW-EX-3": "沃伦姆德的薄暮",
+      "TW-EX-4": "沃伦姆德的薄暮",
+      "AW-2": "日暮寻路"
+    },
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -2821,6 +3100,7 @@
       "主界面"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [
       "沃伦姆德的薄暮"
@@ -2844,6 +3124,7 @@
       "宣传片"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [
       "危机合约/利刃行动"
@@ -2866,6 +3147,7 @@
       "战斗"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -2887,6 +3169,7 @@
       "宣传片"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [
       "危机合约/赝波行动"
@@ -2914,6 +3197,11 @@
       "RI-EX-8",
       "VI-7"
     ],
+    "stage_events": {
+      "RI-8": "密林悍将归来",
+      "RI-EX-8": "密林悍将归来",
+      "VI-7": "如我所见"
+    },
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -2940,6 +3228,13 @@
       "RI-EX-2",
       "VI-1"
     ],
+    "stage_events": {
+      "RI-1": "密林悍将归来",
+      "RI-2": "密林悍将归来",
+      "RI-EX-1": "密林悍将归来",
+      "RI-EX-2": "密林悍将归来",
+      "VI-1": "如我所见"
+    },
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -2968,6 +3263,13 @@
       "RI-EX-3",
       "RI-EX-4"
     ],
+    "stage_events": {
+      "RI-TR-1": "密林悍将归来",
+      "RI-3": "密林悍将归来",
+      "RI-4": "密林悍将归来",
+      "RI-EX-3": "密林悍将归来",
+      "RI-EX-4": "密林悍将归来"
+    },
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -2998,6 +3300,16 @@
       "RI-EX-7",
       "FA-5"
     ],
+    "stage_events": {
+      "RI-5": "密林悍将归来",
+      "RI-6": "密林悍将归来",
+      "RI-7": "密林悍将归来",
+      "RI-9": "密林悍将归来",
+      "RI-EX-5": "密林悍将归来",
+      "RI-EX-6": "密林悍将归来",
+      "RI-EX-7": "密林悍将归来",
+      "FA-5": "踏寻往昔之风"
+    },
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -3019,6 +3331,7 @@
       "主界面"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [
       "密林悍将归来"
@@ -3041,6 +3354,7 @@
       "战斗"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [
@@ -3068,6 +3382,7 @@
       "主界面"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [
       "刻俄柏的灰蕈迷境"
@@ -3090,6 +3405,7 @@
       "其他"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -3110,6 +3426,7 @@
       "其他"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -3130,6 +3447,7 @@
       "战斗"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -3151,6 +3469,7 @@
       "宣传片"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [
       "危机合约/起源行动"
@@ -3186,6 +3505,20 @@
       "DH-MO-1",
       "TC-6"
     ],
+    "stage_events": {
+      "DH-TR-1": "多索雷斯假日",
+      "DH-1": "多索雷斯假日",
+      "DH-2": "多索雷斯假日",
+      "DH-3": "多索雷斯假日",
+      "DH-4": "多索雷斯假日",
+      "DH-S-1": "多索雷斯假日",
+      "DH-S-4": "多索雷斯假日",
+      "DH-EX-1": "多索雷斯假日",
+      "DH-EX-5": "多索雷斯假日",
+      "DH-EX-6": "多索雷斯假日",
+      "DH-MO-1": "多索雷斯假日",
+      "TC-6": "未尽篇章"
+    },
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -3218,6 +3551,19 @@
       "DH-EX-4",
       "DH-EX-7"
     ],
+    "stage_events": {
+      "DH-5": "多索雷斯假日",
+      "DH-TR-2": "多索雷斯假日",
+      "DH-6": "多索雷斯假日",
+      "DH-7": "多索雷斯假日",
+      "DH-8": "多索雷斯假日",
+      "DH-S-2": "多索雷斯假日",
+      "DH-S-3": "多索雷斯假日",
+      "DH-EX-2": "多索雷斯假日",
+      "DH-EX-3": "多索雷斯假日",
+      "DH-EX-4": "多索雷斯假日",
+      "DH-EX-7": "多索雷斯假日"
+    },
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -3241,6 +3587,10 @@
       "DH-9",
       "DH-EX-8"
     ],
+    "stage_events": {
+      "DH-9": "多索雷斯假日",
+      "DH-EX-8": "多索雷斯假日"
+    },
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -3262,6 +3612,7 @@
       "宣传片"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [
       "多索雷斯假日"
@@ -3285,6 +3636,7 @@
       "主界面"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [
       "踏寻往昔之风"
@@ -3307,6 +3659,7 @@
       "主界面"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [
       "骑兵与猎人2020"
@@ -3338,6 +3691,13 @@
       "MN-EX-7",
       "BH-6"
     ],
+    "stage_events": {
+      "MN-7": "玛莉娅·临光",
+      "MN-EX-5": "玛莉娅·临光",
+      "MN-EX-6": "玛莉娅·临光",
+      "MN-EX-7": "玛莉娅·临光",
+      "BH-6": "此地之外"
+    },
     "home_scenes": [],
     "menu_refs": [
       "荷谟伊智境"
@@ -3365,6 +3725,11 @@
       "VI-7",
       "TN-3"
     ],
+    "stage_events": {
+      "MN-8": "玛莉娅·临光",
+      "MN-EX-8": "玛莉娅·临光",
+      "VI-7": "如我所见"
+    },
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -3399,6 +3764,20 @@
       "PS-6",
       "AW-S-1"
     ],
+    "stage_events": {
+      "MN-1": "玛莉娅·临光",
+      "MN-2": "玛莉娅·临光",
+      "MN-3": "玛莉娅·临光",
+      "MN-4": "玛莉娅·临光",
+      "MN-5": "玛莉娅·临光",
+      "MN-6": "玛莉娅·临光",
+      "MN-EX-1": "玛莉娅·临光",
+      "MN-EX-2": "玛莉娅·临光",
+      "MN-EX-3": "玛莉娅·临光",
+      "MN-EX-4": "玛莉娅·临光",
+      "PS-6": "红松林",
+      "AW-S-1": "日暮寻路"
+    },
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -3420,6 +3799,7 @@
       "宣传片"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [
       "玛莉娅临光"
@@ -3447,6 +3827,11 @@
       "NL-EX-8",
       "NL-S-4"
     ],
+    "stage_events": {
+      "NL-10": "长夜临光",
+      "NL-EX-8": "长夜临光",
+      "NL-S-4": "长夜临光"
+    },
     "home_scenes": [],
     "menu_refs": [
       "长夜临光"
@@ -3486,6 +3871,22 @@
       "TB-3",
       "AW-3"
     ],
+    "stage_events": {
+      "NL-TR-1": "长夜临光",
+      "NL-2": "长夜临光",
+      "NL-4": "长夜临光",
+      "NL-TR-2": "长夜临光",
+      "NL-6": "长夜临光",
+      "NL-8": "长夜临光",
+      "NL-S-1": "长夜临光",
+      "NL-EX-1": "长夜临光",
+      "NL-EX-3": "长夜临光",
+      "NL-EX-5": "长夜临光",
+      "NL-EX-7": "长夜临光",
+      "NL-S-3": "长夜临光",
+      "TB-3": "阴云火花",
+      "AW-3": "日暮寻路"
+    },
     "home_scenes": [],
     "menu_refs": [
       "长夜临光"
@@ -3521,6 +3922,19 @@
       "NL-S-5",
       "TC-4"
     ],
+    "stage_events": {
+      "NL-1": "长夜临光",
+      "NL-3": "长夜临光",
+      "NL-5": "长夜临光",
+      "NL-7": "长夜临光",
+      "NL-9": "长夜临光",
+      "NL-S-2": "长夜临光",
+      "NL-EX-2": "长夜临光",
+      "NL-EX-4": "长夜临光",
+      "NL-EX-6": "长夜临光",
+      "NL-S-5": "长夜临光",
+      "TC-4": "未尽篇章"
+    },
     "home_scenes": [],
     "menu_refs": [
       "长夜临光"
@@ -3543,6 +3957,7 @@
       "主界面"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [
       "长夜临光"
@@ -3565,6 +3980,7 @@
       "剧情"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -3585,6 +4001,7 @@
       "剧情"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -3606,6 +4023,7 @@
       "主界面"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [
       "阴云火花"
@@ -3628,6 +4046,7 @@
       "剧情"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -3649,6 +4068,7 @@
       "宣传片"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -3678,6 +4098,13 @@
       "BH-3",
       "TB-DB-1"
     ],
+    "stage_events": {
+      "R8-1": "怒号光明",
+      "R8-2": "怒号光明",
+      "R8-3": "怒号光明",
+      "R8-4": "怒号光明",
+      "BH-3": "此地之外"
+    },
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -3705,6 +4132,14 @@
       "R8-9",
       "R8-10"
     ],
+    "stage_events": {
+      "R8-5": "怒号光明",
+      "R8-6": "怒号光明",
+      "R8-7": "怒号光明",
+      "R8-8": "怒号光明",
+      "R8-9": "怒号光明",
+      "R8-10": "怒号光明"
+    },
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -3729,6 +4164,10 @@
       "H8-3",
       "TN-4"
     ],
+    "stage_events": {
+      "M8-8": "怒号光明",
+      "H8-3": "怒号光明"
+    },
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -3752,6 +4191,10 @@
       "M8-8",
       "H8-3"
     ],
+    "stage_events": {
+      "M8-8": "怒号光明",
+      "H8-3": "怒号光明"
+    },
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -3776,6 +4219,11 @@
       "M8-7",
       "PL-4"
     ],
+    "stage_events": {
+      "M8-6": "怒号光明",
+      "M8-7": "怒号光明",
+      "PL-4": "灯火序曲"
+    },
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -3799,6 +4247,10 @@
       "R8-11",
       "H8-1"
     ],
+    "stage_events": {
+      "R8-11": "怒号光明",
+      "H8-1": "怒号光明"
+    },
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -3824,6 +4276,12 @@
       "H8-2",
       "H8-4"
     ],
+    "stage_events": {
+      "JT8-2": "怒号光明",
+      "JT8-3": "怒号光明",
+      "H8-2": "怒号光明",
+      "H8-4": "怒号光明"
+    },
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -3847,6 +4305,10 @@
       "JT8-3",
       "H8-4"
     ],
+    "stage_events": {
+      "JT8-3": "怒号光明",
+      "H8-4": "怒号光明"
+    },
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -3868,6 +4330,7 @@
       "宣传片"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -3888,6 +4351,7 @@
       "战斗"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -3909,6 +4373,7 @@
       "宣传片"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [
       "危机合约/燃灰行动"
@@ -3932,6 +4397,7 @@
       "宣传片"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [
       "春分"
@@ -3957,6 +4423,10 @@
       "BI-8",
       "BI-EX-8"
     ],
+    "stage_events": {
+      "BI-8": "风雪过境",
+      "BI-EX-8": "风雪过境"
+    },
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -3984,6 +4454,14 @@
       "BI-EX-6",
       "BI-EX-7"
     ],
+    "stage_events": {
+      "BI-5": "风雪过境",
+      "BI-6": "风雪过境",
+      "BI-7": "风雪过境",
+      "BI-EX-5": "风雪过境",
+      "BI-EX-6": "风雪过境",
+      "BI-EX-7": "风雪过境"
+    },
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -4017,6 +4495,19 @@
       "BI-EX-4",
       "TC-1"
     ],
+    "stage_events": {
+      "BI-TR-1": "风雪过境",
+      "BI-1": "风雪过境",
+      "BI-2": "风雪过境",
+      "BI-3": "风雪过境",
+      "BI-4": "风雪过境",
+      "BI-TR-2": "风雪过境",
+      "BI-EX-1": "风雪过境",
+      "BI-EX-2": "风雪过境",
+      "BI-EX-3": "风雪过境",
+      "BI-EX-4": "风雪过境",
+      "TC-1": "未尽篇章"
+    },
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -4037,6 +4528,7 @@
       "主界面"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [
       "风雪过境"
@@ -4059,6 +4551,7 @@
       "剧情"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -4079,6 +4572,7 @@
       "剧情"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -4100,6 +4594,7 @@
       "其他"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -4120,6 +4615,7 @@
       "剧情"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -4151,6 +4647,18 @@
       "MB-EX-3",
       "MB-EX-4"
     ],
+    "stage_events": {
+      "MB-1": "孤岛风云",
+      "MB-TR-1": "孤岛风云",
+      "MB-2": "孤岛风云",
+      "MB-3": "孤岛风云",
+      "MB-4": "孤岛风云",
+      "MB-5": "孤岛风云",
+      "MB-EX-1": "孤岛风云",
+      "MB-EX-2": "孤岛风云",
+      "MB-EX-3": "孤岛风云",
+      "MB-EX-4": "孤岛风云"
+    },
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -4176,6 +4684,11 @@
       "MB-EX-8",
       "TC-8"
     ],
+    "stage_events": {
+      "MB-8": "孤岛风云",
+      "MB-EX-8": "孤岛风云",
+      "TC-8": "未尽篇章"
+    },
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -4204,6 +4717,13 @@
       "MB-EX-6",
       "MB-EX-7"
     ],
+    "stage_events": {
+      "MB-6": "孤岛风云",
+      "MB-7": "孤岛风云",
+      "MB-EX-5": "孤岛风云",
+      "MB-EX-6": "孤岛风云",
+      "MB-EX-7": "孤岛风云"
+    },
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -4224,6 +4744,7 @@
       "主界面"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [
       "孤岛风云"
@@ -4247,6 +4768,7 @@
       "宣传片"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [
       "此地之外"
@@ -4271,6 +4793,9 @@
     "stages": [
       "15-2"
     ],
+    "stage_events": {
+      "15-2": "离解复合"
+    },
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -4294,6 +4819,10 @@
       "15-20",
       "H15-4"
     ],
+    "stage_events": {
+      "15-20": "离解复合",
+      "H15-4": "离解复合"
+    },
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -4317,6 +4846,10 @@
       "15-20",
       "H15-4"
     ],
+    "stage_events": {
+      "15-20": "离解复合",
+      "H15-4": "离解复合"
+    },
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -4348,6 +4881,18 @@
       "15-19",
       "H15-2"
     ],
+    "stage_events": {
+      "15-3": "离解复合",
+      "15-4": "离解复合",
+      "15-5": "离解复合",
+      "15-6": "离解复合",
+      "15-7": "离解复合",
+      "15-8": "离解复合",
+      "15-9": "离解复合",
+      "15-10": "离解复合",
+      "15-19": "离解复合",
+      "H15-2": "离解复合"
+    },
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -4378,6 +4923,17 @@
       "H15-1",
       "H15-3"
     ],
+    "stage_events": {
+      "15-11": "离解复合",
+      "15-12": "离解复合",
+      "15-13": "离解复合",
+      "15-14": "离解复合",
+      "15-15": "离解复合",
+      "15-17": "离解复合",
+      "15-18": "离解复合",
+      "H15-1": "离解复合",
+      "H15-3": "离解复合"
+    },
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -4398,6 +4954,7 @@
       "主界面"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [
       "离解复合"
@@ -4431,6 +4988,17 @@
       "IW-EX-4",
       "TC-2"
     ],
+    "stage_events": {
+      "IW-1": "将进酒",
+      "IW-2": "将进酒",
+      "IW-3": "将进酒",
+      "IW-4": "将进酒",
+      "IW-EX-1": "将进酒",
+      "IW-EX-2": "将进酒",
+      "IW-EX-3": "将进酒",
+      "IW-EX-4": "将进酒",
+      "TC-2": "未尽篇章"
+    },
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -4459,6 +5027,15 @@
       "IW-EX-6",
       "IW-EX-7"
     ],
+    "stage_events": {
+      "IW-5": "将进酒",
+      "IW-6": "将进酒",
+      "IW-7": "将进酒",
+      "IW-8": "将进酒",
+      "IW-EX-5": "将进酒",
+      "IW-EX-6": "将进酒",
+      "IW-EX-7": "将进酒"
+    },
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -4483,6 +5060,10 @@
       "IW-9",
       "IW-EX-8"
     ],
+    "stage_events": {
+      "IW-9": "将进酒",
+      "IW-EX-8": "将进酒"
+    },
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -4504,6 +5085,7 @@
       "主界面"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [
       "山岳"
     ],
@@ -4528,6 +5110,7 @@
       "战斗"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -4548,6 +5131,7 @@
       "战斗"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -4569,6 +5153,7 @@
       "宣传片"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [
       "危机合约/铅封行动"
@@ -4601,6 +5186,16 @@
       "BW-6",
       "TG-7"
     ],
+    "stage_events": {
+      "WR-7": "画中人",
+      "WR-8": "画中人",
+      "WR-9": "画中人",
+      "WR-EX-5": "画中人",
+      "WR-EX-6": "画中人",
+      "WR-EX-7": "画中人",
+      "TB-10": "阴云火花",
+      "TG-7": "去咧嘴谷"
+    },
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -4627,6 +5222,13 @@
       "WR-EX-3",
       "WR-EX-4"
     ],
+    "stage_events": {
+      "WR-4": "画中人",
+      "WR-5": "画中人",
+      "WR-6": "画中人",
+      "WR-EX-3": "画中人",
+      "WR-EX-4": "画中人"
+    },
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -4652,6 +5254,10 @@
       "WR-10",
       "WR-EX-8"
     ],
+    "stage_events": {
+      "WR-10": "画中人",
+      "WR-EX-8": "画中人"
+    },
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -4680,6 +5286,15 @@
       "WR-EX-2",
       "PS-4"
     ],
+    "stage_events": {
+      "WR-1": "画中人",
+      "WR-TR-1": "画中人",
+      "WR-2": "画中人",
+      "WR-3": "画中人",
+      "WR-EX-1": "画中人",
+      "WR-EX-2": "画中人",
+      "PS-4": "红松林"
+    },
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -4700,6 +5315,7 @@
       "主界面"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [
       "画中人"
@@ -4720,6 +5336,7 @@
     "name_candidate": null,
     "uses": [],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -4738,6 +5355,7 @@
     "name_candidate": null,
     "uses": [],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -4756,6 +5374,7 @@
     "name_candidate": null,
     "uses": [],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -4776,6 +5395,7 @@
       "主界面"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [
       "反常光谱"
@@ -4799,6 +5419,7 @@
       "主界面"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [
       "花圃"
     ],
@@ -4840,6 +5461,23 @@
       "GA-EX-7",
       "AW-4"
     ],
+    "stage_events": {
+      "GA-1": "吾导先路",
+      "GA-2": "吾导先路",
+      "GA-3": "吾导先路",
+      "GA-4": "吾导先路",
+      "GA-5": "吾导先路",
+      "GA-6": "吾导先路",
+      "GA-7": "吾导先路",
+      "GA-EX-1": "吾导先路",
+      "GA-EX-2": "吾导先路",
+      "GA-EX-3": "吾导先路",
+      "GA-EX-4": "吾导先路",
+      "GA-EX-5": "吾导先路",
+      "GA-EX-6": "吾导先路",
+      "GA-EX-7": "吾导先路",
+      "AW-4": "日暮寻路"
+    },
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -4863,6 +5501,10 @@
       "GA-8",
       "GA-EX-8"
     ],
+    "stage_events": {
+      "GA-8": "吾导先路",
+      "GA-EX-8": "吾导先路"
+    },
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -4885,6 +5527,7 @@
       "宣传片"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [
       "澄空"
     ],
@@ -4913,6 +5556,7 @@
       "OD-8",
       "OD-EX-8"
     ],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -4942,6 +5586,9 @@
       "OD-EX-3",
       "VI-3"
     ],
+    "stage_events": {
+      "VI-3": "如我所见"
+    },
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -4973,6 +5620,9 @@
       "OD-EX-7",
       "PL-5"
     ],
+    "stage_events": {
+      "PL-5": "灯火序曲"
+    },
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -4993,6 +5643,7 @@
       "主界面"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [
       "源石尘行动"
@@ -5015,6 +5666,7 @@
       "战斗"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -5035,6 +5687,7 @@
       "战斗"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -5055,6 +5708,7 @@
       "主界面"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [
       "罗德岛防御协议"
@@ -5078,6 +5732,7 @@
       "主界面"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [
       "愚人节活动#2021"
@@ -5103,6 +5758,7 @@
       "宣传片"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [
       "意塑"
     ],
@@ -5135,6 +5791,19 @@
       "SN-EX-2",
       "SN-EX-3"
     ],
+    "stage_events": {
+      "SN-1": "愚人号",
+      "SN-2": "愚人号",
+      "SN-TR-1": "愚人号",
+      "SN-3": "愚人号",
+      "SN-EX-1": "愚人号",
+      "SN-EX-2": "愚人号",
+      "SN-EX-3": "愚人号",
+      "SN-S-1-A": "愚人号",
+      "SN-S-1-B": "愚人号",
+      "SN-S-2-A": "愚人号",
+      "SN-S-2-B": "愚人号"
+    },
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -5161,6 +5830,15 @@
       "SN-EX-4",
       "SN-EX-5"
     ],
+    "stage_events": {
+      "SN-4": "愚人号",
+      "SN-5": "愚人号",
+      "SN-6": "愚人号",
+      "SN-EX-4": "愚人号",
+      "SN-EX-5": "愚人号",
+      "SN-S-3-A": "愚人号",
+      "SN-S-3-B": "愚人号"
+    },
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -5188,6 +5866,15 @@
       "SN-EX-6",
       "SN-EX-7"
     ],
+    "stage_events": {
+      "SN-7": "愚人号",
+      "SN-8": "愚人号",
+      "SN-9": "愚人号",
+      "SN-EX-6": "愚人号",
+      "SN-EX-7": "愚人号",
+      "SN-S-4-A": "愚人号",
+      "SN-S-4-B": "愚人号"
+    },
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -5213,6 +5900,11 @@
       "SN-EX-8",
       "SN-S-5"
     ],
+    "stage_events": {
+      "SN-10": "愚人号",
+      "SN-EX-8": "愚人号",
+      "SN-S-5": "愚人号"
+    },
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -5233,6 +5925,7 @@
       "主界面"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -5257,6 +5950,10 @@
       "WD-8",
       "WD-EX-8"
     ],
+    "stage_events": {
+      "WD-8": "遗尘漫步",
+      "WD-EX-8": "遗尘漫步"
+    },
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -5297,6 +5994,27 @@
       "TB-6",
       "TC-3"
     ],
+    "stage_events": {
+      "WD-1": "遗尘漫步",
+      "WD-TR-1": "遗尘漫步",
+      "WD-2": "遗尘漫步",
+      "WD-3": "遗尘漫步",
+      "WD-4": "遗尘漫步",
+      "WD-5": "遗尘漫步",
+      "WD-6": "遗尘漫步",
+      "WD-7": "遗尘漫步",
+      "WD-EX-1": "遗尘漫步",
+      "WD-EX-2": "遗尘漫步",
+      "WD-EX-3": "遗尘漫步",
+      "WD-EX-4": "遗尘漫步",
+      "WD-EX-5": "遗尘漫步",
+      "WD-EX-6": "遗尘漫步",
+      "WD-EX-7": "遗尘漫步",
+      "VI-2": "如我所见",
+      "PS-5": "红松林",
+      "TB-6": "阴云火花",
+      "TC-3": "未尽篇章"
+    },
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -5318,6 +6036,7 @@
       "主界面"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [
       "足迹"
     ],
@@ -5346,6 +6065,10 @@
       "SV-9",
       "SV-EX-8"
     ],
+    "stage_events": {
+      "SV-9": "覆潮之下",
+      "SV-EX-8": "覆潮之下"
+    },
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -5384,6 +6107,24 @@
       "SV-EX-6",
       "SV-EX-7"
     ],
+    "stage_events": {
+      "SV-1": "覆潮之下",
+      "SV-TR-1": "覆潮之下",
+      "SV-2": "覆潮之下",
+      "SV-3": "覆潮之下",
+      "SV-4": "覆潮之下",
+      "SV-5": "覆潮之下",
+      "SV-6": "覆潮之下",
+      "SV-7": "覆潮之下",
+      "SV-8": "覆潮之下",
+      "SV-EX-1": "覆潮之下",
+      "SV-EX-2": "覆潮之下",
+      "SV-EX-3": "覆潮之下",
+      "SV-EX-4": "覆潮之下",
+      "SV-EX-5": "覆潮之下",
+      "SV-EX-6": "覆潮之下",
+      "SV-EX-7": "覆潮之下"
+    },
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -5405,6 +6146,7 @@
       "主界面"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [
       "秘海"
     ],
@@ -5430,6 +6172,7 @@
       "宣传片"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -5450,6 +6193,7 @@
       "主界面"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [
       "危机合约/光谱行动"
@@ -5473,6 +6217,7 @@
       "宣传片"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [
       "我们明日见"
@@ -5516,6 +6261,25 @@
       "LT-2",
       "LT-3"
     ],
+    "stage_events": {
+      "LE-TR-1": "尘影余音",
+      "LE-1": "尘影余音",
+      "LE-2": "尘影余音",
+      "LE-3": "尘影余音",
+      "LE-4": "尘影余音",
+      "LE-TR-2": "尘影余音",
+      "LE-5": "尘影余音",
+      "LE-6": "尘影余音",
+      "LE-7": "尘影余音",
+      "LE-EX-1": "尘影余音",
+      "LE-EX-2": "尘影余音",
+      "LE-EX-3": "尘影余音",
+      "LE-EX-4": "尘影余音",
+      "LE-EX-5": "尘影余音",
+      "LE-EX-6": "尘影余音",
+      "LE-EX-7": "尘影余音",
+      "AW-S-2": "日暮寻路"
+    },
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -5539,6 +6303,10 @@
       "LE-8",
       "LE-EX-8"
     ],
+    "stage_events": {
+      "LE-8": "尘影余音",
+      "LE-EX-8": "尘影余音"
+    },
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -5563,6 +6331,10 @@
       "LE-8",
       "LE-EX-8"
     ],
+    "stage_events": {
+      "LE-8": "尘影余音",
+      "LE-EX-8": "尘影余音"
+    },
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -5587,6 +6359,10 @@
       "LE-8",
       "LE-EX-8"
     ],
+    "stage_events": {
+      "LE-8": "尘影余音",
+      "LE-EX-8": "尘影余音"
+    },
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -5607,6 +6383,7 @@
       "主界面"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [
       "尘影余音"
@@ -5630,6 +6407,7 @@
       "宣传片"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [
       "镜中集"
@@ -5670,6 +6448,25 @@
       "DV-EX-6",
       "DV-EX-7"
     ],
+    "stage_events": {
+      "DV-1": "绿野幻梦",
+      "DV-2": "绿野幻梦",
+      "DV-TR-1": "绿野幻梦",
+      "DV-3": "绿野幻梦",
+      "DV-4": "绿野幻梦",
+      "DV-5": "绿野幻梦",
+      "DV-6": "绿野幻梦",
+      "DV-7": "绿野幻梦",
+      "DV-S-1": "绿野幻梦",
+      "DV-S-2": "绿野幻梦",
+      "DV-EX-1": "绿野幻梦",
+      "DV-EX-2": "绿野幻梦",
+      "DV-EX-3": "绿野幻梦",
+      "DV-EX-4": "绿野幻梦",
+      "DV-EX-5": "绿野幻梦",
+      "DV-EX-6": "绿野幻梦",
+      "DV-EX-7": "绿野幻梦"
+    },
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -5694,6 +6491,10 @@
       "DV-8",
       "DV-EX-8"
     ],
+    "stage_events": {
+      "DV-8": "绿野幻梦",
+      "DV-EX-8": "绿野幻梦"
+    },
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -5715,6 +6516,7 @@
       "主界面"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [
       "林野"
     ],
@@ -5740,6 +6542,7 @@
       "宣传片"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [
       "十字路口"
@@ -5776,6 +6579,20 @@
       "IC-MO-1",
       "LT-4"
     ],
+    "stage_events": {
+      "IC-1": "理想城：长夏狂欢季",
+      "IC-2": "理想城：长夏狂欢季",
+      "IC-TR-1": "理想城：长夏狂欢季",
+      "IC-3": "理想城：长夏狂欢季",
+      "IC-4": "理想城：长夏狂欢季",
+      "IC-P-1": "理想城：长夏狂欢季",
+      "IC-EX-1": "理想城：长夏狂欢季",
+      "IC-EX-2": "理想城：长夏狂欢季",
+      "IC-EX-3": "理想城：长夏狂欢季",
+      "IC-EX-4": "理想城：长夏狂欢季",
+      "IC-S-1": "理想城：长夏狂欢季",
+      "IC-MO-1": "理想城：长夏狂欢季"
+    },
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -5814,6 +6631,20 @@
       "LT-3",
       "LT-6"
     ],
+    "stage_events": {
+      "IC-5": "理想城：长夏狂欢季",
+      "IC-6": "理想城：长夏狂欢季",
+      "IC-7": "理想城：长夏狂欢季",
+      "IC-8": "理想城：长夏狂欢季",
+      "IC-P-2": "理想城：长夏狂欢季",
+      "IC-EX-5": "理想城：长夏狂欢季",
+      "IC-EX-6": "理想城：长夏狂欢季",
+      "IC-EX-7": "理想城：长夏狂欢季",
+      "IC-S-2": "理想城：长夏狂欢季",
+      "IC-S-3": "理想城：长夏狂欢季",
+      "IC-MO-1": "理想城：长夏狂欢季",
+      "DC-3": "春分"
+    },
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -5840,6 +6671,12 @@
       "IC-S-4",
       "IC-MO-1"
     ],
+    "stage_events": {
+      "IC-9": "理想城：长夏狂欢季",
+      "IC-EX-8": "理想城：长夏狂欢季",
+      "IC-S-4": "理想城：长夏狂欢季",
+      "IC-MO-1": "理想城：长夏狂欢季"
+    },
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -5860,6 +6697,7 @@
       "主界面"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [
       "理想城：长夏狂欢季"
@@ -5883,6 +6721,7 @@
       "宣传片"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [
       "丛林症结"
@@ -5929,6 +6768,30 @@
       "IS-S-4",
       "TN-4"
     ],
+    "stage_events": {
+      "IS-1": "叙拉古人",
+      "IS-TR-1": "叙拉古人",
+      "IS-2": "叙拉古人",
+      "IS-3": "叙拉古人",
+      "IS-4": "叙拉古人",
+      "IS-5": "叙拉古人",
+      "IS-6": "叙拉古人",
+      "IS-7": "叙拉古人",
+      "IS-8": "叙拉古人",
+      "IS-9": "叙拉古人",
+      "IS-EX-1": "叙拉古人",
+      "IS-EX-2": "叙拉古人",
+      "IS-EX-3": "叙拉古人",
+      "IS-EX-4": "叙拉古人",
+      "IS-EX-5": "叙拉古人",
+      "IS-EX-6": "叙拉古人",
+      "IS-EX-7": "叙拉古人",
+      "IS-S-1": "叙拉古人",
+      "IS-S-2": "叙拉古人",
+      "IS-S-3": "叙拉古人",
+      "IS-S-4": "叙拉古人",
+      "IS-QT": "叙拉古人"
+    },
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -5955,6 +6818,11 @@
       "IS-S-5",
       "TN-4"
     ],
+    "stage_events": {
+      "IS-10": "叙拉古人",
+      "IS-EX-8": "叙拉古人",
+      "IS-S-5": "叙拉古人"
+    },
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -5975,6 +6843,7 @@
       "主界面"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [
       "叙拉古人"
@@ -6024,6 +6893,32 @@
       "H9-5",
       "AW-7"
     ],
+    "stage_events": {
+      "9-2": "风暴瞭望",
+      "9-3": "风暴瞭望",
+      "9-4": "风暴瞭望",
+      "9-5": "风暴瞭望",
+      "9-6": "风暴瞭望",
+      "TR-19": "风暴瞭望",
+      "9-7": "风暴瞭望",
+      "9-8": "风暴瞭望",
+      "9-9": "风暴瞭望",
+      "9-10": "风暴瞭望",
+      "9-11": "风暴瞭望",
+      "9-12": "风暴瞭望",
+      "9-13": "风暴瞭望",
+      "9-14": "风暴瞭望",
+      "9-15": "风暴瞭望",
+      "9-16": "风暴瞭望",
+      "9-17": "风暴瞭望",
+      "9-18": "风暴瞭望",
+      "H9-1": "风暴瞭望",
+      "H9-2": "风暴瞭望",
+      "H9-3": "风暴瞭望",
+      "H9-4": "风暴瞭望",
+      "H9-5": "风暴瞭望",
+      "AW-7": "日暮寻路"
+    },
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -6049,6 +6944,10 @@
       "H9-6",
       "TN-4"
     ],
+    "stage_events": {
+      "9-19": "风暴瞭望",
+      "H9-6": "风暴瞭望"
+    },
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -6069,6 +6968,7 @@
       "剧情"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -6107,6 +7007,24 @@
       "FC-EX-6",
       "FC-EX-7"
     ],
+    "stage_events": {
+      "FC-TR-1": "照我以火",
+      "FC-1": "照我以火",
+      "FC-2": "照我以火",
+      "FC-3": "照我以火",
+      "FC-4": "照我以火",
+      "FC-TR-2": "照我以火",
+      "FC-5": "照我以火",
+      "FC-6": "照我以火",
+      "FC-7": "照我以火",
+      "FC-EX-1": "照我以火",
+      "FC-EX-2": "照我以火",
+      "FC-EX-3": "照我以火",
+      "FC-EX-4": "照我以火",
+      "FC-EX-5": "照我以火",
+      "FC-EX-6": "照我以火",
+      "FC-EX-7": "照我以火"
+    },
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -6130,6 +7048,10 @@
       "FC-8",
       "FC-EX-8"
     ],
+    "stage_events": {
+      "FC-8": "照我以火",
+      "FC-EX-8": "照我以火"
+    },
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -6151,6 +7073,7 @@
       "宣传片"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [
       "照我以火"
@@ -6183,6 +7106,16 @@
       "WB-7",
       "WB-8"
     ],
+    "stage_events": {
+      "WB-1": "登临意",
+      "WB-2": "登临意",
+      "WB-3": "登临意",
+      "WB-4": "登临意",
+      "WB-5": "登临意",
+      "WB-6": "登临意",
+      "WB-7": "登临意",
+      "WB-8": "登临意"
+    },
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -6213,6 +7146,16 @@
       "WB-EX-6",
       "WB-EX-7"
     ],
+    "stage_events": {
+      "WB-TR-1": "登临意",
+      "WB-EX-1": "登临意",
+      "WB-EX-2": "登临意",
+      "WB-EX-3": "登临意",
+      "WB-EX-4": "登临意",
+      "WB-EX-5": "登临意",
+      "WB-EX-6": "登临意",
+      "WB-EX-7": "登临意"
+    },
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -6238,6 +7181,10 @@
       "WB-EX-8",
       "TN-4"
     ],
+    "stage_events": {
+      "WB-9": "登临意",
+      "WB-EX-8": "登临意"
+    },
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -6258,6 +7205,7 @@
       "主界面"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [
       "登临意"
@@ -6280,6 +7228,7 @@
       "剧情"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -6300,6 +7249,7 @@
       "剧情"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -6339,6 +7289,31 @@
       "CW-EX-6",
       "CW-EX-7"
     ],
+    "stage_events": {
+      "CW-TR-1": "孤星",
+      "CW-3": "孤星",
+      "CW-4": "孤星",
+      "CW-5": "孤星",
+      "CW-TR-2": "孤星",
+      "CW-7": "孤星",
+      "CW-8": "孤星",
+      "CW-9": "孤星",
+      "CW-P-1": "孤星",
+      "CW-P-2": "孤星",
+      "CW-EX-1": "孤星",
+      "CW-EX-2": "孤星",
+      "CW-EX-3": "孤星",
+      "CW-EX-4": "孤星",
+      "CW-EX-5": "孤星",
+      "CW-EX-6": "孤星",
+      "CW-EX-7": "孤星",
+      "CW-S-1-A": "孤星",
+      "CW-S-1-B": "孤星",
+      "CW-S-2-A": "孤星",
+      "CW-S-2-B": "孤星",
+      "CW-S-3-A": "孤星",
+      "CW-S-3-B": "孤星"
+    },
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -6364,6 +7339,11 @@
       "CW-EX-8",
       "CW-S-4"
     ],
+    "stage_events": {
+      "CW-10": "孤星",
+      "CW-EX-8": "孤星",
+      "CW-S-4": "孤星"
+    },
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -6385,6 +7365,7 @@
       "主界面"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [
       "星迹"
     ],
@@ -6409,6 +7390,7 @@
       "剧情"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -6447,6 +7429,24 @@
       "HE-EX-6",
       "HE-EX-7"
     ],
+    "stage_events": {
+      "HE-TR-1": "空想花庭",
+      "HE-1": "空想花庭",
+      "HE-2": "空想花庭",
+      "HE-3": "空想花庭",
+      "HE-TR-2": "空想花庭",
+      "HE-4": "空想花庭",
+      "HE-5": "空想花庭",
+      "HE-6": "空想花庭",
+      "HE-7": "空想花庭",
+      "HE-EX-1": "空想花庭",
+      "HE-EX-2": "空想花庭",
+      "HE-EX-3": "空想花庭",
+      "HE-EX-4": "空想花庭",
+      "HE-EX-5": "空想花庭",
+      "HE-EX-6": "空想花庭",
+      "HE-EX-7": "空想花庭"
+    },
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -6471,6 +7471,10 @@
       "HE-8",
       "HE-EX-8"
     ],
+    "stage_events": {
+      "HE-8": "空想花庭",
+      "HE-EX-8": "空想花庭"
+    },
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -6492,6 +7496,7 @@
       "宣传片"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [
       "空想花庭"
@@ -6515,6 +7520,7 @@
       "其他"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -6538,6 +7544,9 @@
     "stages": [
       "10-17"
     ],
+    "stage_events": {
+      "10-17": "破碎日冕"
+    },
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -6562,6 +7571,11 @@
       "H10-2",
       "H10-3"
     ],
+    "stage_events": {
+      "H10-1": "破碎日冕",
+      "H10-2": "破碎日冕",
+      "H10-3": "破碎日冕"
+    },
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -6596,6 +7610,19 @@
       "10-14",
       "10-16"
     ],
+    "stage_events": {
+      "10-2": "破碎日冕",
+      "10-3": "破碎日冕",
+      "10-4": "破碎日冕",
+      "10-5": "破碎日冕",
+      "10-6": "破碎日冕",
+      "10-8": "破碎日冕",
+      "10-9": "破碎日冕",
+      "10-10": "破碎日冕",
+      "10-12": "破碎日冕",
+      "10-14": "破碎日冕",
+      "10-16": "破碎日冕"
+    },
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -6621,6 +7648,11 @@
       "10-11",
       "10-15"
     ],
+    "stage_events": {
+      "10-7": "破碎日冕",
+      "10-11": "破碎日冕",
+      "10-15": "破碎日冕"
+    },
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -6641,6 +7673,7 @@
       "剧情"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -6662,6 +7695,7 @@
       "首页场景"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [
       "甜度"
     ],
@@ -6696,6 +7730,19 @@
       "SL-EX-7",
       "SL-S-2"
     ],
+    "stage_events": {
+      "SL-2": "火山旅梦",
+      "SL-4": "火山旅梦",
+      "SL-5": "火山旅梦",
+      "SL-7": "火山旅梦",
+      "SL-P-1": "火山旅梦",
+      "SL-P-3": "火山旅梦",
+      "SL-EX-2": "火山旅梦",
+      "SL-EX-3": "火山旅梦",
+      "SL-EX-5": "火山旅梦",
+      "SL-EX-7": "火山旅梦",
+      "SL-S-2": "火山旅梦"
+    },
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -6728,6 +7775,19 @@
       "SL-S-4",
       "SL-MO-1"
     ],
+    "stage_events": {
+      "SL-TR-1": "火山旅梦",
+      "SL-1": "火山旅梦",
+      "SL-3": "火山旅梦",
+      "SL-6": "火山旅梦",
+      "SL-P-2": "火山旅梦",
+      "SL-EX-1": "火山旅梦",
+      "SL-EX-4": "火山旅梦",
+      "SL-EX-6": "火山旅梦",
+      "SL-S-1": "火山旅梦",
+      "SL-S-4": "火山旅梦",
+      "SL-MO-1": "火山旅梦"
+    },
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -6756,6 +7816,13 @@
       "SL-S-5",
       "TN-2"
     ],
+    "stage_events": {
+      "SL-TR-2": "火山旅梦",
+      "SL-8": "火山旅梦",
+      "SL-EX-8": "火山旅梦",
+      "SL-S-3": "火山旅梦",
+      "SL-S-5": "火山旅梦"
+    },
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -6777,6 +7844,7 @@
       "主界面"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [
       "泉湾"
     ],
@@ -6802,6 +7870,7 @@
       "主界面"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [
       "泉湾"
     ],
@@ -6824,6 +7893,7 @@
     "name_candidate": null,
     "uses": [],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -6842,6 +7912,7 @@
     "name_candidate": null,
     "uses": [],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -6878,6 +7949,23 @@
       "CV-EX-6",
       "CV-EX-7"
     ],
+    "stage_events": {
+      "CV-1": "不义之财",
+      "CV-TR-1": "不义之财",
+      "CV-2": "不义之财",
+      "CV-3": "不义之财",
+      "CV-4": "不义之财",
+      "CV-5": "不义之财",
+      "CV-6": "不义之财",
+      "CV-7": "不义之财",
+      "CV-EX-1": "不义之财",
+      "CV-EX-2": "不义之财",
+      "CV-EX-3": "不义之财",
+      "CV-EX-4": "不义之财",
+      "CV-EX-5": "不义之财",
+      "CV-EX-6": "不义之财",
+      "CV-EX-7": "不义之财"
+    },
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -6901,6 +7989,10 @@
       "CV-8",
       "CV-EX-8"
     ],
+    "stage_events": {
+      "CV-8": "不义之财",
+      "CV-EX-8": "不义之财"
+    },
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -6922,6 +8014,7 @@
       "宣传片"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [
       "不义之财"
@@ -6957,6 +8050,17 @@
       "LT-5",
       "LT-6"
     ],
+    "stage_events": {
+      "ZT-1": "崔林特尔梅之金",
+      "ZT-TR-1": "崔林特尔梅之金",
+      "ZT-2": "崔林特尔梅之金",
+      "ZT-3": "崔林特尔梅之金",
+      "ZT-6": "崔林特尔梅之金",
+      "ZT-7": "崔林特尔梅之金",
+      "ZT-EX-1": "崔林特尔梅之金",
+      "ZT-EX-4": "崔林特尔梅之金",
+      "ZT-S-1": "崔林特尔梅之金"
+    },
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -6991,6 +8095,20 @@
       "ZT-S-2",
       "ZT-S-4"
     ],
+    "stage_events": {
+      "ZT-4": "崔林特尔梅之金",
+      "ZT-5": "崔林特尔梅之金",
+      "ZT-TR-2": "崔林特尔梅之金",
+      "ZT-8": "崔林特尔梅之金",
+      "ZT-9": "崔林特尔梅之金",
+      "ZT-EX-2": "崔林特尔梅之金",
+      "ZT-EX-3": "崔林特尔梅之金",
+      "ZT-EX-5": "崔林特尔梅之金",
+      "ZT-EX-6": "崔林特尔梅之金",
+      "ZT-EX-7": "崔林特尔梅之金",
+      "ZT-S-2": "崔林特尔梅之金",
+      "ZT-S-4": "崔林特尔梅之金"
+    },
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -7011,6 +8129,7 @@
       "主界面"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [
       "崔林特尔梅之金"
@@ -7033,6 +8152,7 @@
       "剧情"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -7053,6 +8173,7 @@
       "剧情"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -7073,6 +8194,7 @@
       "剧情"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -7093,6 +8215,7 @@
       "剧情"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -7113,6 +8236,7 @@
       "剧情"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -7138,6 +8262,12 @@
       "ZT-S-3",
       "ZT-S-5"
     ],
+    "stage_events": {
+      "ZT-10": "崔林特尔梅之金",
+      "ZT-EX-8": "崔林特尔梅之金",
+      "ZT-S-3": "崔林特尔梅之金",
+      "ZT-S-5": "崔林特尔梅之金"
+    },
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -7163,6 +8293,12 @@
       "ZT-S-3",
       "ZT-S-5"
     ],
+    "stage_events": {
+      "ZT-10": "崔林特尔梅之金",
+      "ZT-EX-8": "崔林特尔梅之金",
+      "ZT-S-3": "崔林特尔梅之金",
+      "ZT-S-5": "崔林特尔梅之金"
+    },
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -7188,6 +8324,12 @@
       "ZT-S-3",
       "ZT-S-5"
     ],
+    "stage_events": {
+      "ZT-10": "崔林特尔梅之金",
+      "ZT-EX-8": "崔林特尔梅之金",
+      "ZT-S-3": "崔林特尔梅之金",
+      "ZT-S-5": "崔林特尔梅之金"
+    },
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -7213,6 +8355,12 @@
       "ZT-S-3",
       "ZT-S-5"
     ],
+    "stage_events": {
+      "ZT-10": "崔林特尔梅之金",
+      "ZT-EX-8": "崔林特尔梅之金",
+      "ZT-S-3": "崔林特尔梅之金",
+      "ZT-S-5": "崔林特尔梅之金"
+    },
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -7249,6 +8397,23 @@
       "RS-EX-6",
       "RS-EX-7"
     ],
+    "stage_events": {
+      "RS-TR-1": "银心湖列车",
+      "RS-1": "银心湖列车",
+      "RS-2": "银心湖列车",
+      "RS-3": "银心湖列车",
+      "RS-4": "银心湖列车",
+      "RS-5": "银心湖列车",
+      "RS-6": "银心湖列车",
+      "RS-7": "银心湖列车",
+      "RS-EX-1": "银心湖列车",
+      "RS-EX-2": "银心湖列车",
+      "RS-EX-3": "银心湖列车",
+      "RS-EX-4": "银心湖列车",
+      "RS-EX-5": "银心湖列车",
+      "RS-EX-6": "银心湖列车",
+      "RS-EX-7": "银心湖列车"
+    },
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -7270,6 +8435,7 @@
       "宣传片"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [
       "银心湖列车"
@@ -7296,6 +8462,10 @@
       "RS-8",
       "RS-EX-8"
     ],
+    "stage_events": {
+      "RS-8": "银心湖列车",
+      "RS-EX-8": "银心湖列车"
+    },
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -7326,6 +8496,17 @@
       "HS-EX-3",
       "HS-MO-1"
     ],
+    "stage_events": {
+      "HS-1": "怀黍离",
+      "HS-TR-1": "怀黍离",
+      "HS-2": "怀黍离",
+      "HS-3": "怀黍离",
+      "HS-4": "怀黍离",
+      "HS-EX-1": "怀黍离",
+      "HS-EX-2": "怀黍离",
+      "HS-EX-3": "怀黍离",
+      "HS-MO-1": "怀黍离"
+    },
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -7359,6 +8540,20 @@
       "HS-S-2",
       "HS-S-3"
     ],
+    "stage_events": {
+      "HS-TR-2": "怀黍离",
+      "HS-5": "怀黍离",
+      "HS-6": "怀黍离",
+      "HS-7": "怀黍离",
+      "HS-8": "怀黍离",
+      "HS-EX-4": "怀黍离",
+      "HS-EX-5": "怀黍离",
+      "HS-EX-6": "怀黍离",
+      "HS-EX-7": "怀黍离",
+      "HS-S-1": "怀黍离",
+      "HS-S-2": "怀黍离",
+      "HS-S-3": "怀黍离"
+    },
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -7381,6 +8576,7 @@
       "宣传片"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [
       "青穰"
     ],
@@ -7410,6 +8606,11 @@
       "HS-EX-8",
       "HS-S-4"
     ],
+    "stage_events": {
+      "HS-9": "怀黍离",
+      "HS-EX-8": "怀黍离",
+      "HS-S-4": "怀黍离"
+    },
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -7443,6 +8644,20 @@
       "11-18",
       "11-19"
     ],
+    "stage_events": {
+      "11-1": "淬火尘霾",
+      "11-2": "淬火尘霾",
+      "11-5": "淬火尘霾",
+      "11-6": "淬火尘霾",
+      "11-7": "淬火尘霾",
+      "11-9": "淬火尘霾",
+      "11-11": "淬火尘霾",
+      "11-13": "淬火尘霾",
+      "11-14": "淬火尘霾",
+      "11-16": "淬火尘霾",
+      "11-18": "淬火尘霾",
+      "11-19": "淬火尘霾"
+    },
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -7472,6 +8687,15 @@
       "H11-1",
       "H11-3"
     ],
+    "stage_events": {
+      "11-3": "淬火尘霾",
+      "11-8": "淬火尘霾",
+      "11-12": "淬火尘霾",
+      "11-15": "淬火尘霾",
+      "11-17": "淬火尘霾",
+      "H11-1": "淬火尘霾",
+      "H11-3": "淬火尘霾"
+    },
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -7497,6 +8721,11 @@
       "H11-2",
       "H11-4"
     ],
+    "stage_events": {
+      "11-20": "淬火尘霾",
+      "H11-2": "淬火尘霾",
+      "H11-4": "淬火尘霾"
+    },
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -7523,6 +8752,11 @@
       "H11-2",
       "H11-4"
     ],
+    "stage_events": {
+      "11-20": "淬火尘霾",
+      "H11-2": "淬火尘霾",
+      "H11-4": "淬火尘霾"
+    },
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -7561,6 +8795,7 @@
       "CR-EX-7",
       "CR-MO-1"
     ],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -7583,6 +8818,7 @@
       "宣传片"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [
       "显扬"
     ],
@@ -7611,6 +8847,7 @@
       "CR-8",
       "CR-EX-8"
     ],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -7634,6 +8871,9 @@
     "stages": [
       "BB-9"
     ],
+    "stage_events": {
+      "BB-9": "巴别塔"
+    },
     "home_scenes": [],
     "menu_refs": [
       "巴别塔"
@@ -7679,6 +8919,30 @@
       "BB-S-4",
       "BB-MO-1"
     ],
+    "stage_events": {
+      "BB-1": "巴别塔",
+      "BB-TR-1": "巴别塔",
+      "BB-2": "巴别塔",
+      "BB-3": "巴别塔",
+      "BB-4": "巴别塔",
+      "BB-5": "巴别塔",
+      "BB-6": "巴别塔",
+      "BB-7": "巴别塔",
+      "BB-8": "巴别塔",
+      "BB-EX-1": "巴别塔",
+      "BB-EX-2": "巴别塔",
+      "BB-EX-3": "巴别塔",
+      "BB-EX-4": "巴别塔",
+      "BB-EX-5": "巴别塔",
+      "BB-EX-6": "巴别塔",
+      "BB-EX-7": "巴别塔",
+      "BB-EX-8": "巴别塔",
+      "BB-S-1": "巴别塔",
+      "BB-S-2": "巴别塔",
+      "BB-S-3": "巴别塔",
+      "BB-S-4": "巴别塔",
+      "BB-MO-1": "巴别塔"
+    },
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -7702,6 +8966,9 @@
     "stages": [
       "BB-10"
     ],
+    "stage_events": {
+      "BB-10": "巴别塔"
+    },
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -7723,6 +8990,7 @@
       "宣传片"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [
       "生路"
@@ -7762,6 +9030,24 @@
       "BP-EX-6",
       "BP-EX-7"
     ],
+    "stage_events": {
+      "BP-1": "生路",
+      "BP-TR-1": "生路",
+      "BP-2": "生路",
+      "BP-3": "生路",
+      "BP-4": "生路",
+      "BP-5": "生路",
+      "BP-6": "生路",
+      "BP-7": "生路",
+      "BP-9": "生路",
+      "BP-EX-1": "生路",
+      "BP-EX-2": "生路",
+      "BP-EX-3": "生路",
+      "BP-EX-4": "生路",
+      "BP-EX-5": "生路",
+      "BP-EX-6": "生路",
+      "BP-EX-7": "生路"
+    },
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -7785,6 +9071,10 @@
       "BP-8",
       "BP-EX-8"
     ],
+    "stage_events": {
+      "BP-8": "生路",
+      "BP-EX-8": "生路"
+    },
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -7808,6 +9098,10 @@
       "AS-9",
       "AS-EX-8"
     ],
+    "stage_events": {
+      "AS-9": "太阳甩在身后",
+      "AS-EX-8": "太阳甩在身后"
+    },
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -7838,6 +9132,17 @@
       "AS-EX-3",
       "AS-EX-4"
     ],
+    "stage_events": {
+      "AS-1": "太阳甩在身后",
+      "AS-TR-1": "太阳甩在身后",
+      "AS-2": "太阳甩在身后",
+      "AS-3": "太阳甩在身后",
+      "AS-4": "太阳甩在身后",
+      "AS-EX-1": "太阳甩在身后",
+      "AS-EX-2": "太阳甩在身后",
+      "AS-EX-3": "太阳甩在身后",
+      "AS-EX-4": "太阳甩在身后"
+    },
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -7867,6 +9172,15 @@
       "AS-EX-6",
       "AS-EX-7"
     ],
+    "stage_events": {
+      "AS-5": "太阳甩在身后",
+      "AS-6": "太阳甩在身后",
+      "AS-7": "太阳甩在身后",
+      "AS-8": "太阳甩在身后",
+      "AS-EX-5": "太阳甩在身后",
+      "AS-EX-6": "太阳甩在身后",
+      "AS-EX-7": "太阳甩在身后"
+    },
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -7888,6 +9202,7 @@
       "宣传片"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [
       "太阳甩在身后"
@@ -7914,6 +9229,7 @@
       "DT-8",
       "DT-EX-8"
     ],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -7945,6 +9261,7 @@
       "DT-EX-2",
       "DT-EX-3"
     ],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -7972,6 +9289,7 @@
       "DT-EX-6",
       "DT-EX-7"
     ],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -7994,6 +9312,7 @@
       "宣传片"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [
       "地城"
     ],
@@ -8031,6 +9350,19 @@
       "TR-22",
       "TR-23"
     ],
+    "stage_events": {
+      "12-2": "惊霆无声",
+      "12-3": "惊霆无声",
+      "12-5": "惊霆无声",
+      "12-6": "惊霆无声",
+      "12-8": "惊霆无声",
+      "12-10": "惊霆无声",
+      "12-12": "惊霆无声",
+      "12-14": "惊霆无声",
+      "12-17": "惊霆无声",
+      "TR-22": "惊霆无声",
+      "TR-23": "惊霆无声"
+    },
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -8063,6 +9395,18 @@
       "12-19",
       "H12-2"
     ],
+    "stage_events": {
+      "12-4": "惊霆无声",
+      "12-7": "惊霆无声",
+      "12-9": "惊霆无声",
+      "12-13": "惊霆无声",
+      "12-15": "惊霆无声",
+      "12-16": "惊霆无声",
+      "12-17": "惊霆无声",
+      "12-18": "惊霆无声",
+      "12-19": "惊霆无声",
+      "H12-2": "惊霆无声"
+    },
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -8089,6 +9433,12 @@
       "H12-3",
       "H12-4"
     ],
+    "stage_events": {
+      "12-20": "惊霆无声",
+      "H12-1": "惊霆无声",
+      "H12-3": "惊霆无声",
+      "H12-4": "惊霆无声"
+    },
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -8126,6 +9476,24 @@
       "GO-EX-6",
       "GO-EX-7"
     ],
+    "stage_events": {
+      "GO-1": "追迹日落以西",
+      "GO-TR-1": "追迹日落以西",
+      "GO-2": "追迹日落以西",
+      "GO-3": "追迹日落以西",
+      "GO-4": "追迹日落以西",
+      "GO-5": "追迹日落以西",
+      "GO-6": "追迹日落以西",
+      "GO-7": "追迹日落以西",
+      "GO-8": "追迹日落以西",
+      "GO-EX-1": "追迹日落以西",
+      "GO-EX-2": "追迹日落以西",
+      "GO-EX-3": "追迹日落以西",
+      "GO-EX-4": "追迹日落以西",
+      "GO-EX-5": "追迹日落以西",
+      "GO-EX-6": "追迹日落以西",
+      "GO-EX-7": "追迹日落以西"
+    },
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -8149,6 +9517,10 @@
       "GO-9",
       "GO-EX-8"
     ],
+    "stage_events": {
+      "GO-9": "追迹日落以西",
+      "GO-EX-8": "追迹日落以西"
+    },
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -8169,6 +9541,7 @@
       "主界面"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [
       "追迹日落以西"
@@ -8192,6 +9565,7 @@
       "其他"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -8212,6 +9586,7 @@
       "主界面"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [
       "尖灭测试作战"
@@ -8252,6 +9627,23 @@
       "PV-S-3",
       "PV-S-4"
     ],
+    "stage_events": {
+      "PV-TR-1": "揭幕者们",
+      "PV-1": "揭幕者们",
+      "PV-3": "揭幕者们",
+      "PV-4": "揭幕者们",
+      "PV-7": "揭幕者们",
+      "PV-9": "揭幕者们",
+      "PV-SP-2": "揭幕者们",
+      "PV-SP-3": "揭幕者们",
+      "PV-EX-1": "揭幕者们",
+      "PV-EX-2": "揭幕者们",
+      "PV-EX-4": "揭幕者们",
+      "PV-EX-5": "揭幕者们",
+      "PV-S-1": "揭幕者们",
+      "PV-S-3": "揭幕者们",
+      "PV-S-4": "揭幕者们"
+    },
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -8277,6 +9669,11 @@
       "PV-EX-8",
       "PV-S-5"
     ],
+    "stage_events": {
+      "PV-10": "揭幕者们",
+      "PV-EX-8": "揭幕者们",
+      "PV-S-5": "揭幕者们"
+    },
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -8307,6 +9704,17 @@
       "PV-EX-7",
       "PV-S-2"
     ],
+    "stage_events": {
+      "PV-2": "揭幕者们",
+      "PV-5": "揭幕者们",
+      "PV-6": "揭幕者们",
+      "PV-8": "揭幕者们",
+      "PV-SP-1": "揭幕者们",
+      "PV-EX-3": "揭幕者们",
+      "PV-EX-6": "揭幕者们",
+      "PV-EX-7": "揭幕者们",
+      "PV-S-2": "揭幕者们"
+    },
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -8328,6 +9736,7 @@
       "主界面"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [
       "揭幕者们"
@@ -8366,6 +9775,23 @@
       "EP-EX-6",
       "EP-EX-7"
     ],
+    "stage_events": {
+      "EP-TR-1": "出苍白海",
+      "EP-1": "出苍白海",
+      "EP-2": "出苍白海",
+      "EP-3": "出苍白海",
+      "EP-4": "出苍白海",
+      "EP-5": "出苍白海",
+      "EP-6": "出苍白海",
+      "EP-7": "出苍白海",
+      "EP-EX-1": "出苍白海",
+      "EP-EX-2": "出苍白海",
+      "EP-EX-3": "出苍白海",
+      "EP-EX-4": "出苍白海",
+      "EP-EX-5": "出苍白海",
+      "EP-EX-6": "出苍白海",
+      "EP-EX-7": "出苍白海"
+    },
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -8390,6 +9816,10 @@
       "EP-8",
       "EP-EX-8"
     ],
+    "stage_events": {
+      "EP-8": "出苍白海",
+      "EP-EX-8": "出苍白海"
+    },
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -8411,6 +9841,7 @@
       "宣传片"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [
       "出苍白海"
@@ -8437,6 +9868,11 @@
       "OR-EX-8",
       "OR-S-4"
     ],
+    "stage_events": {
+      "OR-9": "相见欢",
+      "OR-EX-8": "相见欢",
+      "OR-S-4": "相见欢"
+    },
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -8471,6 +9907,20 @@
       "OR-S-2",
       "OR-MO-1"
     ],
+    "stage_events": {
+      "OR-TR-1": "相见欢",
+      "OR-1": "相见欢",
+      "OR-2": "相见欢",
+      "OR-3": "相见欢",
+      "OR-4": "相见欢",
+      "OR-EX-1": "相见欢",
+      "OR-EX-2": "相见欢",
+      "OR-EX-3": "相见欢",
+      "OR-EX-4": "相见欢",
+      "OR-S-1": "相见欢",
+      "OR-S-2": "相见欢",
+      "OR-MO-1": "相见欢"
+    },
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -8500,6 +9950,16 @@
       "OR-EX-7",
       "OR-S-3"
     ],
+    "stage_events": {
+      "OR-5": "相见欢",
+      "OR-6": "相见欢",
+      "OR-7": "相见欢",
+      "OR-8": "相见欢",
+      "OR-EX-5": "相见欢",
+      "OR-EX-6": "相见欢",
+      "OR-EX-7": "相见欢",
+      "OR-S-3": "相见欢"
+    },
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -8521,6 +9981,7 @@
       "宣传片"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [
       "相见欢"
@@ -8559,6 +10020,23 @@
       "EA-EX-6",
       "EA-EX-7"
     ],
+    "stage_events": {
+      "EA-1": "挽歌燃烧殆尽",
+      "EA-TR-1": "挽歌燃烧殆尽",
+      "EA-2": "挽歌燃烧殆尽",
+      "EA-3": "挽歌燃烧殆尽",
+      "EA-4": "挽歌燃烧殆尽",
+      "EA-5": "挽歌燃烧殆尽",
+      "EA-6": "挽歌燃烧殆尽",
+      "EA-7": "挽歌燃烧殆尽",
+      "EA-EX-1": "挽歌燃烧殆尽",
+      "EA-EX-2": "挽歌燃烧殆尽",
+      "EA-EX-3": "挽歌燃烧殆尽",
+      "EA-EX-4": "挽歌燃烧殆尽",
+      "EA-EX-5": "挽歌燃烧殆尽",
+      "EA-EX-6": "挽歌燃烧殆尽",
+      "EA-EX-7": "挽歌燃烧殆尽"
+    },
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -8582,6 +10060,10 @@
       "EA-8",
       "EA-EX-8"
     ],
+    "stage_events": {
+      "EA-8": "挽歌燃烧殆尽",
+      "EA-EX-8": "挽歌燃烧殆尽"
+    },
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -8606,6 +10088,10 @@
       "EA-8",
       "EA-EX-8"
     ],
+    "stage_events": {
+      "EA-8": "挽歌燃烧殆尽",
+      "EA-EX-8": "挽歌燃烧殆尽"
+    },
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -8627,6 +10113,7 @@
       "宣传片"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [
       "挽歌燃烧殆尽"
@@ -8650,6 +10137,7 @@
       "宣传片"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [
       "纷争演绎"
@@ -8683,6 +10171,17 @@
       "MT-EX-3",
       "MT-EX-4"
     ],
+    "stage_events": {
+      "MT-1": "众生行记",
+      "MT-TR-1": "众生行记",
+      "MT-2": "众生行记",
+      "MT-3": "众生行记",
+      "MT-4": "众生行记",
+      "MT-EX-1": "众生行记",
+      "MT-EX-2": "众生行记",
+      "MT-EX-3": "众生行记",
+      "MT-EX-4": "众生行记"
+    },
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -8716,6 +10215,20 @@
       "MT-S-3",
       "MT-S-4"
     ],
+    "stage_events": {
+      "MT-5": "众生行记",
+      "MT-6": "众生行记",
+      "MT-7": "众生行记",
+      "MT-8": "众生行记",
+      "MT-9": "众生行记",
+      "MT-EX-5": "众生行记",
+      "MT-EX-6": "众生行记",
+      "MT-EX-7": "众生行记",
+      "MT-S-1": "众生行记",
+      "MT-S-2": "众生行记",
+      "MT-S-3": "众生行记",
+      "MT-S-4": "众生行记"
+    },
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -8736,6 +10249,7 @@
       "主界面"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [
       "众生行记"
@@ -8762,6 +10276,11 @@
       "MT-EX-8",
       "MT-S-5"
     ],
+    "stage_events": {
+      "MT-10": "众生行记",
+      "MT-EX-8": "众生行记",
+      "MT-S-5": "众生行记"
+    },
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -8787,6 +10306,11 @@
       "MT-EX-8",
       "MT-S-5"
     ],
+    "stage_events": {
+      "MT-10": "众生行记",
+      "MT-EX-8": "众生行记",
+      "MT-S-5": "众生行记"
+    },
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -8820,6 +10344,20 @@
       "13-19",
       "13-20"
     ],
+    "stage_events": {
+      "13-6": "恶兆湍流",
+      "TR-24": "恶兆湍流",
+      "13-7": "恶兆湍流",
+      "13-8": "恶兆湍流",
+      "13-10": "恶兆湍流",
+      "13-12": "恶兆湍流",
+      "13-13": "恶兆湍流",
+      "13-14": "恶兆湍流",
+      "13-16": "恶兆湍流",
+      "13-17": "恶兆湍流",
+      "13-19": "恶兆湍流",
+      "13-20": "恶兆湍流"
+    },
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -8846,6 +10384,13 @@
       "H13-1",
       "H13-2"
     ],
+    "stage_events": {
+      "13-11": "恶兆湍流",
+      "13-15": "恶兆湍流",
+      "13-18": "恶兆湍流",
+      "H13-1": "恶兆湍流",
+      "H13-2": "恶兆湍流"
+    },
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -8871,6 +10416,11 @@
       "H13-3",
       "H13-4"
     ],
+    "stage_events": {
+      "13-21": "恶兆湍流",
+      "H13-3": "恶兆湍流",
+      "H13-4": "恶兆湍流"
+    },
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -8908,6 +10458,24 @@
       "AD-EX-6",
       "AD-EX-7"
     ],
+    "stage_events": {
+      "AD-TR-1": "红丝绒",
+      "AD-1": "红丝绒",
+      "AD-2": "红丝绒",
+      "AD-3": "红丝绒",
+      "AD-4": "红丝绒",
+      "AD-ST-2": "红丝绒",
+      "AD-5": "红丝绒",
+      "AD-6": "红丝绒",
+      "AD-7": "红丝绒",
+      "AD-EX-1": "红丝绒",
+      "AD-EX-2": "红丝绒",
+      "AD-EX-3": "红丝绒",
+      "AD-EX-4": "红丝绒",
+      "AD-EX-5": "红丝绒",
+      "AD-EX-6": "红丝绒",
+      "AD-EX-7": "红丝绒"
+    },
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -8931,6 +10499,10 @@
       "AD-8",
       "AD-EX-8"
     ],
+    "stage_events": {
+      "AD-8": "红丝绒",
+      "AD-EX-8": "红丝绒"
+    },
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -8951,6 +10523,7 @@
       "主界面"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [
       "红丝绒"
@@ -8977,6 +10550,11 @@
       "AT-EX-8",
       "AT-S-4"
     ],
+    "stage_events": {
+      "AT-8": "墟",
+      "AT-EX-8": "墟",
+      "AT-S-4": "墟"
+    },
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -9013,6 +10591,22 @@
       "AT-S-1",
       "AT-S-3"
     ],
+    "stage_events": {
+      "AT-TR-1": "墟",
+      "AT-1": "墟",
+      "AT-2": "墟",
+      "AT-3": "墟",
+      "AT-4": "墟",
+      "AT-TR-2": "墟",
+      "AT-5": "墟",
+      "AT-6": "墟",
+      "AT-EX-1": "墟",
+      "AT-EX-2": "墟",
+      "AT-EX-3": "墟",
+      "AT-EX-4": "墟",
+      "AT-S-1": "墟",
+      "AT-S-3": "墟"
+    },
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -9042,6 +10636,16 @@
       "AT-EX-7",
       "AT-S-2"
     ],
+    "stage_events": {
+      "AT-7": "墟",
+      "AT-P-1": "墟",
+      "AT-P-2": "墟",
+      "AT-P-3": "墟",
+      "AT-EX-5": "墟",
+      "AT-EX-6": "墟",
+      "AT-EX-7": "墟",
+      "AT-S-2": "墟"
+    },
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -9062,6 +10666,7 @@
       "主界面"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [
       "墟"
@@ -9084,6 +10689,7 @@
       "主界面"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [
       "墟"
@@ -9115,6 +10721,7 @@
       "SS-6",
       "SS-7"
     ],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -9137,6 +10744,7 @@
     "stages": [
       "SS-8"
     ],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -9157,6 +10765,7 @@
       "主界面"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [
       "无忧梦呓"
@@ -9190,6 +10799,18 @@
       "OS-8",
       "OS-9"
     ],
+    "stage_events": {
+      "OS-TR-1": "雪山降临1101",
+      "OS-1": "雪山降临1101",
+      "OS-2": "雪山降临1101",
+      "OS-3": "雪山降临1101",
+      "OS-4": "雪山降临1101",
+      "OS-5": "雪山降临1101",
+      "OS-6": "雪山降临1101",
+      "OS-7": "雪山降临1101",
+      "OS-8": "雪山降临1101",
+      "OS-9": "雪山降临1101"
+    },
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -9224,6 +10845,20 @@
       "OS-S-4",
       "OS-S-5"
     ],
+    "stage_events": {
+      "OS-EX-1": "雪山降临1101",
+      "OS-EX-2": "雪山降临1101",
+      "OS-EX-3": "雪山降临1101",
+      "OS-EX-4": "雪山降临1101",
+      "OS-EX-5": "雪山降临1101",
+      "OS-EX-6": "雪山降临1101",
+      "OS-EX-7": "雪山降临1101",
+      "OS-S-1": "雪山降临1101",
+      "OS-S-2": "雪山降临1101",
+      "OS-S-3": "雪山降临1101",
+      "OS-S-4": "雪山降临1101",
+      "OS-S-5": "雪山降临1101"
+    },
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -9247,6 +10882,10 @@
       "OS-10",
       "OS-EX-8"
     ],
+    "stage_events": {
+      "OS-10": "雪山降临1101",
+      "OS-EX-8": "雪山降临1101"
+    },
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -9270,6 +10909,10 @@
       "OS-10",
       "OS-EX-8"
     ],
+    "stage_events": {
+      "OS-10": "雪山降临1101",
+      "OS-EX-8": "雪山降临1101"
+    },
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -9291,6 +10934,7 @@
       "宣传片"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [
       "雪山降临1101"
@@ -9329,6 +10973,23 @@
       "UR-EX-6",
       "UR-EX-7"
     ],
+    "stage_events": {
+      "UR-1": "未许之地",
+      "UR-TR-1": "未许之地",
+      "UR-2": "未许之地",
+      "UR-3": "未许之地",
+      "UR-4": "未许之地",
+      "UR-5": "未许之地",
+      "UR-6": "未许之地",
+      "UR-7": "未许之地",
+      "UR-EX-1": "未许之地",
+      "UR-EX-2": "未许之地",
+      "UR-EX-3": "未许之地",
+      "UR-EX-4": "未许之地",
+      "UR-EX-5": "未许之地",
+      "UR-EX-6": "未许之地",
+      "UR-EX-7": "未许之地"
+    },
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -9353,6 +11014,10 @@
       "UR-8",
       "UR-EX-8"
     ],
+    "stage_events": {
+      "UR-8": "未许之地",
+      "UR-EX-8": "未许之地"
+    },
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -9373,6 +11038,7 @@
       "主界面"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [
       "未许之地"
@@ -9412,6 +11078,23 @@
       "ME-EX-6",
       "ME-EX-7"
     ],
+    "stage_events": {
+      "ME-TR-1": "雅赛努斯复仇记",
+      "ME-1": "雅赛努斯复仇记",
+      "ME-2": "雅赛努斯复仇记",
+      "ME-3": "雅赛努斯复仇记",
+      "ME-4": "雅赛努斯复仇记",
+      "ME-5": "雅赛努斯复仇记",
+      "ME-6": "雅赛努斯复仇记",
+      "ME-7": "雅赛努斯复仇记",
+      "ME-EX-1": "雅赛努斯复仇记",
+      "ME-EX-2": "雅赛努斯复仇记",
+      "ME-EX-3": "雅赛努斯复仇记",
+      "ME-EX-4": "雅赛努斯复仇记",
+      "ME-EX-5": "雅赛努斯复仇记",
+      "ME-EX-6": "雅赛努斯复仇记",
+      "ME-EX-7": "雅赛努斯复仇记"
+    },
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -9435,6 +11118,10 @@
       "ME-8",
       "ME-EX-8"
     ],
+    "stage_events": {
+      "ME-8": "雅赛努斯复仇记",
+      "ME-EX-8": "雅赛努斯复仇记"
+    },
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -9455,6 +11142,7 @@
       "主界面"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [
       "雅赛努斯复仇记"
@@ -9489,6 +11177,19 @@
       "TA-S-1",
       "TA-S-4"
     ],
+    "stage_events": {
+      "TA-1": "辞岁行",
+      "TA-TR-1": "辞岁行",
+      "TA-3": "辞岁行",
+      "TA-6": "辞岁行",
+      "TA-8": "辞岁行",
+      "TA-EX-1": "辞岁行",
+      "TA-EX-3": "辞岁行",
+      "TA-EX-5": "辞岁行",
+      "TA-EX-7": "辞岁行",
+      "TA-S-1": "辞岁行",
+      "TA-S-4": "辞岁行"
+    },
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -9524,6 +11225,21 @@
       "TA-S-3",
       "TA-MO-1"
     ],
+    "stage_events": {
+      "TA-2": "辞岁行",
+      "TA-4": "辞岁行",
+      "TA-5": "辞岁行",
+      "TA-7": "辞岁行",
+      "TA-9": "辞岁行",
+      "TA-10": "辞岁行",
+      "TA-EX-2": "辞岁行",
+      "TA-EX-4": "辞岁行",
+      "TA-EX-6": "辞岁行",
+      "TA-EX-8": "辞岁行",
+      "TA-S-2": "辞岁行",
+      "TA-S-3": "辞岁行",
+      "TA-MO-1": "辞岁行"
+    },
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -9549,6 +11265,11 @@
       "TA-11",
       "TA-EX-8"
     ],
+    "stage_events": {
+      "TA-10": "辞岁行",
+      "TA-11": "辞岁行",
+      "TA-EX-8": "辞岁行"
+    },
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -9569,6 +11290,7 @@
       "主界面"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [
       "辞岁行"
@@ -9607,6 +11329,23 @@
       "PA-EX-6",
       "PA-EX-7"
     ],
+    "stage_events": {
+      "PA-1": "人们，我们",
+      "PA-TR-1": "人们，我们",
+      "PA-2": "人们，我们",
+      "PA-3": "人们，我们",
+      "PA-4": "人们，我们",
+      "PA-5": "人们，我们",
+      "PA-6": "人们，我们",
+      "PA-7": "人们，我们",
+      "PA-EX-1": "人们，我们",
+      "PA-EX-2": "人们，我们",
+      "PA-EX-3": "人们，我们",
+      "PA-EX-4": "人们，我们",
+      "PA-EX-5": "人们，我们",
+      "PA-EX-6": "人们，我们",
+      "PA-EX-7": "人们，我们"
+    },
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -9630,6 +11369,10 @@
       "PA-8",
       "PA-EX-8"
     ],
+    "stage_events": {
+      "PA-8": "人们，我们",
+      "PA-EX-8": "人们，我们"
+    },
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -9650,6 +11393,7 @@
       "主界面"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [
       "人们，我们"
@@ -9688,6 +11432,23 @@
       "YW-EX-6",
       "YW-EX-7"
     ],
+    "stage_events": {
+      "YW-1": "昨日海",
+      "YW-TR-1": "昨日海",
+      "YW-2": "昨日海",
+      "YW-3": "昨日海",
+      "YW-4": "昨日海",
+      "YW-5": "昨日海",
+      "YW-6": "昨日海",
+      "YW-7": "昨日海",
+      "YW-EX-1": "昨日海",
+      "YW-EX-2": "昨日海",
+      "YW-EX-3": "昨日海",
+      "YW-EX-4": "昨日海",
+      "YW-EX-5": "昨日海",
+      "YW-EX-6": "昨日海",
+      "YW-EX-7": "昨日海"
+    },
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -9712,6 +11473,10 @@
       "YW-8",
       "YW-EX-8"
     ],
+    "stage_events": {
+      "YW-8": "昨日海",
+      "YW-EX-8": "昨日海"
+    },
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -9732,6 +11497,7 @@
       "主界面"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [
       "昨日海"
@@ -9763,6 +11529,16 @@
       "TO-7",
       "TO-MO-1"
     ],
+    "stage_events": {
+      "TO-1": "直到大地变成一颗酸橙",
+      "TO-2": "直到大地变成一颗酸橙",
+      "TO-3": "直到大地变成一颗酸橙",
+      "TO-4": "直到大地变成一颗酸橙",
+      "TO-5": "直到大地变成一颗酸橙",
+      "TO-6": "直到大地变成一颗酸橙",
+      "TO-7": "直到大地变成一颗酸橙",
+      "TO-MO-1": "直到大地变成一颗酸橙"
+    },
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -9799,6 +11575,22 @@
       "TO-S-2",
       "TO-S-3"
     ],
+    "stage_events": {
+      "TO-TR-1": "直到大地变成一颗酸橙",
+      "TO-8": "直到大地变成一颗酸橙",
+      "TO-P-1": "直到大地变成一颗酸橙",
+      "TO-P-2": "直到大地变成一颗酸橙",
+      "TO-EX-1": "直到大地变成一颗酸橙",
+      "TO-EX-2": "直到大地变成一颗酸橙",
+      "TO-EX-3": "直到大地变成一颗酸橙",
+      "TO-EX-4": "直到大地变成一颗酸橙",
+      "TO-EX-5": "直到大地变成一颗酸橙",
+      "TO-EX-6": "直到大地变成一颗酸橙",
+      "TO-EX-7": "直到大地变成一颗酸橙",
+      "TO-S-1": "直到大地变成一颗酸橙",
+      "TO-S-2": "直到大地变成一颗酸橙",
+      "TO-S-3": "直到大地变成一颗酸橙"
+    },
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -9823,6 +11615,11 @@
       "TO-EX-8",
       "TO-S-4"
     ],
+    "stage_events": {
+      "TO-9": "直到大地变成一颗酸橙",
+      "TO-EX-8": "直到大地变成一颗酸橙",
+      "TO-S-4": "直到大地变成一颗酸橙"
+    },
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -9844,6 +11641,7 @@
       "宣传片"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [
       "直到大地变成一颗酸橙"
@@ -9866,6 +11664,7 @@
       "主界面"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [
       "直到大地变成一颗酸橙"
@@ -9888,6 +11687,7 @@
       "主界面"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [
       "月行水上"
@@ -9915,6 +11715,12 @@
       "TL-8",
       "TL-9"
     ],
+    "stage_events": {
+      "TL-6": "时间啊，向前！",
+      "TL-7": "时间啊，向前！",
+      "TL-8": "时间啊，向前！",
+      "TL-9": "时间啊，向前！"
+    },
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -9942,6 +11748,14 @@
       "TL-4",
       "TL-5"
     ],
+    "stage_events": {
+      "TL-TR-1": "时间啊，向前！",
+      "TL-1": "时间啊，向前！",
+      "TL-2": "时间啊，向前！",
+      "TL-3": "时间啊，向前！",
+      "TL-4": "时间啊，向前！",
+      "TL-5": "时间啊，向前！"
+    },
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -9964,6 +11778,9 @@
     "stages": [
       "TL-10"
     ],
+    "stage_events": {
+      "TL-10": "时间啊，向前！"
+    },
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -9986,6 +11803,9 @@
     "stages": [
       "TL-10"
     ],
+    "stage_events": {
+      "TL-10": "时间啊，向前！"
+    },
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -10008,6 +11828,9 @@
     "stages": [
       "TL-10"
     ],
+    "stage_events": {
+      "TL-10": "时间啊，向前！"
+    },
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -10030,6 +11853,9 @@
     "stages": [
       "TL-10"
     ],
+    "stage_events": {
+      "TL-10": "时间啊，向前！"
+    },
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -10052,6 +11878,9 @@
     "stages": [
       "TL-10"
     ],
+    "stage_events": {
+      "TL-10": "时间啊，向前！"
+    },
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -10072,6 +11901,7 @@
       "主界面"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [
       "时间啊，向前！"
@@ -10094,6 +11924,7 @@
       "主界面"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [
       "时间啊，向前！"
@@ -10126,6 +11957,16 @@
       "DS-6",
       "DS-7"
     ],
+    "stage_events": {
+      "DS-TR-1": "星星不愿入睡",
+      "DS-1": "星星不愿入睡",
+      "DS-2": "星星不愿入睡",
+      "DS-3": "星星不愿入睡",
+      "DS-4": "星星不愿入睡",
+      "DS-5": "星星不愿入睡",
+      "DS-6": "星星不愿入睡",
+      "DS-7": "星星不愿入睡"
+    },
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -10148,6 +11989,9 @@
     "stages": [
       "DS-8"
     ],
+    "stage_events": {
+      "DS-8": "星星不愿入睡"
+    },
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -10168,6 +12012,7 @@
       "主界面"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [
       "星星不愿入睡"
@@ -10190,6 +12035,7 @@
       "首页场景"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [
       "金橡树图书馆"
     ],
@@ -10212,6 +12058,7 @@
       "首页场景"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [
       "聚光"
     ],
@@ -10232,6 +12079,7 @@
     "name_candidate": null,
     "uses": [],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -10252,6 +12100,7 @@
       "宣传片"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -10270,6 +12119,7 @@
     "name_candidate": null,
     "uses": [],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -10288,6 +12138,7 @@
     "name_candidate": null,
     "uses": [],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -10306,6 +12157,7 @@
     "name_candidate": null,
     "uses": [],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -10324,6 +12176,7 @@
     "name_candidate": null,
     "uses": [],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -10342,6 +12195,7 @@
     "name_candidate": null,
     "uses": [],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -10362,6 +12216,7 @@
       "剧情"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -10382,6 +12237,7 @@
       "宣传片"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -10402,6 +12258,7 @@
       "剧情"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -10420,6 +12277,7 @@
     "name_candidate": null,
     "uses": [],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -10438,6 +12296,7 @@
     "name_candidate": null,
     "uses": [],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -10458,6 +12317,7 @@
       "其他"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -10476,6 +12336,7 @@
     "name_candidate": null,
     "uses": [],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -10494,6 +12355,7 @@
     "name_candidate": null,
     "uses": [],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -10512,6 +12374,7 @@
     "name_candidate": null,
     "uses": [],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -10530,6 +12393,7 @@
     "name_candidate": null,
     "uses": [],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -10550,6 +12414,7 @@
       "剧情"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -10568,6 +12433,7 @@
     "name_candidate": null,
     "uses": [],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -10586,6 +12452,7 @@
     "name_candidate": null,
     "uses": [],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -10604,6 +12471,7 @@
     "name_candidate": null,
     "uses": [],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -10624,6 +12492,7 @@
       "剧情"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -10642,6 +12511,7 @@
     "name_candidate": null,
     "uses": [],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -10660,6 +12530,7 @@
     "name_candidate": null,
     "uses": [],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -10680,6 +12551,7 @@
       "剧情"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -10698,6 +12570,7 @@
     "name_candidate": null,
     "uses": [],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -10718,6 +12591,7 @@
       "剧情"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -10738,6 +12612,7 @@
       "剧情"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -10758,6 +12633,7 @@
       "剧情"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -10776,6 +12652,7 @@
     "name_candidate": null,
     "uses": [],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -10796,6 +12673,7 @@
       "剧情"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -10814,6 +12692,7 @@
     "name_candidate": null,
     "uses": [],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -10832,6 +12711,7 @@
     "name_candidate": null,
     "uses": [],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -10850,6 +12730,7 @@
     "name_candidate": null,
     "uses": [],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -10871,6 +12752,7 @@
       "首页场景"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [
       "阴云"
     ],
@@ -10891,6 +12773,7 @@
     "name_candidate": null,
     "uses": [],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -10909,6 +12792,7 @@
     "name_candidate": null,
     "uses": [],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -10927,6 +12811,7 @@
     "name_candidate": null,
     "uses": [],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -10945,6 +12830,7 @@
     "name_candidate": null,
     "uses": [],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -10963,6 +12849,7 @@
     "name_candidate": null,
     "uses": [],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -10983,6 +12870,7 @@
       "宣传片"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -11001,6 +12889,7 @@
     "name_candidate": null,
     "uses": [],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -11019,6 +12908,7 @@
     "name_candidate": null,
     "uses": [],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -11037,6 +12927,7 @@
     "name_candidate": null,
     "uses": [],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -11055,6 +12946,7 @@
     "name_candidate": null,
     "uses": [],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -11073,6 +12965,7 @@
     "name_candidate": null,
     "uses": [],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -11091,6 +12984,7 @@
     "name_candidate": null,
     "uses": [],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -11109,6 +13003,7 @@
     "name_candidate": null,
     "uses": [],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -11129,6 +13024,7 @@
       "剧情"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -11147,6 +13043,7 @@
     "name_candidate": null,
     "uses": [],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -11165,6 +13062,7 @@
     "name_candidate": null,
     "uses": [],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -11183,6 +13081,7 @@
     "name_candidate": null,
     "uses": [],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -11201,6 +13100,7 @@
     "name_candidate": null,
     "uses": [],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -11219,6 +13119,7 @@
     "name_candidate": null,
     "uses": [],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -11237,6 +13138,7 @@
     "name_candidate": null,
     "uses": [],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -11255,6 +13157,7 @@
     "name_candidate": null,
     "uses": [],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -11275,6 +13178,7 @@
       "剧情"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -11295,6 +13199,7 @@
       "剧情"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -11315,6 +13220,7 @@
       "剧情"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -11333,6 +13239,7 @@
     "name_candidate": null,
     "uses": [],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -11351,6 +13258,7 @@
     "name_candidate": null,
     "uses": [],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -11371,6 +13279,7 @@
       "剧情"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -11389,6 +13298,7 @@
     "name_candidate": null,
     "uses": [],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -11409,6 +13319,7 @@
       "剧情"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -11429,6 +13340,7 @@
       "剧情"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -11447,6 +13359,7 @@
     "name_candidate": null,
     "uses": [],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -11465,6 +13378,7 @@
     "name_candidate": null,
     "uses": [],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -11483,6 +13397,7 @@
     "name_candidate": null,
     "uses": [],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -11501,6 +13416,7 @@
     "name_candidate": null,
     "uses": [],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -11519,6 +13435,7 @@
     "name_candidate": null,
     "uses": [],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -11537,6 +13454,7 @@
     "name_candidate": null,
     "uses": [],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -11555,6 +13473,7 @@
     "name_candidate": null,
     "uses": [],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -11575,6 +13494,7 @@
       "剧情"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -11593,6 +13513,7 @@
     "name_candidate": null,
     "uses": [],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -11611,6 +13532,7 @@
     "name_candidate": null,
     "uses": [],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -11629,6 +13551,7 @@
     "name_candidate": null,
     "uses": [],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -11647,6 +13570,7 @@
     "name_candidate": null,
     "uses": [],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -11665,6 +13589,7 @@
     "name_candidate": null,
     "uses": [],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -11683,6 +13608,7 @@
     "name_candidate": null,
     "uses": [],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -11701,6 +13627,7 @@
     "name_candidate": null,
     "uses": [],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -11719,6 +13646,7 @@
     "name_candidate": null,
     "uses": [],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -11737,6 +13665,7 @@
     "name_candidate": null,
     "uses": [],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -11758,6 +13687,7 @@
       "首页场景"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [
       "结营"
     ],
@@ -11781,6 +13711,7 @@
       "宣传片"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -11801,6 +13732,7 @@
       "剧情"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -11819,6 +13751,7 @@
     "name_candidate": null,
     "uses": [],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -11839,6 +13772,7 @@
       "剧情"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -11859,6 +13793,7 @@
       "结算"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -11929,6 +13864,44 @@
       "BW-1",
       "BW-8"
     ],
+    "stage_events": {
+      "TR-2": "黑暗时代·上",
+      "TR-3": "黑暗时代·上",
+      "TR-4": "黑暗时代·上",
+      "TR-5": "黑暗时代·上",
+      "TR-6": "黑暗时代·上",
+      "TR-7": "黑暗时代·上",
+      "TR-8": "黑暗时代·下",
+      "TR-9": "黑暗时代·下",
+      "TR-10": "黑暗时代·下",
+      "TR-11": "异卵同生",
+      "TR-12": "异卵同生",
+      "TR-13": "异卵同生",
+      "TR-14": "异卵同生",
+      "TR-15": "二次呼吸",
+      "TR-16": "局部坏死",
+      "TR-17": "苦难摇篮",
+      "TR-18": "怒号光明",
+      "TR-21": "淬火尘霾",
+      "2-6": "异卵同生",
+      "2-7": "异卵同生",
+      "2-8": "异卵同生",
+      "2-9": "异卵同生",
+      "S2-8": "异卵同生",
+      "S2-9": "异卵同生",
+      "S2-10": "异卵同生",
+      "S2-11": "异卵同生",
+      "S2-12": "异卵同生",
+      "S3-7": "二次呼吸",
+      "S5-9": "靶向药物",
+      "GT-HX-1": "骑兵与猎人",
+      "GT-HX-2": "骑兵与猎人",
+      "SW-EV-2": "战地秘闻",
+      "AF-1": "洪炉示岁",
+      "SV-1": "乌萨斯的孩子们",
+      "MN-TR-1": "玛莉娅·临光",
+      "PL-3": "灯火序曲"
+    },
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -11956,6 +13929,13 @@
       "BH-4",
       "AW-5"
     ],
+    "stage_events": {
+      "2-10": "异卵同生",
+      "3-4": "二次呼吸",
+      "FA-4": "踏寻往昔之风",
+      "BH-4": "此地之外",
+      "AW-5": "日暮寻路"
+    },
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -12001,6 +13981,23 @@
       "PS-1",
       "TB-DB-2"
     ],
+    "stage_events": {
+      "2-1": "异卵同生",
+      "2-2": "异卵同生",
+      "2-3": "异卵同生",
+      "2-4": "异卵同生",
+      "2-5": "异卵同生",
+      "S2-1": "异卵同生",
+      "S2-2": "异卵同生",
+      "S2-3": "异卵同生",
+      "S2-4": "异卵同生",
+      "S2-5": "异卵同生",
+      "S2-6": "异卵同生",
+      "S2-7": "异卵同生",
+      "SA-1": "午间逸话",
+      "FA-7": "踏寻往昔之风",
+      "PS-1": "红松林"
+    },
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -12021,6 +14018,7 @@
       "结算"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -12041,6 +14039,7 @@
       "剧情"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -12062,6 +14061,7 @@
       "主界面"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [
       "未尽篇章"
@@ -12084,6 +14084,7 @@
       "剧情"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -12105,6 +14106,7 @@
       "其他"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -12125,6 +14127,7 @@
       "剧情"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -12145,6 +14148,7 @@
       "首页场景"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [
       "视野"
     ],
@@ -12167,6 +14171,7 @@
       "剧情"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -12190,6 +14195,9 @@
     "stages": [
       "4-10"
     ],
+    "stage_events": {
+      "4-10": "急性衰竭"
+    },
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -12222,6 +14230,19 @@
       "SV-6",
       "FA-3"
     ],
+    "stage_events": {
+      "3-1": "二次呼吸",
+      "3-2": "二次呼吸",
+      "3-3": "二次呼吸",
+      "S3-1": "二次呼吸",
+      "S3-2": "二次呼吸",
+      "5-1": "靶向药物",
+      "GT-6": "骑兵与猎人",
+      "GT-HX-3": "骑兵与猎人",
+      "SA-2": "午间逸话",
+      "SV-6": "乌萨斯的孩子们",
+      "FA-3": "踏寻往昔之风"
+    },
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -12267,6 +14288,23 @@
       "PL-1",
       "BW-2"
     ],
+    "stage_events": {
+      "3-5": "二次呼吸",
+      "3-6": "二次呼吸",
+      "3-7": "二次呼吸",
+      "S3-3": "二次呼吸",
+      "S3-4": "二次呼吸",
+      "S3-5": "二次呼吸",
+      "S3-6": "二次呼吸",
+      "GT-2": "骑兵与猎人",
+      "GT-3": "骑兵与猎人",
+      "SW-EV-3": "战地秘闻",
+      "AF-2": "洪炉示岁",
+      "SV-2": "乌萨斯的孩子们",
+      "SV-5": "乌萨斯的孩子们",
+      "FA-8": "踏寻往昔之风",
+      "PL-1": "灯火序曲"
+    },
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -12314,6 +14352,27 @@
       "SW-EV-1",
       "FA-2"
     ],
+    "stage_events": {
+      "1-1": "黑暗时代·下",
+      "1-2": "黑暗时代·下",
+      "1-3": "黑暗时代·下",
+      "1-4": "黑暗时代·下",
+      "1-5": "黑暗时代·下",
+      "4-1": "急性衰竭",
+      "4-2": "急性衰竭",
+      "4-3": "急性衰竭",
+      "4-4": "急性衰竭",
+      "4-5": "急性衰竭",
+      "4-6": "急性衰竭",
+      "S4-1": "急性衰竭",
+      "S4-2": "急性衰竭",
+      "S4-3": "急性衰竭",
+      "S4-4": "急性衰竭",
+      "S4-5": "急性衰竭",
+      "S4-6": "急性衰竭",
+      "SW-EV-1": "战地秘闻",
+      "FA-2": "踏寻往昔之风"
+    },
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -12356,6 +14415,21 @@
       "SV-3",
       "FA-1"
     ],
+    "stage_events": {
+      "4-7": "急性衰竭",
+      "4-8": "急性衰竭",
+      "4-9": "急性衰竭",
+      "S4-7": "急性衰竭",
+      "S4-8": "急性衰竭",
+      "S4-9": "急性衰竭",
+      "S4-10": "急性衰竭",
+      "SW-EV-4": "战地秘闻",
+      "AF-3": "洪炉示岁",
+      "AF-4": "洪炉示岁",
+      "SA-3": "午间逸话",
+      "SV-3": "乌萨斯的孩子们",
+      "FA-1": "踏寻往昔之风"
+    },
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -12387,6 +14461,17 @@
       "3-8",
       "TB-2"
     ],
+    "stage_events": {
+      "1-6": "黑暗时代·下",
+      "1-7": "黑暗时代·下",
+      "1-8": "黑暗时代·下",
+      "1-9": "黑暗时代·下",
+      "1-10": "黑暗时代·下",
+      "1-11": "黑暗时代·下",
+      "1-12": "黑暗时代·下",
+      "3-8": "二次呼吸",
+      "TB-2": "阴云火花"
+    },
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -12421,6 +14506,19 @@
       "0-10",
       "0-11"
     ],
+    "stage_events": {
+      "0-1": "黑暗时代·上",
+      "0-2": "黑暗时代·上",
+      "0-3": "黑暗时代·上",
+      "0-4": "黑暗时代·上",
+      "0-5": "黑暗时代·上",
+      "0-6": "黑暗时代·上",
+      "0-7": "黑暗时代·上",
+      "0-8": "黑暗时代·上",
+      "0-9": "黑暗时代·上",
+      "0-10": "黑暗时代·上",
+      "0-11": "黑暗时代·上"
+    },
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -12442,6 +14540,7 @@
       "首页场景"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [
       "庆典"
     ],
@@ -12466,6 +14565,7 @@
       "主界面"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [
       "夜幕"
     ],
@@ -12490,6 +14590,7 @@
       "登录"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -12510,6 +14611,7 @@
       "登录"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -12540,6 +14642,15 @@
       "GT-EX-3",
       "BH-1"
     ],
+    "stage_events": {
+      "GT-1": "骑兵与猎人",
+      "GT-4": "骑兵与猎人",
+      "GT-5": "骑兵与猎人",
+      "GT-EX-1": "骑兵与猎人",
+      "GT-EX-2": "骑兵与猎人",
+      "GT-EX-3": "骑兵与猎人",
+      "BH-1": "此地之外"
+    },
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -12589,6 +14700,33 @@
       "TB-4",
       "BW-5"
     ],
+    "stage_events": {
+      "5-2": "靶向药物",
+      "5-3": "靶向药物",
+      "5-4": "靶向药物",
+      "5-5": "靶向药物",
+      "5-6": "靶向药物",
+      "5-7": "靶向药物",
+      "S5-1": "靶向药物",
+      "S5-2": "靶向药物",
+      "S5-3": "靶向药物",
+      "S5-4": "靶向药物",
+      "H5-1": "靶向药物",
+      "H5-2": "靶向药物",
+      "6-1": "局部坏死",
+      "6-2": "局部坏死",
+      "6-3": "局部坏死",
+      "H6-1": "局部坏死",
+      "AF-5": "洪炉示岁",
+      "AF-7": "洪炉示岁",
+      "SA-4": "午间逸话",
+      "SV-4": "乌萨斯的孩子们",
+      "SV-7": "乌萨斯的孩子们",
+      "BH-5": "此地之外",
+      "VI-4": "如我所见",
+      "PS-2": "红松林",
+      "TB-4": "阴云火花"
+    },
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -12625,6 +14763,22 @@
       "SA-5",
       "PS-3"
     ],
+    "stage_events": {
+      "5-8": "靶向药物",
+      "5-9": "靶向药物",
+      "S5-5": "靶向药物",
+      "S5-6": "靶向药物",
+      "S5-7": "靶向药物",
+      "S5-8": "靶向药物",
+      "H5-3": "靶向药物",
+      "6-4": "局部坏死",
+      "6-5": "局部坏死",
+      "H6-2": "局部坏死",
+      "SW-EV-5": "战地秘闻",
+      "AF-6": "洪炉示岁",
+      "SA-5": "午间逸话",
+      "PS-3": "红松林"
+    },
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -12646,6 +14800,7 @@
       "其他"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -12667,6 +14822,7 @@
       "其他"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -12687,6 +14843,7 @@
       "剧情"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -12708,6 +14865,7 @@
       "首页场景"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [
       "商业"
     ],
@@ -12731,6 +14889,7 @@
       "其他"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -12751,6 +14910,7 @@
       "基建"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -12769,6 +14929,7 @@
     "name_candidate": null,
     "uses": [],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -12787,6 +14948,7 @@
     "name_candidate": null,
     "uses": [],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -12812,6 +14974,7 @@
       "PM-2",
       "PM-3"
     ],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -12837,6 +15000,11 @@
       "OF-F3",
       "OF-EX4"
     ],
+    "stage_events": {
+      "OF-7": "火蓝之心",
+      "OF-F3": "火蓝之心",
+      "OF-EX4": "火蓝之心"
+    },
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -12870,6 +15038,19 @@
       "OF-EX3",
       "TC-5"
     ],
+    "stage_events": {
+      "OF-1": "火蓝之心",
+      "OF-2": "火蓝之心",
+      "OF-3": "火蓝之心",
+      "OF-4": "火蓝之心",
+      "OF-5": "火蓝之心",
+      "OF-6": "火蓝之心",
+      "OF-F1": "火蓝之心",
+      "OF-F2": "火蓝之心",
+      "OF-EX1": "火蓝之心",
+      "OF-EX3": "火蓝之心",
+      "TC-5": "未尽篇章"
+    },
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -12898,6 +15079,13 @@
       "VI-7",
       "TN-2"
     ],
+    "stage_events": {
+      "5-10": "靶向药物",
+      "H5-4": "靶向药物",
+      "6-7": "局部坏死",
+      "VI-5": "如我所见",
+      "VI-7": "如我所见"
+    },
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -12926,6 +15114,7 @@
       "CH-6",
       "CH-7"
     ],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -12953,6 +15142,14 @@
       "TR-15",
       "TR-S-2"
     ],
+    "stage_events": {
+      "TR-11": "异卵同生",
+      "TR-12": "异卵同生",
+      "TR-13": "异卵同生",
+      "TR-14": "异卵同生",
+      "TR-15": "二次呼吸",
+      "TR-S-2": "异卵同生"
+    },
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -12982,6 +15179,14 @@
       "FA-6",
       "TN-1"
     ],
+    "stage_events": {
+      "OF-8": "火蓝之心",
+      "OF-F4": "火蓝之心",
+      "OF-EX2": "火蓝之心",
+      "OF-EX5": "火蓝之心",
+      "OF-EX6": "火蓝之心",
+      "FA-6": "踏寻往昔之风"
+    },
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -13002,6 +15207,7 @@
       "主界面"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [
       "火蓝之心"
@@ -13027,6 +15233,7 @@
       "宣传片"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [
       "假日"
     ],
@@ -13052,6 +15259,7 @@
       "主界面"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [
       "火蓝之心"
@@ -13074,6 +15282,7 @@
       "采购中心"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -13094,6 +15303,7 @@
       "主界面"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [
       "全息作战矩阵"
@@ -13116,6 +15326,7 @@
       "首页场景"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [
       "密约"
     ],
@@ -13138,6 +15349,7 @@
       "首页场景"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [
       "覆尘"
     ],
@@ -13160,6 +15372,7 @@
       "首页场景"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [
       "残恒"
     ],
@@ -13182,6 +15395,7 @@
       "战斗"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [
@@ -13204,6 +15418,7 @@
       "战斗"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [
@@ -13226,6 +15441,7 @@
       "战斗"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -13246,6 +15462,7 @@
       "战斗"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [
@@ -13272,6 +15489,7 @@
       "战斗"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [
@@ -13295,6 +15513,7 @@
       "地图"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -13316,6 +15535,7 @@
       "主界面"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [
       "序幕"
     ],
@@ -13340,6 +15560,7 @@
       "其他"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -13360,6 +15581,7 @@
       "其他"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -13380,6 +15602,7 @@
       "战斗"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [
@@ -13403,6 +15626,7 @@
       "战斗"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [
@@ -13425,6 +15649,7 @@
       "战斗"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [
@@ -13447,6 +15672,7 @@
       "战斗"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -13467,6 +15693,7 @@
       "战斗"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -13487,6 +15714,7 @@
       "首页场景"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [
       "彼端"
     ],
@@ -13509,6 +15737,7 @@
       "战斗"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -13529,6 +15758,7 @@
       "地图"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -13549,6 +15779,7 @@
       "地图"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -13569,6 +15800,7 @@
       "地图"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -13589,6 +15821,7 @@
       "地图"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -13609,6 +15842,7 @@
       "地图"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -13630,6 +15864,7 @@
       "宣传片"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -13651,6 +15886,7 @@
       "首页场景"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [
       "始发"
     ],
@@ -13676,6 +15912,7 @@
       "战斗"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -13696,6 +15933,7 @@
       "战斗"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -13716,6 +15954,7 @@
       "战斗"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [
@@ -13741,6 +15980,7 @@
       "战斗"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [
@@ -13765,6 +16005,7 @@
       "宣传片"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [
@@ -13788,6 +16029,7 @@
       "战斗"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [
@@ -13811,6 +16053,7 @@
       "地图"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -13831,6 +16074,7 @@
       "地图"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -13853,6 +16097,7 @@
       "宣传片"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [
       "眠于树影之中"
@@ -13875,6 +16120,7 @@
       "地图"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -13895,6 +16141,7 @@
       "战斗"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [
@@ -13918,6 +16165,7 @@
       "宣传片"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [
@@ -13940,6 +16188,7 @@
       "战斗"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -13961,6 +16210,7 @@
       "宣传片"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -13981,6 +16231,7 @@
       "战斗"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [
@@ -14003,6 +16254,7 @@
       "战斗"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [
@@ -14026,6 +16278,7 @@
       "战斗"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [
@@ -14049,6 +16302,7 @@
       "战斗"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [
@@ -14071,6 +16325,7 @@
       "地图"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -14091,6 +16346,7 @@
       "其他"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -14111,6 +16367,7 @@
       "其他"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -14129,6 +16386,7 @@
     "name_candidate": null,
     "uses": [],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -14147,6 +16405,7 @@
     "name_candidate": null,
     "uses": [],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -14167,6 +16426,7 @@
       "其他"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -14185,6 +16445,7 @@
     "name_candidate": null,
     "uses": [],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -14203,6 +16464,7 @@
     "name_candidate": null,
     "uses": [],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -14223,6 +16485,7 @@
       "宣传片"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -14241,6 +16504,7 @@
     "name_candidate": null,
     "uses": [],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -14261,6 +16525,7 @@
       "宣传片"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -14279,6 +16544,7 @@
     "name_candidate": null,
     "uses": [],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -14297,6 +16563,7 @@
     "name_candidate": null,
     "uses": [],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -14317,6 +16584,7 @@
       "首页场景"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [
       "游园"
     ],
@@ -14337,6 +16605,7 @@
     "name_candidate": null,
     "uses": [],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -14357,6 +16626,7 @@
       "宣传片"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -14375,6 +16645,7 @@
     "name_candidate": null,
     "uses": [],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -14393,6 +16664,7 @@
     "name_candidate": null,
     "uses": [],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -14411,6 +16683,7 @@
     "name_candidate": null,
     "uses": [],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -14429,6 +16702,7 @@
     "name_candidate": null,
     "uses": [],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -14447,6 +16721,7 @@
     "name_candidate": null,
     "uses": [],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -14465,6 +16740,7 @@
     "name_candidate": null,
     "uses": [],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -14483,6 +16759,7 @@
     "name_candidate": null,
     "uses": [],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -14501,6 +16778,7 @@
     "name_candidate": null,
     "uses": [],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -14519,6 +16797,7 @@
     "name_candidate": null,
     "uses": [],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -14537,6 +16816,7 @@
     "name_candidate": null,
     "uses": [],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -14555,6 +16835,7 @@
     "name_candidate": null,
     "uses": [],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -14573,6 +16854,7 @@
     "name_candidate": null,
     "uses": [],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -14591,6 +16873,7 @@
     "name_candidate": null,
     "uses": [],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -14611,6 +16894,7 @@
       "宣传片"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -14629,6 +16913,7 @@
     "name_candidate": null,
     "uses": [],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -14647,6 +16932,7 @@
     "name_candidate": null,
     "uses": [],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -14665,6 +16951,7 @@
     "name_candidate": null,
     "uses": [],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -14686,6 +16973,7 @@
       "宣传片"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -14706,6 +16994,7 @@
       "地图"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -14726,6 +17015,7 @@
       "战斗"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -14746,6 +17036,7 @@
       "其他"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -14766,6 +17057,7 @@
       "主界面"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [
       "重启锚点"
@@ -14790,6 +17082,7 @@
       "宣传片"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [
       "再启"
     ],
@@ -14812,6 +17105,7 @@
       "其他"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -14830,6 +17124,7 @@
     "name_candidate": null,
     "uses": [],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -14854,6 +17149,9 @@
     "stages": [
       "6-17"
     ],
+    "stage_events": {
+      "6-17": "局部坏死"
+    },
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -14878,6 +17176,9 @@
     "stages": [
       "JT8-1"
     ],
+    "stage_events": {
+      "JT8-1": "怒号光明"
+    },
     "home_scenes": [
       "严冬"
     ],
@@ -14904,6 +17205,9 @@
     "stages": [
       "6-16"
     ],
+    "stage_events": {
+      "6-16": "局部坏死"
+    },
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -14927,6 +17231,10 @@
       "H6-4",
       "VI-6"
     ],
+    "stage_events": {
+      "H6-4": "局部坏死",
+      "VI-6": "如我所见"
+    },
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -14966,6 +17274,24 @@
       "BW-7",
       "TB-DB-4"
     ],
+    "stage_events": {
+      "6-8": "局部坏死",
+      "6-9": "局部坏死",
+      "6-10": "局部坏死",
+      "6-11": "局部坏死",
+      "6-12": "局部坏死",
+      "6-14": "局部坏死",
+      "6-15": "局部坏死",
+      "S6-1": "局部坏死",
+      "S6-2": "局部坏死",
+      "S6-3": "局部坏死",
+      "S6-4": "局部坏死",
+      "H6-3": "局部坏死",
+      "H6-4": "局部坏死",
+      "AF-8": "洪炉示岁",
+      "SA-6": "午间逸话",
+      "VI-6": "如我所见"
+    },
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -14986,6 +17312,7 @@
       "主界面"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [
       "危机合约"
@@ -15009,6 +17336,7 @@
       "宣传片"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [
       "午间逸话"
@@ -15031,6 +17359,7 @@
       "战斗"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [],
     "is_battles": [],
@@ -15052,6 +17381,7 @@
       "宣传片"
     ],
     "stages": [],
+    "stage_events": {},
     "home_scenes": [],
     "menu_refs": [
       "危机合约/荒芜行动"

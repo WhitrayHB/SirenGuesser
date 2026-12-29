@@ -5,9 +5,8 @@ import re
 from urllib.parse import urlsplit
 from urllib.request import Request, urlopen
 
-from .collect import OUT, MSR, CACHE, URLS, load
+from .collect import OUT, MSR, CACHE, URLS, GAME, load
 
-GAME = "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/"
 SAMPLES = {"GA-1": "lga1", "GA-8": "lga", "4-10": "l4",
            "7-18": "l7", "SN-10": "lsn", "H6-4": "lh6"}
 

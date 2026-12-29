@@ -53,6 +53,10 @@ def token():
     return secrets.token_urlsafe(14)
 
 
+def recording_root(track):
+    return track.get("same_recording_as") or track["instrumental_of"] or track["cid"]
+
+
 def display_answers(field, accepted):
     if field in FIXED:
         names = {norm(v) for v in accepted}
@@ -67,9 +71,9 @@ def make_field(field, spec, cid):
         correct = spec["accept"]
         excluded = {norm(v) for v in correct}
         if field == "歌名":
-            root = TRACKS[cid]["instrumental_of"] or cid
+            root = recording_root(TRACKS[cid])
             excluded.update(norm(t["name"]) for t in TRACKS.values()
-                            if (t["instrumental_of"] or t["cid"]) == root)
+                            if recording_root(t) == root)
         distractors = [v for v in POOLS[field] if norm(v) not in excluded and len(v) <= 36]
         if field == "歌名":
             # Do not make a backing version the giveaway in every round.
@@ -94,7 +98,7 @@ class Game:
     def next_round(self):
         while self.deck:
             cid = self.deck.pop()
-            root = TRACKS[cid]["instrumental_of"] or cid
+            root = recording_root(TRACKS[cid])
             if root not in self.used:
                 break
         else:

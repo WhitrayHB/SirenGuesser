@@ -12,6 +12,8 @@ CACHE = Path(__file__).resolve().parents[1] / ".cache"
 PATH = CACHE / "music-pages.json"
 CONCERTS = ["音律联觉/2021", "音律联觉/灯下定影", "音律联觉/愚夜密函",
             "音律联觉/不觅浪尘", "音律联觉/熠曲丰碑", "音律联觉/昔时我见"]
+ANIMATION = ["明日方舟：黎明前奏", "明日方舟：冬隐归路", "明日方舟：焰烬曙明",
+             "鲤氏侦探事务所", "小刻的画图写话"]
 
 
 def page_name(cell):
@@ -21,7 +23,7 @@ def page_name(cell):
 
 def titles(text):
     from .collect import table_lines
-    names = ["音律联觉", *CONCERTS]
+    names = ["音律联觉", *CONCERTS, *ANIMATION]
     for row in table_lines(text):
         name = page_name(row[0])
         if name and not name.startswith(("文件:", "分类:")):
@@ -57,7 +59,7 @@ def fetch(missing_only=False):
                                text=revision["slots"]["main"]["content"])
         print(start + len(batch), "/", len(names), flush=True)
         sleep(.5)
-    PATH.write_text(json.dumps(pages, ensure_ascii=False), encoding="utf-8")
+    PATH.write_text(json.dumps({k: pages[k] for k in sorted(pages)}, ensure_ascii=False), encoding="utf-8")
 
 
 if __name__ == "__main__":

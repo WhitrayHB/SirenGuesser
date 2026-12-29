@@ -92,7 +92,7 @@ def questions(rogue):
         if cid in ACTIVITY:
             continue
         events = tracks[cid]["release_contexts"]
-        menus = [ref.removeprefix("危机合约/") for ref in r["menu_refs"]]
+        menus = [ref.replace("危机合约/", "危机合约·") for ref in r["menu_refs"]]
         matched = [event for event in events if event in menus and event not in THEMES]
         if len(matched) == 1:
             if "战斗" not in r["uses"] and "地图" not in r["uses"]:
@@ -131,7 +131,7 @@ def questions(rogue):
     result = {}
     for cid, parts in fields.items():
         song = tracks[cid]
-        if song["cid"] == "232226":  # Duplicate 意难平 on the same album without a BGM link.
+        if song.get("same_recording_as"):
             continue
         ep_song = tracks[song.get("ep_origin", cid)]
         if len(ep_song["ep_events"]) == 1 and len(parts) == 1 and CAST in parts:

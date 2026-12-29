@@ -1,0 +1,944 @@
+[
+  {
+    "title": "Untitled world",
+    "category": "单曲",
+    "name_candidate": null,
+    "artist": "ReoNa",
+    "date": "2020-07-01",
+    "page": "Untitled world",
+    "event": null,
+    "source": "https://prts.wiki/index.php?oldid=408204",
+    "videos": [
+      "https://www.bilibili.com/video/BV1VC4y1W7fG"
+    ]
+  },
+  {
+    "title": "Hold Onto The Light",
+    "category": "单曲",
+    "name_candidate": "125011",
+    "artist": "Gabe Reali",
+    "date": "2021-04-25",
+    "page": "Hold Onto The Light",
+    "event": null,
+    "source": "https://prts.wiki/index.php?oldid=430149",
+    "videos": [
+      "https://www.bilibili.com/video/BV1JZ4y1F7hH"
+    ]
+  },
+  {
+    "title": "Infected",
+    "category": "单曲",
+    "name_candidate": null,
+    "artist": "Starset",
+    "date": "2021-04-26",
+    "page": "Infected",
+    "event": null,
+    "source": "https://prts.wiki/index.php?oldid=408271",
+    "videos": [
+      "https://www.bilibili.com/video/BV1JZ4y1F7hH"
+    ]
+  },
+  {
+    "title": "불굴",
+    "category": "单曲",
+    "name_candidate": null,
+    "artist": "梁邦彦（양방언）",
+    "date": "2021-08-06",
+    "page": "Fortitude",
+    "event": null,
+    "source": "https://prts.wiki/index.php?oldid=430129",
+    "videos": [
+      "https://www.youtube.com/watch?v=cEGs6g_iCMk"
+    ]
+  },
+  {
+    "title": "CRACK IN THE ARK",
+    "category": "单曲",
+    "name_candidate": null,
+    "artist": "Guckkasten（국카스텐）",
+    "date": "2022-01-17",
+    "page": "CRACK IN THE ARK",
+    "event": null,
+    "source": "https://prts.wiki/index.php?oldid=430085",
+    "videos": [
+      "https://www.youtube.com/watch?v=EhVb5xk_Vzc"
+    ]
+  },
+  {
+    "title": "먼 별",
+    "category": "单曲",
+    "name_candidate": null,
+    "artist": "YOARI（요아리）",
+    "date": "2022-07-28",
+    "page": "A faraway star",
+    "event": null,
+    "source": "https://prts.wiki/index.php?oldid=430038",
+    "videos": [
+      "https://www.youtube.com/watch?v=En9i8fsPAiA"
+    ]
+  },
+  {
+    "title": "Dream Island",
+    "category": "单曲",
+    "name_candidate": null,
+    "artist": "DAZBEE",
+    "date": "2024-07-29",
+    "page": "Dream Island",
+    "event": null,
+    "source": "https://prts.wiki/index.php?oldid=430101",
+    "videos": [
+      "https://www.youtube.com/watch?v=XJmmW75SflI"
+    ]
+  },
+  {
+    "title": "STAR",
+    "category": "单曲",
+    "name_candidate": null,
+    "artist": "Raon",
+    "date": "2025-01-17",
+    "page": "STAR",
+    "event": null,
+    "source": "https://prts.wiki/index.php?oldid=430269",
+    "videos": [
+      "https://www.youtube.com/watch?v=UYRxmuievIs"
+    ]
+  },
+  {
+    "title": "불꽃",
+    "category": "单曲",
+    "name_candidate": null,
+    "artist": "시라유키 히나",
+    "date": "2025-07-17",
+    "page": "Seed of Hope",
+    "event": null,
+    "source": "https://prts.wiki/index.php?oldid=430303",
+    "videos": [
+      "https://www.youtube.com/watch?v=julB1JgjWxo"
+    ]
+  },
+  {
+    "title": "Crossing Stars",
+    "category": "单曲",
+    "name_candidate": null,
+    "artist": "Hebi.",
+    "date": "2026-01-16",
+    "page": "Crossing Stars",
+    "event": null,
+    "source": "https://prts.wiki/index.php?oldid=430097",
+    "videos": [
+      "https://www.youtube.com/watch?v=XBi0zP0hLZQ"
+    ]
+  },
+  {
+    "title": "Shine on Me",
+    "category": "单曲",
+    "name_candidate": null,
+    "artist": "Lee Jihyu / DUKJJI BAND",
+    "date": "2026-07-17",
+    "page": "Shine on Me",
+    "event": null,
+    "source": "https://prts.wiki/index.php?oldid=410979",
+    "videos": [
+      "https://www.youtube.com/watch?v=bWDfxt1mAvs"
+    ]
+  },
+  {
+    "title": "Spring Breeze(from Rhodes)",
+    "category": "季节单曲",
+    "name_candidate": null,
+    "artist": "梁邦彦",
+    "event": "四季的旋律 · 春",
+    "date": "2023-04-10",
+    "page": "Spring Breeze(from Rhodes)",
+    "videos": [
+      "https://www.youtube.com/watch?v=yMSzmjZzhc4"
+    ]
+  },
+  {
+    "title": "Summer Voyage",
+    "category": "季节单曲",
+    "name_candidate": null,
+    "artist": "梁邦彦",
+    "event": "四季的旋律 · 夏",
+    "date": "2023-08-11",
+    "page": "Summer Voyage",
+    "videos": [
+      "https://www.youtube.com/watch?v=mMAVbN53OZc"
+    ]
+  },
+  {
+    "title": "Fall Into Autumn",
+    "category": "季节单曲",
+    "name_candidate": null,
+    "artist": "梁邦彦",
+    "event": "四季的旋律 · 秋",
+    "date": "2023-11-14",
+    "page": "Fall Into Autumn",
+    "videos": [
+      "https://www.youtube.com/watch?v=rzva_uYPE-M"
+    ]
+  },
+  {
+    "title": "Hope In The Ice",
+    "category": "季节单曲",
+    "name_candidate": null,
+    "artist": "梁邦彦",
+    "event": "四季的旋律 · 冬",
+    "date": "2024-02-06",
+    "page": "Hope In The Ice",
+    "videos": [
+      "https://www.youtube.com/watch?v=NO9z43YXBZ0"
+    ]
+  },
+  {
+    "title": "Save Us From Ourselves",
+    "category": "合作曲",
+    "name_candidate": null,
+    "artist": "Bear Grillz",
+    "date": "2020-02-18",
+    "page": "Save Us From Ourselves",
+    "event": "靶向药物",
+    "source": "https://prts.wiki/index.php?oldid=408176",
+    "videos": [
+      "https://www.youtube.com/watch?v=vmGFZbbfK7w"
+    ]
+  },
+  {
+    "title": "Survive",
+    "category": "合作曲",
+    "name_candidate": null,
+    "artist": "QUIX",
+    "date": "2020-03-27",
+    "page": "Survive",
+    "event": "战地秘闻",
+    "source": "https://prts.wiki/index.php?oldid=408194",
+    "videos": [
+      "https://www.youtube.com/watch?v=xvRwced8RDs"
+    ]
+  },
+  {
+    "title": "After It All",
+    "category": "合作曲",
+    "name_candidate": null,
+    "artist": "Yellow Claw",
+    "date": "2020-04-29",
+    "page": "After It All",
+    "event": "火蓝之心",
+    "source": "https://prts.wiki/index.php?oldid=408089",
+    "videos": [
+      "https://www.youtube.com/watch?v=-x8OXQiwFK4"
+    ]
+  },
+  {
+    "title": "Last of Me",
+    "category": "合作曲",
+    "name_candidate": null,
+    "artist": "Steve Aoki",
+    "date": "2020-07-03",
+    "page": "Last of Me",
+    "event": "局部坏死",
+    "source": "https://prts.wiki/index.php?oldid=408140",
+    "videos": [
+      "https://www.youtube.com/watch?v=1Uz3dzH_UeY"
+    ]
+  },
+  {
+    "title": "Come to Light",
+    "category": "合作曲",
+    "name_candidate": null,
+    "artist": "Jeff Williams",
+    "date": "2020-12-25",
+    "page": "Come to Light",
+    "event": "【一周年】",
+    "source": "https://prts.wiki/index.php?oldid=408108",
+    "videos": [
+      "https://www.youtube.com/watch?v=FYxUWHtJO38"
+    ]
+  },
+  {
+    "title": "End Like This",
+    "category": "合作曲",
+    "name_candidate": null,
+    "artist": "Steve Aoki & Yellow Claw",
+    "date": "2020-12-28",
+    "page": "End Like This",
+    "event": "苦难摇篮",
+    "source": "https://prts.wiki/index.php?oldid=408115",
+    "videos": [
+      "https://www.youtube.com/watch?v=rvIIiSWfa8E",
+      "https://www.youtube.com/watch?v=i8seBJzVOnI"
+    ]
+  },
+  {
+    "title": "Never Give Up",
+    "category": "合作曲",
+    "name_candidate": null,
+    "artist": "StayLoose",
+    "date": "2021-08-05",
+    "page": "Never Give Up",
+    "event": "画中人",
+    "source": "https://prts.wiki/index.php?oldid=430213",
+    "videos": [
+      "https://www.youtube.com/watch?v=oDDkGlcEyrk",
+      "https://www.youtube.com/watch?v=ow3w5OVN1ic"
+    ]
+  },
+  {
+    "title": "Lean On",
+    "category": "合作曲",
+    "name_candidate": null,
+    "artist": "STEPYN",
+    "date": "2021-08-19",
+    "page": "Lean On",
+    "event": "源石尘行动",
+    "source": "https://prts.wiki/index.php?oldid=430191",
+    "videos": [
+      "https://www.youtube.com/watch?v=rvZMcwbJsR8",
+      "https://www.youtube.com/watch?v=HUYQW-Oit7M"
+    ]
+  },
+  {
+    "title": "I Believe In Us",
+    "category": "合作曲",
+    "name_candidate": null,
+    "artist": "Reigan",
+    "date": "2021-10-25",
+    "page": "I Believe In Us",
+    "event": "覆潮之下",
+    "source": "https://prts.wiki/index.php?oldid=430170",
+    "videos": [
+      "https://www.youtube.com/watch?v=gazUUro9GB8",
+      "https://www.youtube.com/watch?v=iJRjzyFF44o"
+    ]
+  },
+  {
+    "title": "Two Feet On The Ground",
+    "category": "合作曲",
+    "name_candidate": null,
+    "artist": "Prince Fox",
+    "date": "2022-01-11",
+    "page": "Two Feet On The Ground",
+    "event": "【二周年】",
+    "source": "https://prts.wiki/index.php?oldid=430389",
+    "videos": [
+      "https://www.youtube.com/watch?v=UX6K1D8nrIk"
+    ]
+  },
+  {
+    "title": "Ain't Seen Nothing Like This",
+    "category": "合作曲",
+    "name_candidate": null,
+    "artist": "Rad Cat",
+    "date": "2022-01-17",
+    "page": "Ain't Seen Nothing Like This",
+    "event": "多索雷斯假日",
+    "source": "https://prts.wiki/index.php?oldid=430044",
+    "videos": [
+      "https://www.youtube.com/watch?v=kRSZ5_eIGNI",
+      "https://www.youtube.com/watch?v=M4hF8x462NM"
+    ]
+  },
+  {
+    "title": "Wildfire",
+    "category": "合作曲",
+    "name_candidate": null,
+    "artist": "KARRA",
+    "date": "2022-05-02",
+    "page": "Wildfire",
+    "event": "长夜临光",
+    "source": "https://prts.wiki/index.php?oldid=430407",
+    "videos": [
+      "https://www.youtube.com/watch?v=fwCd6IkpQQU",
+      "https://www.youtube.com/watch?v=xHaQxFbq-Xo"
+    ]
+  },
+  {
+    "title": "Keep Holding On",
+    "category": "合作曲",
+    "name_candidate": null,
+    "artist": "POLINA",
+    "date": "2022-08-01",
+    "page": "Keep Holding On",
+    "event": "将进酒",
+    "source": "https://prts.wiki/index.php?oldid=430177",
+    "videos": [
+      "https://www.youtube.com/watch?v=ON8RlJaA3rw",
+      "https://www.youtube.com/watch?v=bAJY_ZD-iIE"
+    ]
+  },
+  {
+    "title": "We Will Rise",
+    "category": "合作曲",
+    "name_candidate": null,
+    "artist": "LIZ",
+    "date": "2022-10-21",
+    "page": "We Will Rise",
+    "event": "破碎日冕",
+    "source": "https://prts.wiki/index.php?oldid=430408",
+    "videos": [
+      "https://www.youtube.com/watch?v=i4cylGzULuQ",
+      "https://www.youtube.com/watch?v=A7cDOrnzZ7g"
+    ]
+  },
+  {
+    "title": "Day By Day",
+    "category": "合作曲",
+    "name_candidate": null,
+    "artist": "Aviella",
+    "date": "2023-01-13",
+    "page": "Day By Day",
+    "event": "理想城：长夏狂欢季",
+    "source": "https://prts.wiki/index.php?oldid=430102",
+    "videos": [
+      "https://www.youtube.com/watch?v=GnBa_dztJVA",
+      "https://www.youtube.com/watch?v=I7Swz4_PpBE"
+    ]
+  },
+  {
+    "title": "Unbreakable",
+    "category": "合作曲",
+    "name_candidate": null,
+    "artist": "STEPYN",
+    "date": "2024-01-18",
+    "page": "Unbreakable",
+    "event": "火山旅梦",
+    "source": "https://prts.wiki/index.php?oldid=430386",
+    "videos": [
+      "https://www.youtube.com/watch?v=k4mMnVBG8lE",
+      "https://www.youtube.com/watch?v=pqzyC8p_l-8"
+    ]
+  },
+  {
+    "title": "Ripples",
+    "category": "合作曲",
+    "name_candidate": null,
+    "artist": "RABPIT",
+    "date": "2024-04-30",
+    "page": "Ripples",
+    "event": "崔林特尔梅之金",
+    "source": "https://prts.wiki/index.php?oldid=430267",
+    "videos": [
+      "https://www.youtube.com/watch?v=vS_8Pc6t0K8"
+    ]
+  },
+  {
+    "title": "Blossom",
+    "category": "合作曲",
+    "name_candidate": null,
+    "artist": "凌音音乐/Rkiki",
+    "date": "2025-01-12",
+    "page": "Blossom",
+    "event": "太阳甩在身后",
+    "source": "https://prts.wiki/index.php?oldid=430073",
+    "videos": [
+      "https://www.youtube.com/watch?v=mbk9AoIK9Gk"
+    ]
+  },
+  {
+    "title": "Stand by Me",
+    "category": "合作曲",
+    "name_candidate": null,
+    "artist": "凌音音乐/王若卉nerissā",
+    "date": "2025-01-11",
+    "page": "Stand by Me",
+    "event": "墟",
+    "source": "https://prts.wiki/index.php?oldid=430304",
+    "videos": [
+      "https://www.youtube.com/watch?v=KZC0hNfdmpg"
+    ]
+  },
+  {
+    "title": "クリスタライズ",
+    "category": "印象曲",
+    "name_candidate": null,
+    "artist": "水瀬いのり",
+    "date": "2020-12-02",
+    "page": "Crystallize",
+    "event": null,
+    "source": "https://prts.wiki/index.php?oldid=408109",
+    "videos": [
+      "https://www.bilibili.com/video/BV1ut4y1Y7Yn"
+    ]
+  },
+  {
+    "title": "ハートフォレスト",
+    "category": "印象曲",
+    "name_candidate": null,
+    "artist": "小倉唯",
+    "date": "2021-06-08",
+    "page": "Heart Forest",
+    "event": null,
+    "source": "https://prts.wiki/index.php?oldid=430150",
+    "videos": [
+      "https://www.bilibili.com/video/BV1MU4y1j7TR"
+    ]
+  },
+  {
+    "title": "Proof of being alive",
+    "category": "印象曲",
+    "name_candidate": null,
+    "artist": "倉木麻衣",
+    "date": "2021-10-25",
+    "page": "Proof of being alive",
+    "event": null,
+    "source": "https://prts.wiki/index.php?oldid=408161",
+    "videos": [
+      "https://www.bilibili.com/video/BV1RR4y1J7wn"
+    ]
+  },
+  {
+    "title": "Running In the Dark",
+    "category": "印象曲",
+    "name_candidate": null,
+    "artist": "MONKEY MAJIK",
+    "date": "2022-10-24",
+    "page": "Running In the Dark",
+    "event": null,
+    "source": "https://prts.wiki/index.php?oldid=430261",
+    "videos": [
+      "https://www.bilibili.com/video/BV1VV4y157pr"
+    ]
+  },
+  {
+    "title": "Ashen",
+    "category": "印象曲",
+    "name_candidate": null,
+    "artist": "MY FIRST STORY",
+    "date": "2023-10-23",
+    "page": "Ashen",
+    "event": null,
+    "source": "https://prts.wiki/index.php?oldid=430050",
+    "videos": [
+      "https://www.bilibili.com/video/BV1LM411R7qd"
+    ]
+  },
+  {
+    "title": "Grown-up's Paradise",
+    "category": "印象曲",
+    "name_candidate": null,
+    "artist": "Mili",
+    "date": "2024-04-29",
+    "page": "Grown-up's Paradise",
+    "event": null,
+    "source": "https://prts.wiki/index.php?oldid=430143",
+    "videos": [
+      "https://www.bilibili.com/video/BV1VH4y1V7ii"
+    ]
+  },
+  {
+    "title": "Eclipse",
+    "category": "印象曲",
+    "name_candidate": null,
+    "artist": "Aimer",
+    "date": "2025-04-26",
+    "page": "Eclipse",
+    "event": null,
+    "source": "https://prts.wiki/index.php?oldid=430121",
+    "videos": [
+      "https://www.bilibili.com/video/BV1NFLdzREbG"
+    ]
+  },
+  {
+    "title": "ぼくらが一番美しかったとき",
+    "category": "印象曲",
+    "name_candidate": null,
+    "artist": "ヒグチアイ",
+    "date": "2025-10-25",
+    "page": "ぼくらが一番美しかったとき",
+    "event": null,
+    "source": "https://prts.wiki/index.php?oldid=430436",
+    "videos": [
+      "https://www.bilibili.com/video/BV1FbsdzME6E"
+    ]
+  },
+  {
+    "title": "With You Around",
+    "category": "印象曲",
+    "name_candidate": null,
+    "artist": "BANKS",
+    "date": "2026-04-25",
+    "page": "With You Around",
+    "event": null,
+    "source": "https://prts.wiki/index.php?oldid=430406"
+  },
+  {
+    "title": "Когда душе твоей больно",
+    "category": "印象曲",
+    "name_candidate": null,
+    "artist": "Ploho",
+    "date": "2026-10-24",
+    "page": "Когда душе твоей больно",
+    "event": null,
+    "source": "https://prts.wiki/index.php?oldid=458330",
+    "videos": [
+      "https://www.bilibili.com/video/BV17pHK6MEHe"
+    ]
+  },
+  {
+    "title": "any",
+    "category": "纪念曲",
+    "name_candidate": null,
+    "event": "2周年",
+    "date": "2022-01-12",
+    "artist": "空",
+    "role_refs": [
+      "空"
+    ],
+    "videos": [
+      "https://www.youtube.com/watch?v=P0twYXxc6AY"
+    ]
+  },
+  {
+    "title": "はにーふぁにーでいず",
+    "category": "纪念曲",
+    "name_candidate": null,
+    "event": "3周年",
+    "date": "2023-01-09",
+    "artist": "刻俄柏",
+    "role_refs": [
+      "刻俄柏"
+    ],
+    "videos": [
+      "https://www.youtube.com/watch?v=4Ymn4bXCIM0"
+    ]
+  },
+  {
+    "title": "えがおの花束",
+    "category": "纪念曲",
+    "name_candidate": null,
+    "event": "3周年",
+    "date": "2023-01-10",
+    "artist": "铃兰",
+    "role_refs": [
+      "铃兰"
+    ],
+    "videos": [
+      "https://www.youtube.com/watch?v=fSl9AbEj5M0"
+    ]
+  },
+  {
+    "title": "ミナモト",
+    "category": "纪念曲",
+    "name_candidate": null,
+    "event": "3周年",
+    "date": "2023-01-11",
+    "artist": "阿米娅、刻俄柏、铃兰",
+    "role_refs": [
+      "阿米娅",
+      "刻俄柏",
+      "铃兰"
+    ]
+  },
+  {
+    "title": "長い夜は明ける",
+    "category": "纪念曲",
+    "name_candidate": null,
+    "event": "3周年",
+    "date": "2023-01-12",
+    "artist": "阿米娅",
+    "role_refs": [
+      "阿米娅"
+    ],
+    "videos": [
+      "https://www.youtube.com/watch?v=gXBg5iFJaig"
+    ]
+  },
+  {
+    "title": "Laters",
+    "category": "纪念曲",
+    "name_candidate": null,
+    "event": "2023 春感謝祭",
+    "date": "2023-06-12",
+    "artist": "缄默德克萨斯、拉普兰德",
+    "role_refs": [
+      "缄默德克萨斯",
+      "拉普兰德"
+    ],
+    "videos": [
+      "https://www.youtube.com/watch?v=F2x6jtA_GHo"
+    ]
+  },
+  {
+    "title": "本懐ノ雫",
+    "category": "纪念曲",
+    "name_candidate": null,
+    "event": "2023 秋感謝祭",
+    "date": "2023-11-18",
+    "artist": "缪尔赛思",
+    "role_refs": [
+      "缪尔赛思"
+    ],
+    "videos": [
+      "https://www.youtube.com/watch?v=d4QGAInS3p0"
+    ]
+  },
+  {
+    "title": "金色のマーチ",
+    "category": "纪念曲",
+    "name_candidate": null,
+    "event": "4周年",
+    "date": "2024-01-19",
+    "artist": "桃金娘",
+    "role_refs": [
+      "桃金娘"
+    ],
+    "videos": [
+      "https://www.youtube.com/watch?v=ZFxvM5egqOs"
+    ]
+  },
+  {
+    "title": "Steam Light",
+    "category": "纪念曲",
+    "name_candidate": null,
+    "event": "4周年",
+    "date": "2024-01-20",
+    "artist": "白铁",
+    "role_refs": [
+      "白铁"
+    ],
+    "videos": [
+      "https://www.youtube.com/watch?v=HJPhpenW924"
+    ]
+  },
+  {
+    "title": "緑雨の言葉",
+    "category": "纪念曲",
+    "name_candidate": null,
+    "event": "4周年",
+    "date": "2024-01-21",
+    "artist": "蜜莓",
+    "role_refs": [
+      "蜜莓"
+    ],
+    "videos": [
+      "https://www.youtube.com/watch?v=ecrLt45Rod0"
+    ]
+  },
+  {
+    "title": "明日へのパレード",
+    "category": "纪念曲",
+    "name_candidate": null,
+    "event": "4周年",
+    "date": "2024-01-22",
+    "artist": "桃金娘、白铁、蜜莓",
+    "role_refs": [
+      "桃金娘",
+      "白铁",
+      "蜜莓"
+    ],
+    "videos": [
+      "https://www.youtube.com/watch?v=kSo3Jc9c57A"
+    ]
+  },
+  {
+    "title": "Unchanging wish",
+    "category": "纪念曲",
+    "name_candidate": null,
+    "event": "2024 秋感謝祭",
+    "date": "2024-11-12",
+    "artist": "魔王",
+    "role_refs": [
+      "魔王"
+    ],
+    "videos": [
+      "https://www.youtube.com/watch?v=_H4zpZTAtzk"
+    ]
+  },
+  {
+    "title": "Runaway",
+    "category": "纪念曲",
+    "name_candidate": null,
+    "event": "5周年",
+    "date": "2024-12-23",
+    "artist": "ReoNa",
+    "role_refs": [],
+    "videos": [
+      "https://www.youtube.com/watch?v=-IBO8NocTsM"
+    ]
+  },
+  {
+    "title": "アマイロ",
+    "category": "纪念曲",
+    "name_candidate": null,
+    "event": "5周年",
+    "date": "2025-01-11",
+    "artist": "龙舌兰",
+    "role_refs": [
+      "龙舌兰"
+    ],
+    "videos": [
+      "https://www.youtube.com/watch?v=w9xZ0rtjRN8"
+    ]
+  },
+  {
+    "title": "焦がれるひととき",
+    "category": "纪念曲",
+    "name_candidate": null,
+    "event": "5周年",
+    "date": "2025-01-11",
+    "artist": "艾雅法拉",
+    "role_refs": [
+      "艾雅法拉"
+    ],
+    "videos": [
+      "https://www.youtube.com/watch?v=NgHtHl2Y89g"
+    ]
+  },
+  {
+    "title": "Peaceful days",
+    "category": "纪念曲",
+    "name_candidate": null,
+    "event": "5周年",
+    "date": "2025-01-11",
+    "artist": "鸿雪",
+    "role_refs": [
+      "鸿雪"
+    ],
+    "videos": [
+      "https://www.youtube.com/watch?v=1ANsWUoO6R8"
+    ]
+  },
+  {
+    "title": "Just got emo!",
+    "category": "纪念曲",
+    "name_candidate": null,
+    "event": "5周年",
+    "date": "2025-01-11",
+    "artist": "W",
+    "role_refs": [
+      "W"
+    ],
+    "videos": [
+      "https://www.youtube.com/watch?v=x7mH1PprmtU"
+    ]
+  },
+  {
+    "title": "Faraway Holiday",
+    "category": "纪念曲",
+    "name_candidate": null,
+    "event": "5周年",
+    "date": "2025-01-11",
+    "artist": "龙舌兰、艾雅法拉、鸿雪、W",
+    "role_refs": [
+      "龙舌兰",
+      "艾雅法拉",
+      "鸿雪",
+      "W"
+    ],
+    "videos": [
+      "https://www.youtube.com/watch?v=M8Bw7C9XUj0"
+    ]
+  },
+  {
+    "title": "Halo of hope",
+    "category": "纪念曲",
+    "name_candidate": null,
+    "event": "2025 秋感謝祭",
+    "date": "2025-10-19",
+    "artist": "新约能天使",
+    "role_refs": [
+      "新约能天使"
+    ],
+    "videos": [
+      "https://www.youtube.com/watch?v=PTaKX_ncPaU"
+    ]
+  },
+  {
+    "title": "今日をしるして",
+    "category": "纪念曲",
+    "name_candidate": null,
+    "event": "6周年",
+    "date": "2025-12-23",
+    "artist": "アーミヤ（CV：黒沢ともよ）",
+    "role_refs": [],
+    "videos": [
+      "https://www.youtube.com/watch?v=P7cnTQbztnk"
+    ]
+  },
+  {
+    "title": "Mutual trust",
+    "category": "纪念曲",
+    "name_candidate": null,
+    "event": "6周年",
+    "date": "2026-01-12",
+    "artist": "蕾缪安",
+    "role_refs": [
+      "蕾缪安"
+    ],
+    "videos": [
+      "https://www.youtube.com/watch?v=m4wZo64Wsyk"
+    ]
+  },
+  {
+    "title": "孤独な協奏曲",
+    "category": "纪念曲",
+    "name_candidate": null,
+    "event": "6周年",
+    "date": "2026-01-12",
+    "artist": "黑键",
+    "role_refs": [
+      "黑键"
+    ],
+    "videos": [
+      "https://www.youtube.com/watch?v=0Gh3u2WUR9o"
+    ]
+  },
+  {
+    "title": "ココロ、アンロック",
+    "category": "纪念曲",
+    "name_candidate": null,
+    "event": "6周年",
+    "date": "2026-01-12",
+    "artist": "妮芙",
+    "role_refs": [
+      "妮芙"
+    ],
+    "videos": [
+      "https://www.youtube.com/watch?v=rY7hzbcJb_s"
+    ]
+  },
+  {
+    "title": "明日をてらして",
+    "category": "纪念曲",
+    "name_candidate": null,
+    "event": "6周年",
+    "date": "2026-01-12",
+    "artist": "阿米娅、凯尔希、Mon3tr",
+    "role_refs": [
+      "阿米娅",
+      "凯尔希",
+      "Mon3tr"
+    ],
+    "videos": [
+      "https://www.youtube.com/watch?v=U6_oXFqXzwA"
+    ]
+  },
+  {
+    "title": "氷祈",
+    "category": "纪念曲",
+    "name_candidate": null,
+    "event": "2026 春感謝祭",
+    "date": "2026-04-20",
+    "artist": "圣聆初雪",
+    "role_refs": [
+      "圣聆初雪"
+    ],
+    "videos": [
+      "https://www.youtube.com/watch?v=g_8g_mIkrBE"
+    ]
+  },
+  {
+    "title": "Immutable (Cover)",
+    "category": "纪念曲",
+    "name_candidate": null,
+    "event": "2026 秋感謝祭",
+    "date": "2026-10-25",
+    "artist": "凯尔希",
+    "role_refs": [
+      "凯尔希"
+    ],
+    "videos": [
+      "https://www.youtube.com/watch?v=-88onn4e4yo"
+    ]
+  }
+]

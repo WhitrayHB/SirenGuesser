@@ -1,0 +1,1971 @@
+[
+  {
+    "event": "2021 · 音律联觉",
+    "date": "2021年5月2日 / 5月3日 19:00",
+    "source": "https://prts.wiki/index.php?oldid=431492",
+    "recording": "https://www.bilibili.com/bangumi/media/md28234476/",
+    "tentative": false,
+    "songs": [
+      {
+        "number": "01",
+        "section": "上半场",
+        "title": "苏醒 Awake",
+        "cids": []
+      },
+      {
+        "number": "02",
+        "section": "上半场",
+        "title": "灾难",
+        "cids": []
+      },
+      {
+        "number": "03",
+        "section": "上半场",
+        "title": "永冻症",
+        "cids": [
+          "514585"
+        ]
+      },
+      {
+        "number": "04",
+        "section": "上半场",
+        "title": "凌云",
+        "cids": []
+      },
+      {
+        "number": "05",
+        "section": "上半场",
+        "title": "落子无悔",
+        "cids": [
+          "880370"
+        ]
+      },
+      {
+        "number": "06",
+        "section": "上半场",
+        "title": "37℃",
+        "cids": [
+          "125016"
+        ]
+      },
+      {
+        "number": "07",
+        "section": "上半场",
+        "title": "挽歌 Requiem",
+        "cids": [
+          "125018"
+        ]
+      },
+      {
+        "number": "08",
+        "section": "上半场",
+        "title": "催眠曲 Lullabye",
+        "cids": [
+          "125014"
+        ]
+      },
+      {
+        "number": "09",
+        "section": "上半场",
+        "title": "切尔诺伯格急行军",
+        "cids": [
+          "514579"
+        ]
+      },
+      {
+        "number": "10",
+        "section": "上半场",
+        "title": "双龙",
+        "cids": [
+          "880360"
+        ]
+      },
+      {
+        "number": "11",
+        "section": "上半场",
+        "title": "春弦",
+        "cids": [
+          "232200"
+        ]
+      },
+      {
+        "number": "12",
+        "section": "上半场",
+        "title": "前航远歌",
+        "cids": [
+          "880376"
+        ]
+      },
+      {
+        "number": "13",
+        "section": "上半场",
+        "title": "灯华梦踏",
+        "cids": [
+          "232293"
+        ]
+      },
+      {
+        "number": "14",
+        "section": "上半场",
+        "title": "嚣",
+        "cids": []
+      },
+      {
+        "number": "15",
+        "section": "上半场",
+        "title": "示岁",
+        "cids": [
+          "880373"
+        ]
+      },
+      {
+        "number": "17",
+        "section": "下半场",
+        "title": "燃焰街道 Aflame Avenue",
+        "cids": [
+          "461192"
+        ]
+      },
+      {
+        "number": "18",
+        "section": "下半场",
+        "title": "这与你无关 Not Your Business Part.2",
+        "cids": [
+          "953920"
+        ]
+      },
+      {
+        "number": "19",
+        "section": "下半场",
+        "title": "准备好了吗？ Ready ?",
+        "cids": [
+          "125019"
+        ]
+      },
+      {
+        "number": "20",
+        "section": "下半场",
+        "title": "迷境巡游",
+        "cids": []
+      },
+      {
+        "number": "21",
+        "section": "下半场",
+        "title": "一切安好 Everything's Alright",
+        "cids": [
+          "461190"
+        ]
+      },
+      {
+        "number": "22",
+        "section": "下半场",
+        "title": "飞驰如光 Speed of Light",
+        "cids": [
+          "880374"
+        ],
+        "performers": [
+          "DJ：DJ OKAWARI，歌手：二宫爱，吉他：Show Kojima(BLU-SWING)，键盘：坂本贵裕(The SKAMOTTS)，贝斯：Sunapanng，鼓：Daisuke Fujimoto"
+        ]
+      },
+      {
+        "number": "23",
+        "section": "下半场",
+        "title": "秋绪",
+        "cids": [
+          "125013"
+        ]
+      },
+      {
+        "number": "24",
+        "section": "下半场",
+        "title": "拒绝等待 CanNot Wait For",
+        "cids": [
+          "779421"
+        ]
+      },
+      {
+        "number": "25",
+        "section": "下半场",
+        "title": "黄铁行动 Operation Pyrite",
+        "cids": [
+          "048747"
+        ]
+      },
+      {
+        "number": "26",
+        "section": "下半场",
+        "title": "利刃行动 Operation Blade",
+        "cids": [
+          "880378"
+        ]
+      },
+      {
+        "number": "27",
+        "section": "下半场",
+        "title": "炽血蒸腾 Boiling Blood",
+        "cids": [
+          "306858"
+        ]
+      },
+      {
+        "number": "28",
+        "section": "下半场",
+        "title": "变节 Renegade",
+        "cids": [
+          "514584"
+        ]
+      },
+      {
+        "number": null,
+        "section": "下半场",
+        "title": "Unbecoming",
+        "cids": [],
+        "performers": [
+          "演唱：STARSET"
+        ]
+      },
+      {
+        "number": "29",
+        "section": "下半场",
+        "title": "宣告： ManiFesto:",
+        "cids": [
+          "514575"
+        ]
+      }
+    ]
+  },
+  {
+    "event": "2022 · 灯下定影",
+    "date": "2022年10月30日 20:30（北京时间 / UTC+8）",
+    "source": "https://prts.wiki/index.php?oldid=431493",
+    "recording": "https://www.bilibili.com/bangumi/media/md28344571/",
+    "tentative": false,
+    "songs": [
+      {
+        "number": null,
+        "section": null,
+        "title": "Untitled world",
+        "cids": [],
+        "performers": [
+          "演唱：ReoNa"
+        ]
+      },
+      {
+        "number": "01",
+        "section": "梦源之地",
+        "title": "梦源之地 Dreamland",
+        "cids": [
+          "779416"
+        ],
+        "performers": [
+          "演唱：周慧怡，演奏：杭州爱乐乐团"
+        ]
+      },
+      {
+        "number": "02",
+        "section": "梦源之地",
+        "title": "黯影风暴 Shadowstorm",
+        "cids": [
+          "880349"
+        ],
+        "performers": [
+          "演奏：杭州爱乐乐团"
+        ]
+      },
+      {
+        "number": "03",
+        "section": "梦源之地",
+        "title": "一如往初 Immutable",
+        "cids": [
+          "779439"
+        ],
+        "performers": [
+          "演唱：章晓晓"
+        ]
+      },
+      {
+        "number": "04",
+        "section": "梦源之地",
+        "title": "苏醒 Awaken",
+        "cids": [
+          "461182"
+        ],
+        "performers": [
+          "演唱：阿曼曼，演奏：杭州爱乐乐团"
+        ]
+      },
+      {
+        "number": "05",
+        "section": "梦源之地",
+        "title": "向汝荣光 Towards Her Light",
+        "cids": [
+          "306844"
+        ],
+        "performers": [
+          "演唱：阿曼曼，演奏：杭州爱乐乐团"
+        ]
+      },
+      {
+        "number": "06",
+        "section": "梦源之地",
+        "title": "故乡的风",
+        "cids": [
+          "048742"
+        ],
+        "performers": [
+          "演奏：杭州爱乐乐团"
+        ]
+      },
+      {
+        "number": "07",
+        "section": "梦源之地",
+        "title": "覆潮之下 Under Tides",
+        "cids": [
+          "461185"
+        ],
+        "performers": [
+          "演奏：杭州爱乐乐团"
+        ]
+      },
+      {
+        "number": "08",
+        "section": "浮生听风",
+        "title": "浮生听风 Jiang Hu",
+        "cids": [
+          "306833"
+        ],
+        "performers": [
+          "演奏：THE EITHER"
+        ]
+      },
+      {
+        "number": "09",
+        "section": "浮生听风",
+        "title": "尽波澜",
+        "cids": [
+          "461199"
+        ],
+        "performers": [
+          "演奏：杭州爱乐乐团"
+        ]
+      },
+      {
+        "number": "10",
+        "section": "浮生听风",
+        "title": "随意随意呀",
+        "cids": [
+          "048736"
+        ],
+        "performers": [
+          "演唱：THE EITHER"
+        ]
+      },
+      {
+        "number": "11",
+        "section": "浮生听风",
+        "title": "融白 Melting White",
+        "cids": [
+          "125000"
+        ],
+        "performers": [
+          "演唱：左乙(CUBE 222)"
+        ]
+      },
+      {
+        "number": "12",
+        "section": "浮生听风",
+        "title": "铅封行动 Operation Lead Seal",
+        "cids": [
+          "125001"
+        ],
+        "performers": [
+          "演唱：陈锦京"
+        ]
+      },
+      {
+        "number": "13",
+        "section": "浮生听风",
+        "title": "节拍至上 Loyal to the beat",
+        "cids": [
+          "048746"
+        ],
+        "performers": [
+          "演唱：周越"
+        ]
+      },
+      {
+        "number": "14",
+        "section": "浮生听风",
+        "title": "乘风越夏 Across the wind",
+        "cids": [
+          "953910"
+        ],
+        "performers": [
+          "演唱：任吉"
+        ]
+      },
+      {
+        "number": "15",
+        "section": "象限解构者",
+        "title": "象限解构者 Quadrant Breaker",
+        "cids": [
+          "779415"
+        ],
+        "performers": [
+          "演唱：往生乐队"
+        ]
+      },
+      {
+        "number": "16",
+        "section": "象限解构者",
+        "title": "纪元 Y1K",
+        "cids": [
+          "697659"
+        ]
+      },
+      {
+        "number": "17",
+        "section": "象限解构者",
+        "title": "耀光 Radiant",
+        "cids": [
+          "048738"
+        ],
+        "performers": [
+          "演唱：田木子"
+        ]
+      },
+      {
+        "number": "18",
+        "section": "象限解构者",
+        "title": "白呀白日梦 Daydaydream",
+        "cids": [
+          "953928"
+        ],
+        "performers": [
+          "演唱：THE EITHER"
+        ]
+      },
+      {
+        "number": "19",
+        "section": "象限解构者",
+        "title": "松烟行动 Operation Pine Soot",
+        "cids": [
+          "880365"
+        ],
+        "performers": [
+          "演唱：往生乐队"
+        ]
+      },
+      {
+        "number": "20",
+        "section": "象限解构者",
+        "title": "犹存 ALIVE",
+        "cids": [
+          "306852"
+        ],
+        "performers": [
+          "演唱：温露"
+        ]
+      },
+      {
+        "number": "21",
+        "section": "零号特工",
+        "title": "零号特工 Phenomenal Agents",
+        "cids": [
+          "232281"
+        ],
+        "performers": [
+          "演唱：韩金峰"
+        ]
+      },
+      {
+        "number": "ENC",
+        "section": "零号特工",
+        "title": "黄铁行动 Operation Pyrite",
+        "cids": [
+          "048747"
+        ],
+        "performers": [
+          "演唱：往生乐队"
+        ]
+      }
+    ]
+  },
+  {
+    "event": "2022 · 灯下定影（2023 线下返场）",
+    "date": "2023年5月3日 17:00",
+    "source": "https://prts.wiki/index.php?oldid=431493",
+    "recording": null,
+    "tentative": true,
+    "songs": [
+      {
+        "number": "01",
+        "section": "梦源之地",
+        "title": "梦源之地 Dreamland",
+        "cids": [
+          "779416"
+        ]
+      },
+      {
+        "number": "02",
+        "section": "梦源之地",
+        "title": "苏醒 Awaken",
+        "cids": [
+          "461182"
+        ]
+      },
+      {
+        "number": "03",
+        "section": "梦源之地",
+        "title": "覆潮之下 Under Tides",
+        "cids": [
+          "461185"
+        ]
+      },
+      {
+        "number": "04",
+        "section": "梦源之地",
+        "title": "停滞之地 Freezing Sunglow",
+        "cids": [
+          "125099"
+        ]
+      },
+      {
+        "number": "05",
+        "section": "梦源之地",
+        "title": "一如往初 Immutable",
+        "cids": [
+          "779439"
+        ]
+      },
+      {
+        "number": "06",
+        "section": "梦源之地",
+        "title": "黯影风暴 Shadowstorm",
+        "cids": [
+          "880349"
+        ]
+      },
+      {
+        "number": "07",
+        "section": "梦源之地",
+        "title": "故乡的风",
+        "cids": [
+          "048742"
+        ]
+      },
+      {
+        "number": "08",
+        "section": "梦源之地",
+        "title": "向汝荣光 Towards Her Light",
+        "cids": [
+          "306844"
+        ]
+      },
+      {
+        "number": "09",
+        "section": "浮生听风",
+        "title": "浮生听风 Jiang Hu",
+        "cids": [
+          "306833"
+        ]
+      },
+      {
+        "number": "10",
+        "section": "浮生听风",
+        "title": "白呀白日梦 Daydaydream",
+        "cids": [
+          "953928"
+        ]
+      },
+      {
+        "number": "11",
+        "section": "浮生听风",
+        "title": "随意随意呀",
+        "cids": [
+          "048736"
+        ]
+      },
+      {
+        "number": "12",
+        "section": "浮生听风",
+        "title": "尽波澜",
+        "cids": [
+          "461199"
+        ]
+      },
+      {
+        "number": "13",
+        "section": "浮生听风",
+        "title": "乘风越夏 Across the wind",
+        "cids": [
+          "953910"
+        ]
+      },
+      {
+        "number": "14",
+        "section": "浮生听风",
+        "title": "多索雷斯假日 × Ready?",
+        "cids": [
+          "880359",
+          "125019"
+        ]
+      },
+      {
+        "number": "15",
+        "section": "浮生听风",
+        "title": "纪元 Y1K",
+        "cids": [
+          "697659"
+        ]
+      },
+      {
+        "number": "16",
+        "section": "浮生听风",
+        "title": "节拍至上 Loyal to the beat",
+        "cids": [
+          "048746"
+        ]
+      },
+      {
+        "number": "17",
+        "section": "浮生听风",
+        "title": "耀光 Radiant",
+        "cids": [
+          "048738"
+        ]
+      },
+      {
+        "number": "18",
+        "section": "象限解构者",
+        "title": "象限解构者 Quadrant Breaker",
+        "cids": [
+          "779415"
+        ]
+      },
+      {
+        "number": "19",
+        "section": "象限解构者",
+        "title": "融白 Melting White",
+        "cids": [
+          "125000"
+        ]
+      },
+      {
+        "number": "20",
+        "section": "象限解构者",
+        "title": "真我 Real Me",
+        "cids": [
+          "514587"
+        ]
+      },
+      {
+        "number": "21",
+        "section": "象限解构者",
+        "title": "犹存 ALIVE",
+        "cids": [
+          "306852"
+        ]
+      },
+      {
+        "number": "22",
+        "section": "象限解构者",
+        "title": "孤光独烁 El Brillo Solitario",
+        "cids": [
+          "514589"
+        ]
+      },
+      {
+        "number": "23",
+        "section": "象限解构者",
+        "title": "松烟行动 Operation Pine Soot",
+        "cids": [
+          "880365"
+        ]
+      },
+      {
+        "number": "24",
+        "section": "象限解构者",
+        "title": "铅封行动 Operation Lead Seal",
+        "cids": [
+          "125001"
+        ]
+      },
+      {
+        "number": "25",
+        "section": "零号特工",
+        "title": "零号特工 Phenomenal Agents",
+        "cids": [
+          "232281"
+        ]
+      },
+      {
+        "number": "ENC",
+        "section": "零号特工",
+        "title": "黄铁行动 Operation Pyrite",
+        "cids": [
+          "048747"
+        ]
+      }
+    ]
+  },
+  {
+    "event": "2023 · 愚夜密函",
+    "date": "2023年4月29日 - 5月1日 17:00",
+    "source": "https://prts.wiki/index.php?oldid=431495",
+    "recording": "https://www.bilibili.com/bangumi/media/md20314684",
+    "tentative": true,
+    "songs": [
+      {
+        "number": "01",
+        "section": null,
+        "title": "Afterglow",
+        "cids": [
+          "880338"
+        ],
+        "performers": [
+          "演奏：靳海音®交响乐团"
+        ]
+      },
+      {
+        "number": "02",
+        "section": null,
+        "title": "疾雨入昼 Morning Dawnfall （日光碎屑 + 提卡兹之根 + 荣光暗沉）",
+        "cids": [
+          "306826",
+          "306825",
+          "125080"
+        ],
+        "performers": [
+          "演奏：靳海音®交响乐团"
+        ]
+      },
+      {
+        "number": "03",
+        "section": null,
+        "title": "愚夜密函 WANTED",
+        "cids": [
+          "048702"
+        ],
+        "performers": [
+          "演唱：章晓晓、Melva美娃、任元颖、周越Zyue",
+          "爵士：管乐团@JZ MUSIC"
+        ]
+      },
+      {
+        "number": "04",
+        "section": null,
+        "title": "傀影与猩红孤钻 Phantom & Crimson Solitaire （宁静之渊 + 猩红孤钻 + 傀儡的狂喜 + 第■幕）",
+        "cids": [
+          "514577",
+          "779423",
+          "461188",
+          "125004"
+        ],
+        "performers": [
+          "演奏：靳海音®交响乐团"
+        ]
+      },
+      {
+        "number": "05",
+        "section": "迷航追踪",
+        "title": "迷航追踪 The Lost Tideline",
+        "cids": [
+          "306810"
+        ],
+        "performers": [
+          "演奏：靳海音®交响乐团"
+        ]
+      },
+      {
+        "number": "06",
+        "section": "迷航追踪",
+        "title": "Ständchen",
+        "cids": [
+          "306845"
+        ],
+        "performers": [
+          "演唱：史博伟"
+        ]
+      },
+      {
+        "number": "07",
+        "section": "迷航追踪",
+        "title": "愚人曲 Song of Fools",
+        "cids": [
+          "953915"
+        ],
+        "performers": [
+          "演奏：靳海音®交响乐团"
+        ]
+      },
+      {
+        "number": "08",
+        "section": "迷航追踪",
+        "title": "浊杯照影 Invitation to Wine - Nights of Yan",
+        "cids": [
+          "306839"
+        ],
+        "performers": [
+          "演奏：靳海音®交响乐团"
+        ]
+      },
+      {
+        "number": "09",
+        "section": "迷航追踪",
+        "title": "却阑珊 And Yet it Wanes",
+        "cids": [
+          "697657"
+        ],
+        "performers": [
+          "魔术师：林赟之",
+          "演奏：陆茵、张亦佳",
+          "爵士：管乐团@JZ MUSIC"
+        ]
+      },
+      {
+        "number": "10",
+        "section": "琅环玄机",
+        "title": "琅环玄机 Chamber of Virtuoso",
+        "cids": [
+          "461159"
+        ],
+        "performers": [
+          "演奏：陈惠珊、沈一容、张亦佳、张明艺",
+          "爵士：管乐团@JZ MUSIC"
+        ]
+      },
+      {
+        "number": null,
+        "section": "琅环玄机",
+        "title": "危机再临",
+        "cids": []
+      },
+      {
+        "number": "11",
+        "section": "琅环玄机",
+        "title": "Operation Dawnseeker",
+        "cids": [
+          "125009"
+        ],
+        "performers": [
+          "演唱：Terry Zhong 钟天利"
+        ]
+      },
+      {
+        "number": "12",
+        "section": "琅环玄机",
+        "title": "Operation Deepness",
+        "cids": [
+          "306847"
+        ],
+        "performers": [
+          "演唱：郑涵一、周越Zyue"
+        ]
+      },
+      {
+        "number": "13",
+        "section": "琅环玄机",
+        "title": "Operation Ashring",
+        "cids": [
+          "306837"
+        ],
+        "performers": [
+          "演唱：齐瓦尔·艾拉"
+        ]
+      },
+      {
+        "number": "14",
+        "section": "琅环玄机",
+        "title": "Operation Fake Waves",
+        "cids": [
+          "461171"
+        ],
+        "performers": [
+          "演唱：沈博怀、邱薄翰、叶泓希"
+        ]
+      },
+      {
+        "number": "15",
+        "section": "琅环玄机",
+        "title": "Operation Basepoint",
+        "cids": [
+          "697635"
+        ],
+        "performers": [
+          "演唱：Life Awaits"
+        ]
+      },
+      {
+        "number": "16",
+        "section": "踏沙寻影",
+        "title": "踏沙寻影 Umbra in the Sand",
+        "cids": [
+          "514544"
+        ],
+        "performers": [
+          "演唱：李瀚舒"
+        ]
+      },
+      {
+        "number": "17",
+        "section": "踏沙寻影",
+        "title": "Spark for Dream",
+        "cids": [
+          "048735"
+        ],
+        "performers": [
+          "演唱：阿曼曼"
+        ]
+      },
+      {
+        "number": "18",
+        "section": "踏沙寻影",
+        "title": "Bluish Light",
+        "cids": [
+          "779427"
+        ],
+        "performers": [
+          "演唱：方旭"
+        ]
+      },
+      {
+        "number": "19",
+        "section": "踏沙寻影",
+        "title": "Your Star",
+        "cids": [
+          "306846"
+        ],
+        "performers": [
+          "演唱：任凌、张庆缘、欧璐"
+        ]
+      },
+      {
+        "number": "20",
+        "section": "踏沙寻影",
+        "title": "Magic Theorem",
+        "cids": [
+          "880368"
+        ],
+        "performers": [
+          "演唱：任吉"
+        ]
+      },
+      {
+        "number": "21",
+        "section": "踏沙寻影",
+        "title": "Eternal Flame",
+        "cids": [
+          "779428"
+        ],
+        "performers": [
+          "演唱：温露"
+        ]
+      },
+      {
+        "number": null,
+        "section": "踏沙寻影",
+        "title": "Running In the Dark",
+        "cids": [],
+        "performers": [
+          "演唱：MONKEY MAJIK"
+        ]
+      },
+      {
+        "number": "22",
+        "section": "踏沙寻影",
+        "title": "Stainless Heart",
+        "cids": [
+          "779418"
+        ],
+        "performers": [
+          "演唱：Life Awaits"
+        ]
+      },
+      {
+        "number": "23",
+        "section": "辑速狂飙",
+        "title": "辑速狂飙 Faster and Stronger",
+        "cids": [
+          "232267"
+        ],
+        "performers": [
+          "演唱：Life Awaits"
+        ]
+      },
+      {
+        "number": "ENC",
+        "section": "辑速狂飙",
+        "title": "Renegade",
+        "cids": [
+          "514584"
+        ],
+        "performers": [
+          "演唱：Melva美娃、周越Zyue"
+        ]
+      }
+    ]
+  },
+  {
+    "event": "2024 · 不觅浪尘",
+    "date": "2024年5月1日 - 5月2日 / 5月4日 - 5月5日 13:00（日场）/ 18:30（夜场）",
+    "source": "https://prts.wiki/index.php?oldid=431496",
+    "recording": "https://www.bilibili.com/bangumi/media/md22346925",
+    "tentative": false,
+    "songs": [
+      {
+        "number": "01",
+        "section": "梦人",
+        "title": "梦人 The Dreamer",
+        "cids": [
+          "125068"
+        ],
+        "performers": [
+          "演唱：刘韵涵",
+          "演奏：靳海音®交响乐团"
+        ]
+      },
+      {
+        "number": "02",
+        "section": "梦人",
+        "title": "Revealing",
+        "cids": [
+          "048705"
+        ],
+        "performers": [
+          "演唱：王凯琪",
+          "演奏：靳海音®交响乐团"
+        ]
+      },
+      {
+        "number": "03",
+        "section": "梦人",
+        "title": "The Theme",
+        "cids": [],
+        "performers": [
+          "演奏：靳海音®交响乐团"
+        ]
+      },
+      {
+        "number": "04",
+        "section": "梦人",
+        "title": "Der Hexenkönig",
+        "cids": [
+          "779496"
+        ],
+        "performers": [
+          "演奏：靳海音®交响乐团"
+        ]
+      },
+      {
+        "number": "05",
+        "section": "梦人",
+        "title": "切尔诺伯格急行军 Chernobog Quick March",
+        "cids": [
+          "514579"
+        ],
+        "performers": [
+          "演奏：靳海音®交响乐团"
+        ]
+      },
+      {
+        "number": "06",
+        "section": "梦人",
+        "title": "Ad astra",
+        "cids": [
+          "125074"
+        ],
+        "performers": [
+          "演奏：靳海音®交响乐团"
+        ]
+      },
+      {
+        "number": "07",
+        "section": "梦人",
+        "title": "Control's wishes",
+        "cids": [
+          "880337"
+        ],
+        "performers": [
+          "演奏：靳海音®交响乐团"
+        ]
+      },
+      {
+        "number": "08",
+        "section": "梦人",
+        "title": "冬涤 Winter Absolution",
+        "cids": [
+          "461198"
+        ],
+        "performers": [
+          "演唱：夏雪儿",
+          "演奏：靳海音®交响乐团"
+        ]
+      },
+      {
+        "number": "09",
+        "section": "梦人",
+        "title": "魔王 Lord of Fiends",
+        "cids": [
+          "697602"
+        ],
+        "performers": [
+          "演唱：温露",
+          "小提琴：王棠萍"
+        ]
+      },
+      {
+        "number": "10",
+        "section": "行者",
+        "title": "行者 The Pilgrim",
+        "cids": [
+          "953976"
+        ],
+        "performers": [
+          "演唱：章晓晓",
+          "演奏：靳海音®交响乐团"
+        ]
+      },
+      {
+        "number": "11",
+        "section": "行者",
+        "title": "定风波 Where Tidings Sweep",
+        "cids": [
+          "953993"
+        ],
+        "performers": [
+          "演奏：靳海音®交响乐团、THE EITHER、陆婧昳、沙雨然"
+        ]
+      },
+      {
+        "number": "12",
+        "section": "行者",
+        "title": "山水烬尽 Mounts and Rivers to Ash",
+        "cids": [
+          "880350"
+        ],
+        "performers": [
+          "演奏：靳海音®交响乐团、THE EITHER、陆婧昳、沙雨然"
+        ]
+      },
+      {
+        "number": "13",
+        "section": "行者",
+        "title": "将进酒 Invitation to Wine",
+        "cids": [
+          "953918"
+        ],
+        "performers": [
+          "演奏：靳海音®交响乐团、THE EITHER、陆婧昳、沙雨然"
+        ]
+      },
+      {
+        "number": "14",
+        "section": "行者",
+        "title": "Day Train to Lake Silberneherze",
+        "cids": [
+          "514538"
+        ],
+        "performers": [
+          "演奏：孙婧怡、任帷韬、刘畅、张冠亚"
+        ]
+      },
+      {
+        "number": "15",
+        "section": "行者",
+        "title": "泯灭 Vanished",
+        "cids": [
+          "514537"
+        ],
+        "performers": [
+          "演奏：Taiga乐队"
+        ]
+      },
+      {
+        "number": "16",
+        "section": "行者",
+        "title": "猎食 Predation",
+        "cids": [
+          "697619"
+        ],
+        "performers": [
+          "演奏：Taiga乐队"
+        ]
+      },
+      {
+        "number": "17",
+        "section": "行者",
+        "title": "呼魂 Spirit Chant",
+        "cids": [
+          "953974"
+        ],
+        "performers": [
+          "演奏：Taiga乐队"
+        ]
+      },
+      {
+        "number": "18",
+        "section": "行者",
+        "title": "Hunter's Song",
+        "cids": [
+          "125007"
+        ],
+        "performers": [
+          "演唱：周泽宇",
+          "舞蹈：李芯睿、王佳意"
+        ]
+      },
+      {
+        "number": "19",
+        "section": "行者",
+        "title": "海愿 Ocean's Wish",
+        "cids": [
+          "306827"
+        ],
+        "performers": [
+          "演奏：方瑶",
+          "舞蹈：李芯睿、王佳意"
+        ]
+      },
+      {
+        "number": "20",
+        "section": "遗君",
+        "title": "遗君 The Throne",
+        "cids": [
+          "306893"
+        ],
+        "performers": [
+          "演唱：Mary Clare of Forts"
+        ]
+      },
+      {
+        "number": "21",
+        "section": "遗君",
+        "title": "火与灰 Flame and Ash",
+        "cids": [
+          "779412"
+        ],
+        "performers": [
+          "演奏：沙雨然"
+        ]
+      },
+      {
+        "number": "22",
+        "section": "遗君",
+        "title": "Flame Shadow",
+        "cids": [
+          "514562"
+        ],
+        "performers": [
+          "演唱：任吉",
+          "演奏：书桐、初甲林"
+        ]
+      },
+      {
+        "number": "23",
+        "section": "遗君",
+        "title": "狼之主 Signore dei Lupi",
+        "cids": [
+          "514563"
+        ],
+        "performers": [
+          "演唱：张申骋"
+        ]
+      },
+      {
+        "number": "24",
+        "section": "遗君",
+        "title": "大骑士领 The Grand Knight Territory",
+        "cids": [
+          "125091"
+        ],
+        "performers": [
+          "演奏：罗启翔、崔寒高阳"
+        ]
+      },
+      {
+        "number": "25",
+        "section": "遗君",
+        "title": "Radiant",
+        "cids": [
+          "048738"
+        ],
+        "performers": [
+          "演唱：Mary Clare of Forts"
+        ]
+      },
+      {
+        "number": "26",
+        "section": "遗君",
+        "title": "空王冠 Empty Crown",
+        "cids": [
+          "514521"
+        ],
+        "performers": [
+          "演唱：孙维浓"
+        ]
+      },
+      {
+        "number": "27",
+        "section": "FIVE超新星☆全能live时刻!",
+        "title": "FIVE超新星☆全能live时刻! NOVA FIVE ☆ ULTRA LIVE",
+        "cids": [
+          "779475"
+        ],
+        "performers": [
+          "演唱：萧清源"
+        ]
+      },
+      {
+        "number": "28",
+        "section": "FIVE超新星☆全能live时刻!",
+        "title": "殉道之人 The Martyr",
+        "cids": [
+          "125083"
+        ],
+        "performers": [
+          "演奏：罗启翔、崔寒高阳、孙千迤"
+        ]
+      },
+      {
+        "number": "29",
+        "section": "FIVE超新星☆全能live时刻!",
+        "title": "多索雷斯假日 Dossoles Holiday",
+        "cids": [
+          "880359"
+        ],
+        "performers": [
+          "演奏：崔寒高阳、孙千迤"
+        ]
+      },
+      {
+        "number": "30",
+        "section": "FIVE超新星☆全能live时刻!",
+        "title": "Misty Memory",
+        "cids": [],
+        "performers": [
+          "演唱：左乙"
+        ]
+      },
+      {
+        "number": "31",
+        "section": "FIVE超新星☆全能live时刻!",
+        "title": "冲破穹顶 Break Through the Dome",
+        "cids": [
+          "461174"
+        ],
+        "performers": [
+          "演奏：崔寒高阳",
+          "舞蹈：朱榕蓉、盛瑞璇、刘甜甜、骆蒲泱"
+        ]
+      },
+      {
+        "number": null,
+        "section": "FIVE超新星☆全能live时刻!",
+        "title": "Monster",
+        "cids": [],
+        "performers": [
+          "演唱：STARSET"
+        ]
+      },
+      {
+        "number": null,
+        "section": "FIVE超新星☆全能live时刻!",
+        "title": "Telescope",
+        "cids": [],
+        "performers": [
+          "演唱：STARSET"
+        ]
+      },
+      {
+        "number": "ENC",
+        "section": "FIVE超新星☆全能live时刻!",
+        "title": "Infected",
+        "cids": [],
+        "performers": [
+          "演唱：STARSET"
+        ]
+      }
+    ]
+  },
+  {
+    "event": "2025 · 熠曲丰碑",
+    "date": "2025年5月1日 - 5月4日 12:00（日场）/ 19:30（夜场）",
+    "source": "https://prts.wiki/index.php?oldid=431497",
+    "recording": "https://www.bilibili.com/video/BV1dwg5zCEBD",
+    "tentative": false,
+    "songs": [
+      {
+        "number": "01",
+        "section": "移星桂冠",
+        "title": "Muse",
+        "cids": [
+          "779462"
+        ],
+        "performers": [
+          "演唱：阿曼曼",
+          "演奏：靳海音®管弦乐团，陆茵，王思艺，尤玥",
+          "威亚：吉禹梦"
+        ]
+      },
+      {
+        "number": "02",
+        "section": "移星桂冠",
+        "title": "Storyteller + Echoism",
+        "cids": [
+          "779480",
+          "514530"
+        ],
+        "performers": [
+          "演唱：Casey Lee Williams",
+          "演奏：梁至上，王思艺"
+        ]
+      },
+      {
+        "number": "03",
+        "section": "移星桂冠",
+        "title": "Broken Sun (Full ver.)",
+        "cids": [
+          "048796"
+        ],
+        "performers": [
+          "演唱：Casey Lee Williams"
+        ]
+      },
+      {
+        "number": "04",
+        "section": "移星桂冠",
+        "title": "Whistle Stop",
+        "cids": [
+          "232251"
+        ],
+        "performers": [
+          "演唱：李瀚舒",
+          "演奏：田心"
+        ]
+      },
+      {
+        "number": "05",
+        "section": "移星桂冠",
+        "title": "Vows of the Sea",
+        "cids": [
+          "779488"
+        ],
+        "performers": [
+          "演唱：董攀",
+          "演奏：张佳婧"
+        ]
+      },
+      {
+        "number": "06",
+        "section": "移星桂冠",
+        "title": "愚人曲 Song of Fools",
+        "cids": [
+          "953915"
+        ],
+        "performers": [
+          "演奏：靳海音®管弦乐团"
+        ]
+      },
+      {
+        "number": "07",
+        "section": "冰纹玉釉",
+        "title": "赴大荒 + 锦绣山河 Magnificent Landscape + Into the Wilds",
+        "cids": [
+          "514533",
+          "125062"
+        ],
+        "performers": [
+          "演奏：靳海音®管弦乐团"
+        ]
+      },
+      {
+        "number": "08",
+        "section": "冰纹玉釉",
+        "title": "镜花水月 Moonlit Mirage",
+        "cids": [
+          "048770"
+        ],
+        "performers": [
+          "演唱：潘颖",
+          "演奏：THE EITHER"
+        ]
+      },
+      {
+        "number": "09",
+        "section": "冰纹玉釉",
+        "title": "浸春芜 Here in Vernal Terrene",
+        "cids": [
+          "048799"
+        ],
+        "performers": [
+          "演唱：解伟苓"
+        ]
+      },
+      {
+        "number": "10",
+        "section": "雾色秘访",
+        "title": "雾色秘访 The Wild Era",
+        "cids": [
+          "125049"
+        ],
+        "performers": [
+          "演唱：莫海婧"
+        ]
+      },
+      {
+        "number": "11",
+        "section": "雾色秘访",
+        "title": "Operation Pyrite",
+        "cids": [
+          "048747"
+        ],
+        "performers": [
+          "演唱：Life Awaits乐队"
+        ]
+      },
+      {
+        "number": "12",
+        "section": "雾色秘访",
+        "title": "ALL!!!",
+        "cids": [
+          "306807"
+        ],
+        "performers": [
+          "演奏：陈彦羲，黄野，薛岳，于东海，邹子昊"
+        ]
+      },
+      {
+        "number": "13",
+        "section": "雾色秘访",
+        "title": "Unmask + Ambiguous Morality",
+        "cids": [
+          "232242",
+          "779472"
+        ],
+        "performers": [
+          "演唱：张沁丹",
+          "演奏：靳海音®管弦乐团，眭逸凡，田心，许陈杰，陈彦羲，黄野，薛岳，于东海，邹子昊"
+        ]
+      },
+      {
+        "number": "14",
+        "section": "时序花圃",
+        "title": "时序花圃 Blooms of Time",
+        "cids": [
+          "953954"
+        ],
+        "performers": [
+          "演唱：阿曼曼",
+          "演奏：靳海音®管弦乐团，梁至上"
+        ]
+      },
+      {
+        "number": "15",
+        "section": "时序花圃",
+        "title": "Effervescence",
+        "cids": [
+          "306815"
+        ],
+        "performers": [
+          "演奏：许陈杰，KEYBOARD-Z"
+        ]
+      },
+      {
+        "number": "16",
+        "section": "时序花圃",
+        "title": "Snow Parade",
+        "cids": [
+          "779485"
+        ],
+        "performers": [
+          "演唱：阿曼曼",
+          "演奏：眭逸凡，田心，许陈杰，KEYBOARD-Z"
+        ]
+      },
+      {
+        "number": "17",
+        "section": "时序花圃",
+        "title": "城市觉醒 Awakening City",
+        "cids": [
+          "232243"
+        ],
+        "performers": [
+          "演奏：眭逸凡，田心，许陈杰，KEYBOARD-Z"
+        ]
+      },
+      {
+        "number": "18",
+        "section": "时序花圃",
+        "title": "Mystic Light Quest",
+        "cids": [
+          "880310"
+        ],
+        "performers": [
+          "演唱：Machico"
+        ]
+      },
+      {
+        "number": "19",
+        "section": "时序花圃",
+        "title": "Everything's Alright",
+        "cids": [
+          "461190"
+        ],
+        "performers": [
+          "演唱：Kaori Sawada",
+          "演奏：DJ OKAWARI，眭逸凡，田心，许陈杰，KEYBOARD-Z"
+        ]
+      },
+      {
+        "number": "20",
+        "section": "熠曲丰碑",
+        "title": "熠曲丰碑 Echoes of the Legends",
+        "cids": [
+          "880307"
+        ],
+        "performers": [
+          "演唱：赖煜哲AJ LAI，莫海婧"
+        ]
+      },
+      {
+        "number": "21",
+        "section": "熠曲丰碑",
+        "title": "春弦 Spring's Pulse",
+        "cids": [
+          "232200"
+        ],
+        "performers": [
+          "演奏：梁至上，尤玥"
+        ]
+      },
+      {
+        "number": "22",
+        "section": "熠曲丰碑",
+        "title": "Untitled world",
+        "cids": [],
+        "performers": [
+          "演唱：ReoNa",
+          "演奏：眭逸凡，田心，许陈杰，KEYBOARD-Z"
+        ]
+      },
+      {
+        "number": "ENC",
+        "section": "熠曲丰碑",
+        "title": "Speed of Light",
+        "cids": [
+          "880374"
+        ],
+        "performers": [
+          "演唱：Kaori Sawada",
+          "演奏：DJ OKAWARI，眭逸凡，田心，许陈杰，KEYBOARD-Z"
+        ]
+      }
+    ]
+  },
+  {
+    "event": "2026 · 昔时我见",
+    "date": "2026年5月1日 - 5月4日 12:00（日场）/ 19:30（夜场）",
+    "source": "https://prts.wiki/index.php?oldid=431498",
+    "recording": "https://www.bilibili.com/video/BV12pNo6HEFa",
+    "tentative": false,
+    "songs": [
+      {
+        "number": "01",
+        "section": "布道人",
+        "title": "布道人 The Congregation",
+        "cids": [
+          "048759"
+        ],
+        "performers": [
+          "演唱：石亦飞"
+        ]
+      },
+      {
+        "number": "02",
+        "section": "布道人",
+        "title": "Somniomancer [null set]",
+        "cids": [
+          "880309"
+        ],
+        "performers": [
+          "演唱：Crywolf",
+          "演奏：熠律交响乐团，杨智雅"
+        ]
+      },
+      {
+        "number": "03",
+        "section": "布道人",
+        "title": "Resolutely Burns the Fire of Lives + 舍盘持难题纳婆罗为谛 Srávantī́ Tnadi na Brárvīti",
+        "cids": [
+          "461131",
+          "125051"
+        ],
+        "performers": [
+          "演奏：熠律交响乐团，陆婧昳，杨智雅"
+        ]
+      },
+      {
+        "number": "04",
+        "section": "布道人",
+        "title": "……已至。 ...Has Come.",
+        "cids": [
+          "880312"
+        ],
+        "performers": [
+          "演唱：孙路悦",
+          "演奏：蔡心玥"
+        ]
+      },
+      {
+        "number": "05",
+        "section": "布道人",
+        "title": "Final Embrace",
+        "cids": [
+          "125053"
+        ],
+        "performers": [
+          "演唱：阿曼曼",
+          "演奏：熠律交响乐团"
+        ]
+      },
+      {
+        "number": "06",
+        "section": "布道人",
+        "title": "守灵夜尽 Night Vigil's End",
+        "cids": [
+          "779479"
+        ],
+        "performers": [
+          "演唱：阿曼曼",
+          "演奏：熠律交响乐团"
+        ]
+      },
+      {
+        "number": "07",
+        "section": "戏中身",
+        "title": "戏中身 The Scripted",
+        "cids": [
+          "779444"
+        ],
+        "performers": [
+          "演唱：普阿山",
+          "演奏：杨智雅"
+        ]
+      },
+      {
+        "number": "08",
+        "section": "戏中身",
+        "title": "枯枰竞 The Withered Game (Vocal Ver.)",
+        "cids": [
+          "953962"
+        ],
+        "performers": [
+          "演唱：Return to Sender乐队"
+        ]
+      },
+      {
+        "number": "09",
+        "section": "戏中身",
+        "title": "相见欢 Such is the Joy of Our Reunion",
+        "cids": [
+          "461133"
+        ],
+        "performers": [
+          "演奏：黄伊珣，李响，王阳"
+        ]
+      },
+      {
+        "number": "10",
+        "section": "戏中身",
+        "title": "No Bet, No Life",
+        "cids": [
+          "697691"
+        ]
+      },
+      {
+        "number": "11",
+        "section": "戏中身",
+        "title": "Theoretical Simulation",
+        "cids": [
+          "232220"
+        ]
+      },
+      {
+        "number": "12",
+        "section": "戏中身",
+        "title": "The After + 第■幕 Act ■",
+        "cids": [
+          "514517",
+          "125004"
+        ],
+        "performers": [
+          "演唱：Chris Mann",
+          "演奏：熠律交响乐团"
+        ]
+      },
+      {
+        "number": "13",
+        "section": "渡星客",
+        "title": "ASTRIVAGANT",
+        "cids": [
+          "306867"
+        ],
+        "performers": [
+          "演唱：Crywolf",
+          "演奏：熠律交响乐团"
+        ]
+      },
+      {
+        "number": "14",
+        "section": "渡星客",
+        "title": "雪山降临1101 + 雪境歧路 Retracing Our Steps 1101 + Snowy Crossroads",
+        "cids": [
+          "048767",
+          "697686"
+        ],
+        "performers": [
+          "演唱：孙路悦",
+          "演奏：熠律交响乐团"
+        ]
+      },
+      {
+        "number": "15",
+        "section": "渡星客",
+        "title": "The Walk",
+        "cids": [
+          "306875"
+        ],
+        "performers": [
+          "演唱：董攀",
+          "演奏：熠律交响乐团"
+        ]
+      },
+      {
+        "number": "16",
+        "section": "渡星客",
+        "title": "群星见我 When the Stars Gaze Upon Me",
+        "cids": [
+          "125073"
+        ]
+      },
+      {
+        "number": "17",
+        "section": "渡星客",
+        "title": "I Will Touch the Sky",
+        "cids": [
+          "306804"
+        ],
+        "performers": [
+          "演唱：Edine",
+          "演奏：Keyboard-Z，肖恩，许陈杰，一博，周喆"
+        ]
+      },
+      {
+        "number": "18",
+        "section": "渡星客",
+        "title": "Battleplan Extinguished Sins",
+        "cids": [
+          "232249"
+        ],
+        "performers": [
+          "演唱：莫海婧",
+          "演奏：Keyboard-Z，肖恩，许陈杰，一博，周喆"
+        ]
+      },
+      {
+        "number": "19",
+        "section": "渡星客",
+        "title": "Operation Blade",
+        "cids": [
+          "880378"
+        ],
+        "performers": [
+          "演唱：李瀚舒",
+          "演奏：Keyboard-Z，肖恩，许陈杰，一博，周喆"
+        ]
+      },
+      {
+        "number": "20",
+        "section": "失语者",
+        "title": "HUA YU",
+        "cids": [
+          "953938"
+        ],
+        "performers": [
+          "演唱：Cassie Wei from Mili"
+        ]
+      },
+      {
+        "number": "21",
+        "section": "失语者",
+        "title": "Settle Into Ash",
+        "cids": [
+          "953980"
+        ],
+        "performers": [
+          "演唱：张申骋，JerryZ",
+          "演奏：Keyboard-Z，肖恩，一博，周喆"
+        ]
+      },
+      {
+        "number": "22",
+        "section": "失语者",
+        "title": "Arsonist",
+        "cids": [
+          "880323"
+        ],
+        "performers": [
+          "演唱：莫海婧，JerryZ"
+        ]
+      },
+      {
+        "number": "23",
+        "section": "失语者",
+        "title": "Sealed + (Believed Believes) Believing",
+        "cids": [
+          "880303",
+          "048792"
+        ],
+        "performers": [
+          "演唱：陈车厘子",
+          "演奏：Keyboard-Z，肖恩，许陈杰，周喆"
+        ]
+      },
+      {
+        "number": "24",
+        "section": "失语者",
+        "title": "离解复合 + 乱序 + 永恒呼吸 Dissociative Recombination + Out of Order + Eternal Breath",
+        "cids": [
+          "048788",
+          "880311",
+          "306894"
+        ],
+        "performers": [
+          "演奏：Keyboard-Z，肖恩，许陈杰，一博，周喆"
+        ]
+      },
+      {
+        "number": "25",
+        "section": "失语者",
+        "title": "Grown-up's Paradise",
+        "cids": [],
+        "performers": [
+          "演唱：Cassie Wei from Mili"
+        ]
+      },
+      {
+        "number": "ENC",
+        "section": "失语者",
+        "title": "Tower Fierce",
+        "cids": [
+          "779424"
+        ],
+        "performers": [
+          "演唱：阿曼曼",
+          "演奏：熠律交响乐团，黄伊珣"
+        ]
+      }
+    ]
+  }
+]
