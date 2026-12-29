@@ -8,6 +8,7 @@
 <link rel="icon" href="/icon.svg">
 <link rel="stylesheet" href="/font.css">
 <link rel="stylesheet" href="/ui.css">
+<link rel="stylesheet" href="/setup.css">
 <script src="/deck.js" defer></script>
 <script src="/client.js" defer></script>
 </head>
@@ -17,11 +18,11 @@
   <nav aria-label="游戏菜单">
     <button data-action="history" title="本机战绩" aria-label="本机战绩"><i data-icon="history"></i><span>战绩</span></button>
     <button data-action="rules" title="玩法说明" aria-label="玩法说明"><i data-icon="help"></i><span>玩法说明</span></button>
-    <button data-action="settings" title="游戏设置" aria-label="游戏设置"><i data-icon="settings"></i></button>
+    <button id="toSetup" data-action="settings" title="返回设置" aria-label="返回设置" hidden><i data-icon="settings"></i><span>返回设置</span></button>
   </nav>
 </div></header>
 <main>
-  <div id="progress">
+  <div id="progress" hidden>
     <div id="counter"></div><div id="steps" aria-hidden="true"></div>
     <div id="score" aria-live="polite"><i data-icon="trophy"></i><span>本局得分</span><strong>0</strong></div>
   </div>
@@ -43,10 +44,74 @@
           <div class="slider"><input aria-label="播放音量" id="volume" type="range" min="0" max="1" step=".01" value=".55"></div>
         </div>
       </div>
+      <div id="deckSummary" hidden>
+        <div><span id="bankName"></span><strong id="drawCount"></strong></div>
+        <div id="clipSummary"></div>
+      </div>
       <audio id="audio" preload="metadata" playsinline></audio>
     </section>
-    <section id="quiz" aria-label="答题区" aria-live="polite"></section>
+    <section id="setup" aria-labelledby="setupTitle" hidden>
+      <div class="label"><h1 id="setupTitle" tabindex="-1">准备开局</h1>
+        <button class="quiet" id="resetSetup"><i data-icon="reload"></i>恢复默认</button>
+      </div>
+      <fieldset aria-describedby="modeHelp">
+        <legend>游戏模式</legend>
+        <div id="modes">
+          <label><input type="radio" name="mode" value="title"><span>猜歌名</span></label>
+          <label><input type="radio" name="mode" value="mixed"><span>猜信息</span></label>
+          <label><input type="radio" name="mode" value="fill"><span>填充信息</span></label>
+        </div>
+        <p id="modeHelp" aria-live="polite"></p>
+      </fieldset>
+      <div>
+        <div class="lineLabel"><label for="preset">题库</label><span id="bankCount" role="status"></span></div>
+        <div class="bankLine"><select id="preset"></select><button id="editBank" class="secondary"><i data-icon="filter"></i>筛选与导出</button></div>
+      </div>
+      <div>
+        <div id="settingsGrid">
+          <label>每局题数<select id="length"></select></label>
+          <label>片段长度<select id="seconds"></select></label>
+          <label>作答时长<select id="limit"></select></label>
+        </div>
+        <label class="toggle"><input type="checkbox" id="fromStart">从歌曲开头播放</label>
+      </div>
+      <div>
+        <p id="capacityHelp" role="status" hidden></p>
+        <button id="startGame" class="primary"><i data-icon="play"></i>开始游戏</button>
+      </div>
+    </section>
+    <section id="quiz" hidden aria-label="答题区" aria-live="polite"></section>
   </div>
+  <section id="bankEditor" aria-labelledby="bankTitle" hidden>
+    <div class="label bankHead">
+      <button class="quiet" id="cancelBank"><i data-icon="back"></i>返回</button>
+      <h1 id="bankTitle" tabindex="-1">编辑题库</h1>
+      <button class="primary" id="applyBank">应用题库</button>
+    </div>
+    <div class="bankTools">
+      <span id="draftName"></span>
+      <input id="packFile" type="file" accept=".json,application/json" hidden>
+      <button id="importBank" class="secondary"><i data-icon="upload"></i>导入 JSON</button>
+      <button id="exportPack" class="secondary"><i data-icon="download"></i>导出 JSON</button>
+      <button id="exportList" class="secondary"><i data-icon="download"></i>导出 CSV</button>
+    </div>
+    <p id="fileInfo" role="status" hidden></p>
+    <div class="bankBody">
+      <div class="filters">
+        <div class="label"><h2>筛选条件</h2><button id="resetBank" class="quiet"><i data-icon="reload"></i>重置题库</button></div>
+        <label>预设题库<select id="basePreset"></select></label>
+        <label>搜索曲目<input type="search" id="bankQuery" placeholder="歌名、角色、关卡、CID…" maxlength="100"></label>
+        <div><div class="lineLabel">分类<span>多选时匹配任一项</span></div><div id="catFilters"></div></div>
+        <details id="moreFilters"><summary>更多条件</summary><div id="facetFilters"></div></details>
+        <button id="clearFilters" class="quiet">清除筛选条件</button>
+      </div>
+      <div id="preview">
+        <div class="label"><h2 id="matchCount" role="status"></h2><button class="quiet" id="selectAll">全选匹配项</button></div>
+        <div id="songList"></div>
+        <div class="pager"><button class="secondary" id="prevPage">上一页</button><span id="pageNumber"></span><button class="secondary" id="nextPage">下一页</button></div>
+      </div>
+    </div>
+  </section>
   <div id="summary" hidden></div>
   <div id="loading" role="status">正在准备题目…</div>
   <div class="under" hidden id="hints"><span><kbd>空格</kbd> 播放 / 暂停</span><span id="shortcut"><kbd>A–D</kbd> 选歌名</span><span id="pointHint">每答对一项得 10 分</span></div>

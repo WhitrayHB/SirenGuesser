@@ -12,7 +12,8 @@ const tracks = JSON.parse(load("data/tracks.json"))
 assert.equal(Object.keys(db.songs).length,tracks.length)
 assert.ok(page.includes('src="./config.js"') && !page.includes('href="/'))
 assert.ok(!page.includes("127.0.0.1") && !page.includes(".hycdn.cn/"))
-assert.ok(!page.includes("/api/play") && !page.includes("/listen/") && !page.includes('type="file"'))
+assert.ok(!page.includes("/api/play") && !page.includes("/listen/") && !page.includes('accept="audio'))
+assert.ok(page.includes('type="file" accept=".json,application/json"'))
 assert.ok(endpoint.startsWith("https://"))
 const target = new URL(endpoint)
 assert.ok(!target.username && !target.password && !target.search && !target.hash)
@@ -101,4 +102,80 @@ for(const engine of [quiz,fallback]) {
     assert.equal(g.history.length,20)
   }
 }
-console.log("All question scores, negative and multi-select scores, timer, resume and 4 games passed.",quiz.counts(),fallback.counts())
+const lib=quiz.library
+const all=lib.filter("title")
+const mixed=lib.filter("mixed")
+assert.deepEqual(lib.filter("fill"),mixed)
+for(const [preset] of lib.presets){
+  const list=lib.filter("title",{preset})
+  assert.ok(list.length>0,preset)
+  const shared=lib.unpack(lib.pack("title",list))
+  assert.deepEqual(lib.filter(shared.mode,shared.spec),list)
+}
+const endo="048713"
+assert.deepEqual(lib.filter("fill",{preset:"cross",query:"ENDo SPore",categories:["角色 EP"],cast:"水月",ending:"四结局"}),[endo])
+assert.deepEqual(lib.filter("mixed",{include:[endo],exclude:[endo]}),[])
+assert.equal(lib.filter("mixed",{cast:"水月",query:"no such title 000000"}).length,0)
+assert.ok(lib.filter("mixed",{categories:["活动曲","角色 EP"]}).length>=lib.filter("mixed",{preset:"event"}).length)
+assert.ok(lib.options[db.title].length>=new Set(tracks.map(t=>t.name)).size)
+for (const text of ["false","bad json","[]",lib.pack("mixed",[]),lib.pack("title",["javascript:alert(1)"]),
+  lib.pack("bad",[endo]),lib.pack(["fill"],[endo]),lib.pack("title",["000000"])])assert.throws(()=>lib.unpack(text))
+const shared=lib.unpack(lib.pack("fill",[endo,"000000"]))
+assert.equal(shared.skipped,1)
+assert.deepEqual(shared.spec.include,[endo])
+const csv=lib.csv([endo])
+assert.ok(csv.startsWith("\uFEFF")&&csv.includes('"Endospore"')&&csv.includes('"048713"'))
+const song=db.songs[endo],oldName=song.name
+song.name='=1+"test"'
+assert.ok(lib.csv([endo]).includes("\"'=1+\"\"test\"\"\""))
+song.name=oldName
+
+function one(id,mode,options={}){
+  const g=quiz.request("new",{...config,mode,bank:{include:[id]},...options})
+  assert.equal(g.length,1)
+  assert.ok(!g.canReplace)
+  return quiz.request("start",g)
+}
+s=one(endo,"title")
+assert.equal(quiz.request("submit",{...s,answers:{[db.title]:s.names.find(n=>n!==song.name)}}).total,0)
+s=one(endo,"fill")
+assert.equal(quiz.request("submit",{...s,answers:{[db.title]:"Boiling Blood",[db.category]:["活动曲"]}}).total,0)
+s=one(endo,"fill")
+assert.equal(quiz.request("submit",{...s,answers:{[db.title]:"Endospore",[db.category]:["角色 EP","集成战略","活动曲"],"MV 角色或组合":"水月"}}).total,35)
+for(const id of mixed){
+  const item=db.songs[id],g=one(id,"fill")
+  assert.deepEqual(g.names,[])
+  assert.deepEqual(Object.keys(g.groups),db.categories)
+  const answers={[db.title]:item.name,[db.category]:item.fields[db.category]}
+  for (const [field,values] of Object.entries(item.fields)){
+    if(field===db.category)continue
+    assert.ok(values.every(v=>lib.options[field].includes(v)),id+" "+field)
+    assert.ok(g.groups[db.groups[field]].some(f=>f.id===field))
+    answers[field]=values[0]
+  }
+  const result=quiz.request("submit",{...g,answers}).result
+  assert.equal(result.score,result.possible,id+" fill")
+  assert.equal(result.score,Object.values(questions[id]).reduce((n,f)=>n+f.points,0))
+}
+const pair=all.find(id=>db.songs[id].root!==id)
+assert.equal(lib.capacity([pair,db.songs[pair].root]),1)
+assert.throws(()=>quiz.request("new",{...config,bank:{include:[]}}))
+assert.throws(()=>quiz.request("new",{...config,limit:-1}))
+const small=quiz.request("new",{...config,bank:{include:[endo,"306858"]}})
+assert.equal(small.length,2)
+const replaced=quiz.request("replace",small)
+assert.equal(replaced.length,1)
+assert.equal(quiz.request("replace",replaced).round,replaced.round)
+
+Date.now=()=>now
+s=one(endo,"fill",{limit:10,seconds:3,fromStart:true})
+assert.equal(s.offset,0)
+assert.equal(s.remaining,10)
+now+=10001
+assert.ok(quiz.request("submit",{...s,answers:{}}).result.timedOut)
+s=one(endo,"title",{limit:0,seconds:60})
+now+=3600000
+assert.equal(quiz.request("resume",s).remaining,null)
+assert.equal(quiz.request("submit",{...s,answers:{}}).result.timedOut,false)
+Date.now=original
+console.log("All modes, scores, filters, sharing, timing and resume passed.",quiz.counts(),fallback.counts())

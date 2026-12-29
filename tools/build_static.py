@@ -82,10 +82,17 @@ def catalog(streams):
                 check_url(url)
                 if url not in urls:
                     urls.append(url)
+        source = track.get("source")
+        if source and not source.startswith("https://prts.wiki/"):
+            raise ValueError(f"Unexpected credit source for {cid}")
         song = dict(name=track["name"], album=track["album"], root=track["instrumental_of"] or cid,
-                    instrumental=track["instrumental"], media=urls, wiki=rows[0]["source"] if rows else None)
+                    instrumental=track["instrumental"], media=urls, wiki=rows[0]["source"] if rows else source,
+                    artists=track["artists"], release=track["category"], cast=track["mv_cast"],
+                    credits=track.get("credits", []), date=track.get("date"), tags=track.get("tags", []),
+                    events=list(dict.fromkeys(track["release_contexts"] + track["ep_events"])),
+                    stages=sorted({stage for row in rows for stage in row["stages"]}))
         if cid in BANKS["mixed"]:
-            # Keep just the visible, valid choices. Typed-answer aliases are not offered in this UI.
+            # Keep the canonical answer set for both choice and search modes.
             song["fields"] = {LABELS[k]: display_answers(k, spec["accept"])
                               for k, spec in BANKS["mixed"][cid].items() if k != "歌名"}
         songs[cid] = song
@@ -105,11 +112,11 @@ def render(data):
         return "data:" + kind + ";base64," + base64.b64encode(source(name).encode("utf-8")).decode()
 
     page = source("index.html").replace('"/icon.svg"', '"' + embed("icon.svg", "image/svg+xml") + '"')
-    for name in ["font.css", "ui.css"]:
+    for name in ["font.css", "ui.css", "setup.css"]:
         page = page.replace(f'<link rel="stylesheet" href="/{name}">', "<style>" + source(name) + "</style>")
     scripts = ['<script src="./config.js"></script>',
                '<script type="application/json" id="catalog">' + pack(data) + '</script>']
-    for name in ["deck.js", "static-engine.js", "client.js"]:
+    for name in ["deck.js", "library.js", "static-engine.js", "setup.js", "client.js"]:
         page = page.replace(f'<script src="/{name}" defer></script>', "")
         body = source(name).replace('href="/OFL.txt" target="_blank"',
                                     'href="' + embed("OFL.txt", "text/plain") + '" download="OFL.txt"')

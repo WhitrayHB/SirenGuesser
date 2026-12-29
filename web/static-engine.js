@@ -5,7 +5,8 @@ function createStaticQuiz(db, storage, endpoint="") {
   if (endpoint && new URL(endpoint).protocol!=="https:") throw Error("请使用 HTTPS 解析接口")
   const {songs, title, category, categories, groups, fixed, pools, points, extra, penalty} = db
   const ids = Object.keys(songs)
-  const key = "sg.static.v2." + (endpoint ? "msr" : "prts")
+  const library = (typeof module==="undefined" ? createLibrary : require("./library.js"))(db,endpoint)
+  const key = "sg.static.v3." + (endpoint ? "msr" : "prts")
   const normalize = str => str.normalize("NFKC").replace(/\s+/g,"").toLowerCase()
   const pick = list => list[Math.floor(Math.random()*list.length)]
   function shuffle(list) {
@@ -24,10 +25,11 @@ function createStaticQuiz(db, storage, endpoint="") {
   }
 
   let game
-  const playable = mode => ids.filter(id =>
-    (endpoint || songs[id].media.length) && (mode==="title" || songs[id].fields))
   function counts() {
-    return {mixed:playable("mixed").length, title:playable("title").length}
+    return {mixed:library.filter("mixed").length, title:library.filter("title").length}
+  }
+  function available() {
+    return library.capacity(game.deck.filter(id=>!game.used.includes(songs[id].root)))
   }
   function media() {
     if (!game || game.stage==="end") return []
@@ -67,38 +69,52 @@ function createStaticQuiz(db, storage, endpoint="") {
           .map(([label,values]) => ({id:label, options:choices(label,values,source)}))
       }
     }
-    Object.assign(game,{cid, round:token(), stage:"guess", started:null, offset:.08+.82*Math.random(),
-                        names:choices(title,[song.name],cid), groups:details})
+    // In search mode, even optional prompts are identical across all tracks.
+    if (game.mode==="fill") {
+      for (const c of categories) {
+        details[c]=Object.keys(groups).filter(k=>groups[k]===c).map(id=>({id}))
+      }
+    }
+    Object.assign(game,{cid, round:token(), stage:"guess", started:null, offset:game.fromStart ? 0 : .08+.82*Math.random(),
+                        names:game.mode==="fill" ? [] : choices(title,[song.name],cid), groups:details})
   }
-  function begin({mode,length,seconds}) {
-    if (!["mixed","title"].includes(mode) || ![5,10,20].includes(length) || ![10,15,30].includes(seconds)) {
+  function begin({mode,length,seconds,limit=60,bank={},fromStart=false}) {
+    if (typeof mode!=="string" || !Object.hasOwn(library.modes,mode) ||
+        !Number.isInteger(length) || length<1 || length>100 ||
+        !Number.isInteger(seconds) || seconds<1 || seconds>60 ||
+        !Number.isInteger(limit) || (limit!==0 && (limit<5 || limit>600))) {
       throw Error("无效的游戏设置")
     }
-
-    game={game:token(), mode, length, seconds, deck:shuffle(playable(mode)), used:[], history:[]}
+    const deck=shuffle(library.filter(mode,bank))
+    if (!deck.length) throw Error("请先选择有可用曲目的题库")
+    game={game:token(),mode,length:Math.min(length,library.capacity(deck)),seconds,limit,fromStart,
+          deck,used:[],history:[]}
     nextRound()
   }
   function remaining() {
-    return game.started===null ? 60 : Math.max(0,60-(Date.now()-game.started)/1000)
+    if (!game.limit) return null
+    return game.started===null ? game.limit : Math.max(0,game.limit-(Date.now()-game.started)/1000)
   }
   function grade(answers) {
+    const cost=game.mode==="mixed" ? penalty : 0
     const song=songs[game.cid]
     const selected = [...new Set(answers[category]||[])].filter(c=>categories.includes(c))
-    const fields = {[title]:[song.name], ...(game.mode==="mixed" ? song.fields : {})}
+    const fields = {[title]:[song.name], ...(game.mode==="title" ? {} : song.fields)}
     const details = Object.entries(fields).map(([label,correct]) => {
       if (label===category) {
         const hits=selected.filter(c=>correct.includes(c)).length
         const gain=hits ? points+(hits-1)*extra : 0
         return {label, correct, value:selected, possible:points+(correct.length-1)*extra,
-                points:gain-penalty*(selected.length-hits)}
+                points:gain-cost*(selected.length-hits)}
       }
       const group=groups[label]
-      const options=label===title ? game.names :
-        (selected.includes(group) && game.groups[group].find(f=>f.id===label)?.options)
-      const value=options && options.includes(answers[label]) ? answers[label] : null
-      return {label, correct, value, possible:points, points:value ? (correct.includes(value)?points:-penalty) : 0}
+      const options=game.mode==="fill" ? library.options[label] : label===title ? game.names :
+        game.groups[group].find(f=>f.id===label)?.options
+      const active=label===title || selected.includes(group)
+      const value=active && options && options.includes(answers[label]) ? answers[label] : null
+      return {label, correct, value, possible:points, points:value ? (correct.includes(value)?points:-cost) : 0}
     })
-    game.history.push({name:song.name, album:song.album, wiki:song.wiki, timedOut:remaining()<.35,
+    game.history.push({name:song.name, album:song.album, wiki:song.wiki, timedOut:!!game.limit && remaining()===0,
       url:"https://monster-siren.hypergryph.com/music/"+game.cid, details,
       score:details.reduce((n,d)=>n+d.points,0), possible:details.reduce((n,d)=>n+d.possible,0)})
     game.stage="result"
@@ -107,37 +123,40 @@ function createStaticQuiz(db, storage, endpoint="") {
     const {game:id, round, stage, mode, length, seconds, offset, history, started, names, groups} = game
     const scores=history.map(r=>r.score)
     const state = {game:id,round,stage,mode,length,seconds,offset,scores,
-      total:scores.reduce((n,v)=>n+v,0), number:history.length+Number(stage==="guess")}
-    if (stage==="guess") Object.assign(state,{names,groups,remaining:remaining(),started:started!==null})
+      total:scores.reduce((n,v)=>n+v,0), limit:game.limit,number:history.length+Number(stage==="guess")}
+    if (stage==="guess") Object.assign(state,{names,groups,remaining:remaining(),started:started!==null,canReplace:started===null && available()>0})
     if (stage==="result") state.result=history.at(-1)
     if (stage==="end") state.history=history
     return state
   }
-  function request(action, data, settings) {
+  function request(action, data) {
     if (action==="new") begin(data)
     else if (action==="resume") {
       let saved
       try { saved = JSON.parse(storage?.getItem(key)) } catch {}
       // Never restore a removed song after a catalogue refresh.
-      if (saved && saved.game===data.game && songs[saved.cid] && (endpoint || songs[saved.cid].media.length) &&
-          (saved.mode==="title" || songs[saved.cid].fields)) {
-        game=saved
-        game.deck=game.deck.filter(id=>songs[id] && (endpoint || songs[id].media.length) && (game.mode==="title" || songs[id].fields))
-      } else begin(settings)
+      if (!saved || saved.game!==data.game || !library.eligible(saved.cid,saved.mode)) return null
+      game=saved
+      game.limit??=60
+      game.deck=game.deck.filter(id=>library.eligible(id,game.mode))
+      game.length=Math.min(game.length,game.history.length+Number(game.stage==="guess")+available())
     } else if (game && data.game===game.game && data.round===game.round && data.stage===game.stage) {
       if (game.stage==="result" && action==="next") {
         if (game.history.length===game.length) game.stage="end"
         else nextRound()
       } else if (game.stage==="guess") {
         if (action==="start" && game.started===null) game.started=Date.now()
-        if (action==="replace" && game.started===null) nextRound()
+        if (action==="replace" && game.started===null && available()) {
+          game.length=Math.min(game.length,game.history.length+available())
+          nextRound()
+        }
         if (action==="submit" && game.started!==null) grade(data.answers)
       }
     }
     try { storage?.setItem(key,JSON.stringify(game)) } catch {}
     return view()
   }
-  return {request,counts,media,endpoint}
+  return {request,counts,media,endpoint,library}
 }
 
 if (typeof document!=="undefined") {

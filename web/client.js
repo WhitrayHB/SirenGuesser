@@ -1,6 +1,15 @@
 "use strict";
 const $ = id => document.getElementById(id)
 const paths = {
+  back:'<path d="M20 12H4m7-7-7 7 7 7"/>',
+  filter:'<path d="M3 5h18M6 12h12M9 19h6"/>',
+  upload:'<path d="M4 15v5h16v-5M12 15V3M7 8l5-5 5 5"/>',
+  download:'<path d="M4 15v5h16v-5M12 3v12m-5-5 5 5 5-5"/>',
+  search:'<circle cx="10" cy="10" r="6.8"/><path d="m15 15 6 6"/>',
+  film:'<rect x="3" y="5" width="18" height="15" rx="2"/><path d="m3 10 18 0M7 5l3 5m3-5 3 5"/>',
+  stage:'<path d="M3 20h18M5 17l4-9h6l4 9M9 4h6M12 12v4"/>',
+  album:'<circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="2"/><path d="M6 12a6 6 0 0 1 6-6"/>',
+  note:'<path d="M9 17V5l11-2v12M9 9l11-2"/><ellipse cx="6" cy="17" rx="3" ry="2.5"/><ellipse cx="17" cy="15" rx="3" ry="2.5"/>',
   play:'<path fill="currentColor" stroke="none" d="M6 4.7Q6 2.6 8 3.7L20 11Q21.6 12 20 13L8 20.3Q6 21.4 6 19.3Z"/>',
   pause:'<path stroke-width="5" d="M8 5v14m8-14v14"/>',
   volume:'<path d="M3 9h4l5-4v14l-5-4H3zM16 9q2.5 3 0 6m3-9q5 6 0 12"/>',
@@ -29,7 +38,8 @@ const read = (k,def=null,storage='localStorage') => {try{return JSON.parse(windo
 const signed = n => n>0?'+'+n:String(n)
 const clock = n => Math.floor(n/60)+':'+String(Math.floor(n%60)).padStart(2,'0')
 const audio=$('audio'), dialog=$('dialog'), quiz=$('quiz')
-let state, settings=read('settings',{mode:'mixed',length:10,seconds:15}), counts={mixed:437,title:946}
+const library=staticQuiz.library
+let state,settings={...defaultSettings(),...read('settings',{})}
 let answers={}, busy=false, deadline=0, toastId, locked=false
 const historyList=()=>read('history',[])
 function notice(text) {
@@ -39,7 +49,7 @@ function notice(text) {
   toastId=setTimeout(()=>$('toast').hidden=true,2900)
 }
 function advance(action,extra={}) {
-  return staticQuiz.request(action,{game:state?.game,round:state?.round,stage:state?.stage,...extra},settings)
+  return staticQuiz.request(action,{game:state?.game,round:state?.round,stage:state?.stage,...extra})
 }
 function saveDraft() {
   store('draft',{round:state.round,answers,deadline},'sessionStorage')
@@ -49,48 +59,51 @@ function change(action,extra={}) {
   busy=true
   try{
     const next=advance(action,extra)
+    if(!next){busy=false;showSetup();return}
     const fresh = next.round!==state?.round
     state=next
-    store('game',state.game,'sessionStorage')
+    store('activeV3',state.stage==='end'?null:state.game,'sessionStorage')
     if(fresh){
       const saved=read('draft',{},'sessionStorage')
       const resume=saved.round===state.round
       answers=resume?saved.answers:{}
       deadline=resume?saved.deadline:0
-      if(state.started)deadline=Math.min(deadline||Infinity,Date.now()+state.remaining*1000)
+      if(state.started)deadline=!state.limit?-1:Math.min(deadline||Infinity,Date.now()+state.remaining*1000)
       locked=false
     }
     if(state.stage!=='guess'){deadline=0;locked=false;pause()}
     render()
     if(fresh&&state.stage!=='end')setupAudio()
-    if(state.stage==='end'){audio.removeAttribute('src');audio.load()}
+    if(state.stage==='end'){++initKey;audio.onloadedmetadata=audio.onerror=null;audio.removeAttribute('src');audio.load()}
     if(action==='next'||action==='new'||action==='submit')window.scrollTo({top:0,behavior:'instant'})
     busy=false
-    if(state.stage==='guess'&&deadline&&Date.now()>=deadline)finish(true)
+    if(state.stage==='guess'&&deadline>0&&Date.now()>=deadline)finish(true)
   }catch(e){
     busy=false
     console.error(e)
-    if(!state)$('loading').innerHTML='题库加载失败。<button data-action="refresh">重新加载</button>'
+    if(!state){showSetup();notice('请检查题库和游戏设置。')}
     else notice('无法继续本局，请在设置中开始新局。')
   }
 }
 function startTime(){
-  if(deadline || state.stage!=='guess'||locked)return
-  deadline=Date.now()+60000
+  if(!state||deadline||state.stage!=='guess'||locked)return
+  const started=advance('start')
+  deadline=state.limit?Date.now()+started.remaining*1000:-1
   saveDraft()
-  advance('start')
   $('submit').disabled=false
   updateTime()
 }
 function updateTime(){
   if(!state||state.stage!=='guess'||locked)return
-  const remaining=deadline?Math.max(0,Math.ceil((deadline-Date.now())/1000)):60
+  const remaining=deadline>0?Math.max(0,Math.ceil((deadline-Date.now())/1000)):state.limit
+  const time=state.limit?clock(remaining).padStart(5,'0'):'不限时'
+  if(dialog.open&&$('timeLeft'))$('timeLeft').textContent=time
   const el=$('countdown')
-  if(el){
-    el.querySelector('b').textContent=clock(remaining).padStart(5,'0')
-    el.classList.toggle('urgent',remaining<=10)
+  if(el && el.querySelector('b').textContent!==time){
+    el.querySelector('b').textContent=time
+    el.classList.toggle('urgent',!!state.limit&&remaining<=10)
   }
-  if(remaining===0&&!busy)finish(true)
+  if(state.limit&&remaining===0&&!busy)finish(true)
 }
 setInterval(updateTime,160)
 document.addEventListener('visibilitychange',updateTime)
@@ -105,7 +118,7 @@ function finish(timed=false) {
 }
 function canEdit() {
   if(!state||state.stage!=='guess'||busy||locked)return false
-  if(deadline && Date.now()>=deadline){finish(true);return false}
+  if(deadline>0 && Date.now()>=deadline){finish(true);return false}
   return true
 }
 
@@ -139,8 +152,8 @@ function audioFail(){
   pause()
   prepared=false
   $('mediaError').hidden=false
-  $('mediaError').querySelector('[data-action=replace]').hidden=!!deadline||state.stage!=='guess'
-  $('mediaError').querySelector('span').textContent=deadline||state.stage!=='guess'?'请检查网络后重试。':'可以重试，或免费换一首。'
+  $('mediaError').querySelector('[data-action=replace]').hidden=!state.canReplace||!!deadline||state.stage!=='guess'
+  $('mediaError').querySelector('span').textContent=!state.canReplace||deadline||state.stage!=='guess'?'请检查网络后重试。':'可以重试，或免费换一首。'
   playerUI('加载失败')
 }
 function setupAudio(){
@@ -234,23 +247,24 @@ function renderProgress(){
   $('steps').innerHTML=Array.from({length:state.length},(_,i)=>'<span class="'+(i<state.scores.length?'done':i===state.number-1?'current':'')+'"></span>').join('')
   $('score').querySelector('strong').textContent=state.total
   $('countdown')?.remove()
-  $('score').insertAdjacentHTML('beforebegin','<div id="countdown">'+icon('time')+'<b>'+(state.stage==='guess'?'01:00':'已交卷')+'</b></div>')
+  $('score').insertAdjacentHTML('beforebegin','<div id="countdown">'+icon('time')+'<b>'+(state.stage==='guess'?'':'已交卷')+'</b></div>')
   updateTime()
 }
 function heading(name,extra=''){
   return '<div class="label"><h2>'+name+'</h2>'+extra+'</div>'
 }
-const choiceIcons=['ticket','mic','dice','home']
+const choiceIcons=['ticket','mic','dice','home','film','stage','album','note']
 function renderGuess(){
   const title=state.mode==='title'
   const opts=state.names.map((name,i)=>'<button class="answer" data-action="choose" data-index="'+i+'"><span class="letter">'+'ABCD'[i]+'</span><span>'+esc(name)+'</span><em>'+icon('check')+'</em></button>').join('')
-  const cats=Object.keys(state.groups).map((cat,i)=>'<button class="category" data-action="category" data-index="'+i+'">'+icon(choiceIcons[i])+cat+'</button>').join('')
-  quiz.innerHTML='<div class="questions">'+heading('猜歌名','<span class="reward">+10 分</span>')+'<div id="names">'+opts+'</div>'+
+  const cats=Object.keys(state.groups).map((cat,i)=>'<button class="category" data-action="category" data-index="'+i+'">'+icon(choiceIcons[i]||'note')+esc(cat)+icon('check')+'</button>').join('')
+  quiz.innerHTML='<div class="questions">'+heading(state.mode==='fill'?'填充信息':'猜歌名','<span class="reward">'+(state.mode==='fill'?'每项 +10 分':'+10 分')+'</span>')+'<div id="names">'+opts+'</div>'+
     (title?'':'<div class="classification">'+heading('曲目分类','<span>可多选 · 额外答对 +5 分</span>')+'<div id="cats">'+cats+'</div><div id="more"></div></div>')+
     '</div><div class="actions"><button class="textButton" data-action="clear">清空选择</button><button id="submit" class="primary ts-button" data-action="submit" '+(!deadline?'disabled':'')+'>提交答案 '+icon('next')+'</button></div>'
   paint()
 }
 function paint(){
+  if(state.mode==='fill')$('names').innerHTML=fillControl('曲目名称')
   quiz.querySelectorAll('.answer').forEach((b,i)=>b.setAttribute('aria-pressed',answers['曲目名称']===state.names[i]))
   const selected=answers['曲目分类']||[]
   const cats=Object.keys(state.groups)
@@ -259,7 +273,8 @@ function paint(){
   if($('more')){
     $('more').innerHTML=cats.filter(c=>selected.includes(c)).map(c=>{
       const fields=state.groups[c]
-      return '<div class="detailRow">'+fields.map(f=>'<label><span>'+esc(f.id)+'</span><select data-id="'+esc(f.id)+'"><option value="">暂不作答</option>'+f.options.map(o=>'<option '+(o===answers[f.id]?'selected':'')+'>'+esc(o)+'</option>').join('')+'</select></label>').join('')+'</div>'
+      if(state.mode==='fill')return '<div class="fillGroup"><h3>'+esc(c)+'</h3>'+fields.map(f=>'<div><span>'+esc(f.id)+'</span>'+fillControl(f.id)+'</div>').join('')+'</div>'
+      return '<div class="detailRow">'+fields.map(f=>'<label><span>'+esc(f.id)+'</span><select data-id="'+esc(f.id)+'"><option value="">暂不作答</option>'+f.options.map(o=>'<option value="'+esc(o)+'" '+(o===answers[f.id]?'selected':'')+'>'+esc(o)+'</option>').join('')+'</select></label>').join('')+'</div>'
     }).join('')
   }
   saveDraft()
@@ -271,7 +286,7 @@ quiz.onchange=e=>{
 function feedback(r){
   return '<div class="feedback">'+r.details.map(f=>{
     const value=(Array.isArray(f.value)?f.value.join('、'):f.value)||''
-    const tone=f.points<0?'bad':f.points===f.possible?'good':(f.points>0?'partial':'blank')
+    const tone=f.points<0||(f.points===0&&value)?'bad':f.points===f.possible?'good':(f.points>0?'partial':'blank')
     return '<div class="mark '+tone+'"><div><span>'+esc(f.label)+'</span><b>'+esc(f.correct.join(' / '))+'</b>'+
       (tone==='good'?'':'<small>'+(value?'你的选择　'+esc(value):'未作答')+'</small>')+'</div><strong>'+signed(f.points)+'</strong></div>'
   }).join('')+'</div>'
@@ -295,6 +310,9 @@ function renderEnd(){
 }
 function render(){
   $('loading').hidden=true
+  $('board').classList.remove('preparing')
+  $('setup').hidden=$('deckSummary').hidden=true
+  $('quiz').hidden=$('toSetup').hidden=false
   const end=state.stage==='end'
   $('progress').hidden=$('board').hidden=$('hints').hidden=end
   $('summary').hidden=!end
@@ -302,32 +320,26 @@ function render(){
   renderProgress()
   if(state.stage==='guess')renderGuess()
   else renderResult()
-  $('shortcut').hidden=state.stage!=='guess'
-  $('pointHint').textContent=state.stage==='guess'?'答对 +10　答错 −5　留空 0':'可以重听本题片段'
+  $('shortcut').hidden=state.stage!=='guess'||state.mode==='fill'
+  $('pointHint').textContent=state.stage==='guess'?(state.mode==='mixed'?'答对 +10　答错 −5　留空 0':'答对 +10　答错或留空 0'):'可以重听本题片段'
 }
 function showModal(title,body) {
   dialog.innerHTML='<div class="modalHead"><h2 id="dialogTitle">'+title+'</h2><button aria-label="关闭" data-action="close">'+icon('close')+'</button></div>'+body
   if(!dialog.open)dialog.showModal()
 }
-function settingsModal(){
-  const select=(label,name,options)=>'<fieldset><legend>'+label+'</legend><div>'+options.map(([v,t])=>'<label><input type="radio" name="'+name+'" value="'+v+'" '+(settings[name]===v?'checked':'')+'><span>'+t+'</span></label>').join('')+'</div></fieldset>'
-  showModal('游戏设置','<form id="prefs">'+select('题库','mode',[['mixed','综合 · '+counts.mixed+' 首'],['title','只猜歌名 · '+counts.title+' 首']])+select('每局曲目','length',[5,10,20].map(n=>[n,n+' 首']))+select('片段长度','seconds',[10,15,30].map(n=>[n,n+' 秒']))+
-    '<p>'+(staticQuiz.endpoint?'优先使用塞壬唱片，加载失败时自动尝试 PRTS 试听。':'当前使用 PRTS 试听库，部分独立 EP 暂无音源。')+'</p>'+
-    '<p>每首限时 60 秒。开始新局将结束当前对局。</p><button type="submit" class="primary">开始新局</button></form>')
-  $('prefs').onsubmit=e=>{
-    e.preventDefault()
-    const data=new FormData(e.target)
-    settings={mode:data.get('mode'),length:+data.get('length'),seconds:+data.get('seconds')}
-    store('settings',settings);dialog.close();change('new',settings)
-  }
-}
 function modal(action){
-  if(action==='settings')return settingsModal()
+  if(action==='settings'){
+    if(!state||state.stage==='end')return showSetup()
+    showModal('结束本局？','<p>返回设置将放弃本局进度，未完成的对局不会计入战绩。</p><div class="actions"><button class="textButton" data-action="close">继续游戏</button><button class="primary" data-action="leave">返回设置</button></div>')
+  }
   if(action==='rules')showModal('玩法说明',
-    '<h3>听一段，猜一首</h3><p>点击唱片或播放键，第一次发声后开始 60 秒倒计时。可以暂停、反复听同一片段，计时继续。到时自动交卷。</p>'+
-    '<h3>歌名和出处分别计分</h3><p>选择歌名，勾选你认为合适的分类，再填下方出现的出处。重复点击可取消，交卷前可以随时修改。答对每项 +10 分，答错 −5 分，留空 0 分。</p>'+
-    '<h3>一首歌可能有多个分类</h3><p>首个正确分类 +10 分，每多选对一个 +5 分，每选错一个 −5 分。选错分类时，下属问题不计分。歌名猜错仍可获得出处分。多人 MV 或多结局只需答对一个。</p><p>每首的满分由实际可答的项目决定，本局分数可以为负。全曲库模式仅猜歌名。</p>')
-  if(action==='history')showModal('本机战绩',historyList().map(r=>'<div class="history"><div>'+new Date(r.date).toLocaleString('zh-CN',{month:'short',day:'numeric',hour:'2-digit',minute:'2-digit'})+'<small>'+(r.mode==='mixed'?'综合':'只猜歌名')+' · '+r.length+' 首</small></div><strong>'+r.total+' / '+r.possible+'</strong></div>').join('')||'<p>还没有完成的对局。完成一局后，这里会保留最近 30 次成绩。</p>')
+    '<h3>从听到音乐开始计时</h3><p>开局自动播放第一题。点击唱片可暂停、继续，重听同一片段不会重置计时。限时模式到点自动交卷，也可以提前提交。</p>'+
+    '<h3>猜歌名</h3><p>四选一，答对 +10 分，答错或留空 0 分。</p>'+
+    '<h3>猜信息</h3><p>选择歌名、分类和出处，每项答对 +10 分，答错 −5 分，留空 0 分。歌名猜错仍能获得出处分。</p>'+
+    '<h3>填充信息</h3><p>从完整信息库搜索歌名和各项出处，点击候选项或按回车填入。答对 +10 分，答错或留空 0 分。没有对应资料的栏位不计分。</p>'+
+    '<h3>一首歌可以有多个分类</h3><p>首个正确分类 +10 分，之后每多选对一个 +5 分。只有猜信息模式每选错一个分类扣 5 分。选错分类时，下属问题不计分。多人 MV 或多结局只需答对一个。每题满分取决于可答项目。</p>'+
+    '<h3>与朋友分享题库</h3><p>在开局页打开「筛选与导出」，勾选曲目。JSON 可导回游戏，CSV 是含曲目信息的清单。导入后点击应用即可切换题库。</p>')
+  if(action==='history')showModal('本机战绩',historyList().map(r=>'<div class="history"><div>'+new Date(r.date).toLocaleString('zh-CN',{month:'short',day:'numeric',hour:'2-digit',minute:'2-digit'})+'<small>'+esc(library.modes[r.mode])+' · '+r.length+' 首</small></div><strong>'+r.total+' / '+r.possible+'</strong></div>').join('')||'<p>还没有完成的对局。完成一局后，这里会保留最近 30 次成绩。</p>')
   if(action==='sources')showModal('来源与许可','<p>非官方单人猜歌游戏。音乐由塞壬唱片或 PRTS 公开试听提供，游戏内版本可能与正式发行版有差异。音乐及游戏相关权利归各自权利人所有。</p><p>题目依据 <a target="_blank" rel="noreferrer" href="https://prts.wiki/w/音乐鉴赏/游戏内音乐一览">PRTS 音乐鉴赏</a>、<a target="_blank" rel="noreferrer" href="https://prts.wiki/w/衍生作品/音乐">衍生作品</a>、各集成战略主题页和 <a target="_blank" href="https://github.com/Kengxxiao/ArknightsGameData" rel="noreferrer">ArknightsGameData</a> 整理。感谢各页贡献者。社区资料经提取与改编，按 <a target="_blank" rel="noreferrer" href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a> 共享。部分标注仍可能有误。</p><p>Instrument Sans · <a href="/OFL.txt" target="_blank">OFL</a></p>')
 }
 document.addEventListener('click',e=>{
@@ -335,19 +347,31 @@ document.addEventListener('click',e=>{
   if(!b||b.disabled)return
   const a=b.dataset.action
   if(a==='close')return dialog.close()
-  if(a==='refresh')return location.reload()
   if(['rules','history','settings','sources'].includes(a))return modal(a)
+  if(a==='leave')return showSetup()
   if(!state)return
   if(a==='play'||a==='replay')return play(a==='replay')
   if(a==='mute')return volume(audio.volume?0:read('lastVolume',.55))
   if(a==='retry'){setupAudio();play();return}
-  if(a==='replace')return change('replace')
-  if(a==='again')return change('new',settings)
+  if(a==='replace'){
+    const length=state.length
+    change('replace')
+    if(length!==state.length)notice('题库余量不足，本局调整为 '+state.length+' 首')
+    return
+  }
+  if(a==='again')return launch()
   if(a==='next')return change('next')
   if(!canEdit())return
   if(a==='submit')return finish()
   if(a==='clear'){answers={};paint();return}
   if(!deadline&&!wanted)play()
+  if(a==='search')return openPicker(b.dataset.field)
+  if(a==='remove'){
+    delete answers[b.dataset.field]
+    paint()
+    quiz.querySelector('[data-action=search][data-field="'+CSS.escape(b.dataset.field)+'"]')?.focus()
+    return
+  }
   if(a==='choose'){
     const name=state.names[b.dataset.index]
     answers['曲目名称']=answers['曲目名称']===name?'':name
@@ -371,7 +395,7 @@ dialog.addEventListener('click',e=>{
 })
 document.addEventListener('keydown',e=>{
   if(!state||dialog.open||e.repeat||e.ctrlKey||e.altKey||e.metaKey||e.target.matches('input,select,textarea'))return
-  if(e.key===' '&&state.stage!=='end'){e.preventDefault();play()}
+  if(e.key===' '&&state.stage!=='end'&&!e.target.closest('button,a,summary')){e.preventDefault();play()}
   if(e.key==='Enter'&&!e.target.closest('button,a,summary')){
     e.preventDefault()
     if(state.stage==='guess')finish()
@@ -379,6 +403,7 @@ document.addEventListener('keydown',e=>{
   }
   if(state.stage==='guess'&&/^[a-d]$/i.test(e.key))document.querySelectorAll('.answer')[e.key.toLowerCase().charCodeAt(0)-97]?.click()
 })
-counts=staticQuiz.counts()
-const game=read('game',null,'sessionStorage')
-change(game?'resume':'new',game?{game}:settings)
+initSetup()
+const game=read('activeV3',null,'sessionStorage')
+if(game)change('resume',{game})
+else showSetup()
