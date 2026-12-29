@@ -2,7 +2,7 @@
 version: 1
 slug: "web-index-html"
 primary_target: "web/index.html"
-related_targets: ["web/ui.css","web/setup.css","web/library.css","web/client.js","web/setup.js","web/deck.js","web/icon.svg","web/texture.js"]
+related_targets: ["web/ui.css","web/setup.css","web/library.css","web/client.js","web/setup.js","web/deck.js","web/icon.svg","web/texture.js","web/score-card.js","web/font.css"]
 ---
 
 # 单人猜歌
@@ -11,14 +11,14 @@ Mode Operate. 玩家在手机上单手选曲、播放与交卷，在电脑上也
 
 ## Direction contract
 
-**THESIS** 在铺满线框声波的开局页选择题库，按下开始，听一张未知唱片。
+**THESIS** 以《明日方舟》罗德岛 PRTS 与塞壬唱片工业美学为骨，构建冷峻锐利的声学辨识终端与黑胶唱机。
 
-**OWN-WORLD** 沿用明日方舟的工业设计语言。线框声波中的信号黄呼应游戏标题、开始按钮和唱片盘标。深灰直角面板承托文字，白底与对勾标出当前选择。
+**OWN-WORLD** 曜石炭黑哑光底盘、骨白高对比选中板面、罗德岛青（`#22BBFF`）主操作与信号迹线、战术琥珀金（`#F4C61B`）唱片盘标与得分遥测，配合四角 L 型角标、菱形章节标记与 45° 斜切角按钮。
 
-**STORY** 选择玩法时立即读到规则和题量。开始后唱针落下，唱片随音乐转动，暂停时停止。选项可修改，提交后才揭晓每项得分。
+**STORY** 选择模式与题库时即时读取规则与可用曲目数。开始后唱针落下、唱片旋转，提交前可自由修改，提交后逐项揭晓并生成无剧透战绩图。
 
-**FIRST VIEWPORT** 电脑左侧显示线框声波、标题和本局摘要，右侧依次选择模式、题库和时长。手机竖屏上方保留声波纹理与摘要，下方设置单列排列。低矮横屏保留双栏。答题时，顶部显示题号、时间和得分，底部集中播放、重听和提交操作。
+**FIRST VIEWPORT** 电脑左侧呈现 PRTS 双迹线示波器与旋转菱形刻度准星、主标题及遥测摘要，右侧为模式、对局设置与全宽斜切启动按钮。手机竖屏上方展示精简示波器与标题摘要，下方单列排列并保留底部固定启动栏与页脚。低矮横屏维持双栏。
 
-**FORM** Canvas 绘制全屏坐标网格、十字标记、同心刻度弧和冷银色与信号黄交织的线框声波。答题、编辑题库和结算时降低纹理对比度，保留黑胶唱机与手机单手操作。
+**FORM** Canvas 绘制细网格、十字准星、坐标编号、罗德岛菱形刻度环与青/琥珀双迹线声波。自托管 Barlow、Barlow Condensed 与 JetBrains Mono，无外部 CDN。
 
-**FINISH** 核对桌面和手机上的纹理对比度、文字可读性及按钮可达性，保持设计文档与界面一致。
+**FINISH** unreviewed and undocumented is unfinished; this build ends with the finish review, the verdict, DESIGN.md, and every shipping raster carrying its provenance

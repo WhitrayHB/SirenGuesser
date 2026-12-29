@@ -127,15 +127,19 @@ function canEdit() {
 // The same random offset is reused for pause, replay and reload.
 let offset=0, clip=15, prepared=false, wanted=false, ended=false
 let playDeadline, drawFrame, initKey=0, envelope=[]
-const waveColor=getComputedStyle(document.documentElement).getPropertyValue('--signal').trim()
+const waveColor=getComputedStyle(document.documentElement).getPropertyValue('--cyan').trim()||'#22BBFF'
 function wave(progress=0){
   const canvas=$('wave'), ctx=canvas.getContext('2d')
   const w=canvas.width, h=canvas.height, step=w/envelope.length
   ctx.clearRect(0,0,w,h)
   envelope.forEach((height,i)=>{
-    ctx.fillStyle=i/envelope.length<progress?waveColor:'#a1afba'
+    ctx.fillStyle=i/envelope.length<progress?waveColor:'#384354'
     ctx.fillRect(i*step,(h-height)/2,step*.56,height)
   })
+  if(progress>0&&progress<1){
+    ctx.fillStyle='#EEF1F5'
+    ctx.fillRect(Math.min(w-3,Math.max(0,progress*w-1.5)),4,3,h-8)
+  }
 }
 function showProgress(t=0){
   const passed=Math.min(clip,Math.max(0,t))
@@ -272,7 +276,7 @@ function renderGuess(){
   const cats=Object.keys(state.groups).map((cat,i)=>'<button class="category" data-action="category" data-index="'+i+'">'+icon(choiceIcons[i]||'note')+esc(cat)+icon('check')+'</button>').join('')
   quiz.innerHTML='<div class="questions">'+heading(state.mode==='fill'?'填充信息':'猜歌名','<span class="reward">'+(state.mode==='fill'?'每项 +10 分':'+10 分')+'</span>')+'<div id="names">'+opts+'</div>'+
     (title?'':'<div class="classification">'+heading('曲目分类','<span>可多选 · 额外答对 +5 分</span>')+'<div id="cats">'+cats+'</div><div id="more"></div></div>')+
-    '</div><div class="actions"><button class="textButton" data-action="clear">清空选择</button><button id="submit" class="primary ts-button" data-action="submit" '+(!deadline?'disabled':'')+'>'+(deadline?'提交答案 '+icon('next'):'播放后可提交')+'</button></div>'
+    '</div><div class="actions"><button class="textButton" data-action="clear">清空选择</button><button id="submit" class="primary" data-action="submit" '+(!deadline?'disabled':'')+'>'+(deadline?'提交答案 '+icon('next'):'播放后可提交')+'</button></div>'
   paint()
 }
 function paint(){
@@ -433,7 +437,7 @@ function modal(action){
     '<h3>一首歌可以有多个分类</h3><p>首个正确分类 +10 分，之后每多选对一个 +5 分。只有猜信息模式每选错一个分类扣 5 分。选错分类时，下属问题不计分。多人 MV 或多结局只需答对一个。每题满分取决于可答项目。</p>'+
     '<h3>与朋友分享题库</h3><p>在开局页打开「筛选与导出」，勾选曲目。JSON 可导回游戏，CSV 是含曲目信息的清单。导入后点击应用即可切换题库。</p>')
   if(action==='history')showModal('本机战绩',historyList().map(r=>'<div class="history"><div>'+new Date(r.date).toLocaleString('zh-CN',{month:'short',day:'numeric',hour:'2-digit',minute:'2-digit'})+'<small>'+esc(library.modes[r.mode])+' · '+r.length+' 首</small></div><strong>'+r.total+' / '+r.possible+'</strong></div>').join('')||'<p>还没有完成的对局。完成一局后，这里会保留最近 30 次成绩。</p>')
-  if(action==='sources')showModal('来源与许可','<p>非官方单人猜歌游戏。音乐由塞壬唱片或 PRTS 公开试听提供，游戏内版本可能与正式发行版有差异。音乐及游戏相关权利归各自权利人所有。</p><p>题目依据 <a target="_blank" rel="noreferrer" href="https://prts.wiki/w/音乐鉴赏/游戏内音乐一览">PRTS 音乐鉴赏</a>、<a target="_blank" rel="noreferrer" href="https://prts.wiki/w/衍生作品/音乐">衍生作品</a>、各集成战略主题页和 <a target="_blank" href="https://github.com/Kengxxiao/ArknightsGameData" rel="noreferrer">ArknightsGameData</a> 整理。感谢各页贡献者。社区资料经提取与改编，按 <a target="_blank" rel="noreferrer" href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a> 共享。部分标注仍可能有误。</p><p>Instrument Sans · <a href="/OFL.txt" target="_blank">OFL</a></p>')
+  if(action==='sources')showModal('来源与许可','<p>非官方单人猜歌游戏。音乐由塞壬唱片或 PRTS 公开试听提供，游戏内版本可能与正式发行版有差异。音乐及游戏相关权利归各自权利人所有。</p><p>题目依据 <a target="_blank" rel="noreferrer" href="https://prts.wiki/w/音乐鉴赏/游戏内音乐一览">PRTS 音乐鉴赏</a>、<a target="_blank" rel="noreferrer" href="https://prts.wiki/w/衍生作品/音乐">衍生作品</a>、各集成战略主题页和 <a target="_blank" href="https://github.com/Kengxxiao/ArknightsGameData" rel="noreferrer">ArknightsGameData</a> 整理。感谢各页贡献者。社区资料经提取与改编，按 <a target="_blank" rel="noreferrer" href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a> 共享。部分标注仍可能有误。</p><p>Barlow / Barlow Condensed / JetBrains Mono · <a href="/OFL.txt" target="_blank">OFL</a></p>')
 }
 document.addEventListener('click',e=>{
   const b=e.target.closest('[data-action]')

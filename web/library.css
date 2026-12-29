@@ -1,6 +1,6 @@
-/* Library editor. Keep the controls in view while paging through the catalogue. */
-main:has(#bankEditor:not([hidden])) { margin-top: 0; padding-top: 24px }
-#bankEditor { --head-height: 76px }
+/* SirenGuesser · PRTS Audio Archive Library Editor */
+main:has(#bankEditor:not([hidden])) { margin-top: 0; padding-top: 20px }
+#bankEditor { --head-height: 74px; border-top: 2px solid var(--cyan) }
 .bankHead {
   position: sticky;
   top: 0;
@@ -8,31 +8,45 @@ main:has(#bankEditor:not([hidden])) { margin-top: 0; padding-top: 24px }
   min-height: var(--head-height);
   margin: calc(-1 * var(--inset)) calc(-1 * var(--inset)) 0;
   padding: 12px var(--inset);
-  background: var(--ground);
-  border-bottom: 1px solid var(--rule);
+  background: var(--bg-ground);
+  border-bottom: 1px solid var(--rule-strong);
 }
-.bankActions,.bankTools,.pager { display: flex; align-items: center; gap: 10px }
-.bankActions { gap: 24px }
-.bankActions .primary { flex: none; min-width: 160px; min-height: 46px; font-size: 16px }
+.bankActions, .bankTools, .pager { display: flex; align-items: center; gap: 10px }
+.bankActions { gap: 18px }
+.bankActions .primary { flex: none; min-width: 156px; min-height: 44px; font-size: 15px }
 #jumpBank { display: none }
-.bankTools { margin-block: 18px 26px; flex-wrap: wrap }
-#draftName { margin-right: auto; color: var(--muted); font-size: 14px; line-height: 1.6 }
-#fileInfo { margin-bottom: 20px; font-size: 14px; line-height: 1.65; color: var(--positive) }
-#fileInfo.bad { color: var(--negative) }
+.bankTools { margin-block: 16px 22px; flex-wrap: wrap }
+#draftName {
+  margin-right: auto;
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.5;
+  font-family: var(--font-mono);
+}
+#fileInfo {
+  margin-bottom: 18px;
+  padding: 9px 14px;
+  background: var(--bg-inset);
+  border: 1px solid var(--positive);
+  font-size: 13px;
+  line-height: 1.6;
+  color: var(--positive);
+}
+#fileInfo.bad { border-color: var(--negative); color: var(--negative) }
 .bankBody {
   display: grid;
-  grid-template-columns: minmax(285px,35%) minmax(0,1fr);
-  gap: clamp(22px,3.2vw,56px);
+  grid-template-columns: minmax(280px, 34%) minmax(0, 1fr);
+  gap: clamp(20px, 3vw, 48px);
   align-items: start;
 }
-.bankBody h2 { font-size: 18px }
-.filters,#preview,.track>span,.filters label { min-width: 0 }
-.filters { display: grid; grid-template-columns: 100%; gap: 18px }
-.filters>.label { border-block: 1px solid var(--rule); min-height: 50px }
-.filters>label,.filters .lineLabel,#facetFilters label { font-size: 15px; font-weight: 600 }
-.filters select,.filters input[type=search] { margin-top: 8px }
-#catFilters,#facetFilters { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 8px }
-#catFilters { margin-top: 9px }
+.bankBody h2 { font-size: 17px }
+.filters, #preview, .track > span, .filters label { min-width: 0 }
+.filters { display: grid; grid-template-columns: 100%; gap: 16px }
+.filters > .label { border-block: 1px solid var(--rule); min-height: 48px; padding-block: 4px }
+.filters > label, .filters .lineLabel, #facetFilters label { font-size: 14px; font-weight: 600; color: #D4DCE6 }
+.filters select, .filters input[type=search] { margin-top: 7px }
+#catFilters, #facetFilters { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 7px }
+#catFilters { margin-top: 8px }
 #catFilters label { cursor: pointer; position: relative }
 #catFilters input { position: absolute; inset: 0 auto auto 0; margin: 0; opacity: 0 }
 #catFilters span {
@@ -40,104 +54,118 @@ main:has(#bankEditor:not([hidden])) { margin-top: 0; padding-top: 24px }
   align-items: center;
   justify-content: center;
   gap: 6px;
-  min-height: 44px;
+  min-height: 42px;
   height: 100%;
   padding: 6px 4px;
   color: var(--ink);
-  background: var(--field);
-  border: 1px solid var(--rule);
-  font-size: 14px;
-  font-weight: 500;
-  transition: background-color .16s, color .16s;
+  background: var(--bg-inset);
+  border: 1px solid var(--edge);
+  font-size: 13px;
+  font-weight: 600;
+  transition: background-color .15s var(--ease), color .15s var(--ease), border-color .15s var(--ease);
 }
-#catFilters svg { display: none; width: 16px; height: 16px; stroke-width: 3 }
-#catFilters :checked+span {
-  color: var(--ground);
-  background: var(--ink);
-  border-color: var(--ink);
-  box-shadow: inset 4px 0 var(--signal);
+#catFilters svg { display: none; width: 14px; height: 14px; stroke-width: 3; color: var(--cyan-deep) }
+#catFilters :checked + span {
+  color: var(--slab-ink);
+  background: var(--slab-bg);
+  border-color: var(--slab-bg);
+  border-bottom: 2px solid var(--cyan);
   font-weight: 700;
 }
-#catFilters :checked+span svg { display: block }
-#catFilters input:focus-visible+span { outline: 3px solid var(--focus); outline-offset: 3px }
+#catFilters :checked + span svg { display: block }
+#catFilters input:focus-visible + span { outline: 2px solid var(--focus); outline-offset: 2px }
 #moreFilters { border-block: 1px solid var(--rule) }
-#moreFilters summary { padding: 14px 0; font-size: 15px; font-weight: 600 }
-#moreFilters summary::marker { color: var(--signal) }
-#facetFilters { padding: 6px 0 20px; gap: 14px }
-#facetFilters label { font-size: 14px }
-#clearFilters { justify-self: start; margin-top: -10px }
+#moreFilters summary { padding: 13px 0; font-size: 14px; font-weight: 600 }
+#moreFilters summary::marker { color: var(--cyan) }
+#facetFilters { padding: 6px 0 18px; gap: 12px }
+#facetFilters label { font-size: 13px }
+#clearFilters { justify-self: start; margin-top: -8px }
 
-/* The count bar doubles as the column header for the song list. */
+/* Sticky bone-white slab count bar */
 #preview { scroll-margin-top: calc(var(--head-height) + 8px) }
-#preview>.label {
+#preview > .label {
   position: sticky;
   top: var(--head-height);
   z-index: 1;
-  min-height: 50px;
+  min-height: 48px;
   padding-inline: 14px;
   gap: 8px;
-  background: var(--ink);
-  color: var(--ground);
-  border-left: 6px solid var(--signal);
+  background: var(--slab-bg);
+  color: var(--slab-ink);
+  border-bottom: 2px solid var(--cyan);
 }
-#matchCount { color: inherit; font-size: 17px; line-height: 1.4 }
+#matchCount { color: inherit; font-size: 15px; font-weight: 700; line-height: 1.4 }
 #matchCount::before { display: none }
-#selectAll { color: inherit; font-weight: 600 }
-#selectAll:hover:enabled { text-decoration: underline; text-underline-offset: 4px }
-#selectAll:focus-visible { outline-color: var(--ground); outline-offset: -1px }
+#selectAll { color: var(--slab-ink); font-weight: 700; font-size: 13px }
+#selectAll:hover:enabled { text-decoration: underline; text-underline-offset: 4px; color: var(--cyan-deep) }
+#selectAll:focus-visible { outline-color: var(--slab-ink); outline-offset: -1px }
 .track {
   display: flex;
-  gap: 14px;
+  gap: 13px;
   align-items: center;
   padding: 12px 14px;
   border-bottom: 1px solid var(--rule);
   cursor: pointer;
-  min-height: 66px;
-  transition: background-color .16s;
+  min-height: 64px;
+  transition: background-color .14s var(--ease);
 }
-.track input { accent-color: var(--signal); scroll-margin-top: calc(var(--head-height) + 65px) }
-.track>span { display: grid; gap: 3px; flex: 1; overflow-wrap: anywhere }
-.track b { font-size: 16px; font-weight: 600 }
-.track small,.empty,.pager { color: var(--muted); font-size: 13px; line-height: 1.5 }
-.track>small { letter-spacing: .06em; font-size: 12px }
-.track:has(input:not(:checked)) b { color: var(--muted); text-decoration: line-through }
-.empty { padding: 50px 16px; text-align: center; font-size: 15px; background: var(--field) }
-.pager { padding-top: 20px; justify-content: space-between; font-size: 15px; font-weight: 600 }
+.track input { accent-color: var(--cyan); scroll-margin-top: calc(var(--head-height) + 65px) }
+.track > span { display: grid; gap: 3px; flex: 1; overflow-wrap: anywhere }
+.track b { font-size: 15px; font-weight: 600; color: var(--ink) }
+.track small, .empty, .pager { color: var(--muted); font-size: 12px; line-height: 1.5 }
+.track > small {
+  font-family: var(--font-mono);
+  letter-spacing: .06em;
+  font-size: 11px;
+  color: var(--muted);
+  padding: 2px 6px;
+  border: 1px solid var(--rule);
+  background: var(--bg-inset);
+}
+.track:has(input:not(:checked)) b { color: var(--dim); text-decoration: line-through }
+.empty {
+  padding: 46px 16px;
+  text-align: center;
+  font-size: 14px;
+  background: var(--bg-inset);
+  border: 1px solid var(--rule);
+}
+.pager { padding-top: 18px; justify-content: space-between; font-size: 14px; font-family: var(--font-mono); font-weight: 600 }
 @media (hover:hover) {
-  .track:hover { background: var(--field) }
-  #catFilters label:hover span { border-color: var(--muted) }
-  #catFilters label:hover :not(:checked)+span { background: var(--hover) }
+  .track:hover { background: var(--bg-hover) }
+  #catFilters label:hover span { border-color: var(--cyan) }
+  #catFilters label:hover :not(:checked) + span { background: var(--bg-hover) }
 }
 @media (max-width: 1020px) {
   #draftName { width: 100% }
-  .bankBody { gap: 20px }
-  .bankBody h2 { font-size: 17px }
-  #preview>.label { padding-inline: 10px }
-  #matchCount { font-size: 15px }
-  #catFilters span { font-size: 13px }
+  .bankBody { gap: 18px }
+  .bankBody h2 { font-size: 16px }
+  #preview > .label { padding-inline: 10px }
+  #matchCount { font-size: 14px }
+  #catFilters span { font-size: 12px }
   .track { gap: 10px; padding-inline: 8px }
 }
 @media (max-width: 760px) {
   main:has(#bankEditor:not([hidden])) { padding: 0 0 calc(78px + var(--safe)) }
-  #bankEditor { --head-height: 0px }
-  .bankHead { position: static; margin: 0; padding: 0 0 14px; background: none }
+  #bankEditor { --head-height: 0px; border-inline: 0; background: var(--bg-ground) }
+  .bankHead { position: static; margin: 0; padding: 0 0 12px; background: none }
   .bankActions {
     position: fixed;
     inset: auto env(safe-area-inset-right) 0 env(safe-area-inset-left);
     max-width: var(--measure);
     margin: auto;
     padding-inline: var(--inset);
-    gap: 12px;
+    gap: 10px;
     z-index: 6;
   }
   #jumpBank { display: inline-flex; padding-inline: 12px }
-  .bankActions .primary { flex: 1; min-width: 0; padding-inline: 6px; white-space: nowrap }
-  .bankTools { gap: 8px; margin: 14px 0 18px }
-  .bankTools button { flex: 1; padding: 0 6px; font-size: 13px }
+  .bankActions .primary { flex: 1; min-width: 0; padding-inline: 8px; white-space: nowrap }
+  .bankTools { gap: 7px; margin: 12px 0 16px }
+  .bankTools button { flex: 1; padding: 0 6px; font-size: 12px }
   .bankBody { display: block }
   .filters { gap: 14px }
   #preview { margin-top: 18px }
-  .track { padding-inline: 3px }
+  .track { padding-inline: 4px }
   .pager { padding-block: 16px }
 }
 @media (max-width: 480px) {
@@ -146,9 +174,9 @@ main:has(#bankEditor:not([hidden])) { margin-top: 0; padding-top: 24px }
 @media (max-width: 380px) {
   .bankTools button { font-size: 12px; padding-inline: 3px }
   #jumpBank { padding-inline: 7px }
-  .bankActions { gap: 10px }
+  .bankActions { gap: 8px }
   .bankActions .primary { font-size: 14px }
-  #preview>.label { padding-inline: 7px }
-  #matchCount { font-size: 14px }
-  #selectAll { font-size: 13px }
+  #preview > .label { padding-inline: 8px }
+  #matchCount { font-size: 13px }
+  #selectAll { font-size: 12px }
 }
