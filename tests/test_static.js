@@ -118,6 +118,37 @@ assert.match(setup.presetOptions("fill",{include:["048713"]}),/selected value="c
 const all=lib.filter("title")
 const mixed=lib.filter("mixed")
 assert.deepEqual(lib.filter("fill"),mixed)
+const movements=JSON.parse(load("data/movements.json")).groups
+assert.deepEqual(new Set(lib.facets.movements),new Set(Object.keys(movements)))
+for(const [name,{events,aliases}] of Object.entries(movements)){
+  const linked=lib.eventsForMovement(name)
+  const songs=lib.filter("title",{movements:name})
+  assert.ok(songs.length>0,name)
+  assert.ok(events.every(event=>linked.includes(event)),name)
+  for(const query of [name,...aliases]){
+    const results=new Set(lib.filter("title",{query}))
+    assert.ok(songs.every(id=>results.has(id)),query)
+    for(const field of ["所属活动","关联活动"]){
+      const options=lib.searchOptions(field,query)
+      assert.ok(linked.every(event=>options.includes(event)),query+" "+field)
+    }
+  }
+}
+const sui=movements["岁岁今朝"].events
+assert.ok(sui.every(event=>lib.searchOptions("所属活动","岁").includes(event)))
+assert.deepEqual(lib.searchOptions("关联活动","岁家 春分"),["春分"])
+assert.ok(lib.searchOptions("所属活动","大炎").includes("将进酒先导 PV"))
+assert.ok(lib.searchOptions("所属活动","叙拉古").includes("十字路口"))
+assert.ok(!lib.searchOptions(db.title,"岁家").includes("春分"))
+assert.ok(!lib.options["所属活动"].includes("岁岁今朝"))
+assert.ok(lib.filter("mixed",{movements:"岁岁今朝",events:"春分"}).includes("125084"))
+assert.ok(lib.filter("title",{query:"岁家 春分"}).includes("514557"))
+assert.deepEqual(lib.searchOptions("所属活动","黄铁行动"),["危机合约·黄铁行动"])
+assert.equal(lib.searchOptions("所属活动","危机合约").length,18)
+assert.equal(lib.filter("title",{query:"危机合约"}).length,46)
+assert.equal(lib.capacity(["232226","880398"]),1)
+const movementCsv=lib.csv(["125084"])
+assert.ok(movementCsv.includes('"乐章"') && movementCsv.includes('"岁岁今朝"') && movementCsv.includes('"春分"'))
 for(const [preset] of lib.presets){
   const list=lib.filter("title",{preset})
   assert.ok(list.length>0,preset)
@@ -148,6 +179,9 @@ function one(id,mode,options={}){
   assert.ok(!g.canReplace)
   return quiz.request("start",g)
 }
+s=one("125084","fill")
+const spring=quiz.request("submit",{...s,answers:{[db.category]:["活动曲"],"所属活动":"岁家"}})
+assert.equal(spring.result.details.find(d=>d.label==="所属活动").points,0)
 s=one(endo,"title")
 assert.equal(quiz.request("submit",{...s,answers:{[db.title]:s.names.find(n=>n!==song.name)}}).total,0)
 s=one(endo,"fill")

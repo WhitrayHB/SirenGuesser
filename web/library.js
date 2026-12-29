@@ -2,10 +2,13 @@
 
 // Keep all data decisions here so shared packs, previews and the actual draw agree.
 function createLibrary(db, endpoint) {
-  const {songs, title, category, categories, groups} = db
+  const {songs, title, category, categories, groups, eventKeywords={}} = db
   const ids = Object.keys(songs)
   const modes = {title:"猜歌名",mixed:"猜信息",fill:"填充信息"}
   const norm = s => s.normalize("NFKC").toLowerCase().replace(/[\s·_\-’']/gu,"")
+  const tokens = s => s.trim().split(/\s+/).map(norm).filter(Boolean)
+  const eventFields = ["所属活动","关联活动"]
+  const hints = name => eventKeywords[name] || []
   const unique = values => [...new Set(values.filter(Boolean))]
   const sorted = values => unique(values).sort(new Intl.Collator("zh-CN",{numeric:true}).compare)
   const catalog = Object.create(null)
@@ -13,7 +16,7 @@ function createLibrary(db, endpoint) {
   for (const k of Object.keys(groups)) {
     options[k] = db.fixed[k] || sorted(ids.flatMap(id=>songs[id].fields?.[k] || []))
   }
-  const labels = {album:"专辑",release:"发行类型",events:"活动",cast:"MV 角色或组合",place:"播放位置",
+  const labels = {movements:"乐章",events:"活动",album:"专辑",release:"发行类型",cast:"MV 角色或组合",place:"播放位置",
     theme:"集成战略主题",ending:"对应结局",home:"首页场景",year:"发行年份",artists:"艺术家",credits:"制作与演出",tags:"资料标签",version:"曲目版本",source:"试听来源"}
   // Include new categories from the question data without a second field mapping.
   const known=new Set(["所属活动","关联活动","活动内播放位置","主题内播放位置","MV 角色或组合","集成战略主题","对应结局","首页场景"])
@@ -22,7 +25,7 @@ function createLibrary(db, endpoint) {
   for (const id of ids) {
     const s=songs[id], f=s.fields||{}, cats=f[category]||[]
     const facets={
-      album:[s.album],release:[s.release||"其他发行"],events:unique([...s.events,...(f["所属活动"]||[]),...(f["关联活动"]||[])]),
+      movements:s.movements||[],album:[s.album],release:[s.release||"其他发行"],events:unique([...s.events,...(f["所属活动"]||[]),...(f["关联活动"]||[])]),
       cast:unique([...s.cast,...(f["MV 角色或组合"]||[])]),
       place:[...(f["活动内播放位置"]||[]),...(f["主题内播放位置"]||[])],
       theme:f["集成战略主题"]||[],ending:f["对应结局"]||[],home:f["首页场景"]||[],
@@ -30,14 +33,26 @@ function createLibrary(db, endpoint) {
       artists:s.artists,version:[s.instrumental?"伴奏":"非伴奏"],source:[s.media.length?"有 PRTS 备用":"仅塞壬唱片"]
     }
     for(const k of additional)facets[k]=f[k]||[]
-    catalog[id]={cats,facets,search:norm([s.name,id,s.date,...cats,...s.stages,...Object.values(facets).flat()].join(" | "))}
-  }
-  for (const key of ["所属活动","关联活动"]) {
-    options[key]=sorted([...options[key],...ids.flatMap(id=>catalog[id].facets.events)])
+    const terms=[s.name,id,s.date,...cats,...s.stages,...Object.values(facets).flat(),...facets.events.flatMap(hints)]
+    catalog[id]={cats,facets,search:norm(terms.join(" | "))}
   }
   options["MV 角色或组合"]=sorted([...options["MV 角色或组合"],...ids.flatMap(id=>songs[id].cast)])
   const facets=Object.fromEntries(Object.keys(labels).map(k=>[k,sorted(ids.flatMap(id=>catalog[id].facets[k]))]))
   for(const k of Object.keys(labels))if(!facets[k].length)delete labels[k]
+  // Keep search hints separate from the actual values accepted by the scorer.
+  for(const field of eventFields)options[field]=facets.events
+  const eventIndex=new Map(facets.events.map(name=>[name,norm([name,...hints(name)].join(" | "))]))
+  function searchOptions(field,query){
+    if(!eventFields.includes(field)){
+      const key=norm(query)
+      return options[field].filter(name=>norm(name).includes(key))
+    }
+    const words=tokens(query)
+    return options[field].filter(name=>words.every(word=>eventIndex.get(name).includes(word)))
+  }
+  function eventsForMovement(movement){
+    return movement ? facets.events.filter(name=>hints(name)[0]===movement) : facets.events
+  }
   const presets=[
     ["all","全部曲目",()=>true],
     ["event","活动曲",t=>t.cats.includes(categories[0])],
@@ -55,7 +70,7 @@ function createLibrary(db, endpoint) {
   const eligible=(id,mode)=>Object.hasOwn(songs,id) && !!(endpoint || songs[id].media.length) && (mode==="title" || !!songs[id].fields)
   function matches(mode,spec={}) {
     const preset=presets.find(([k])=>k===spec.preset) || presets[0]
-    const words=(spec.query||"").trim().split(/\s+/).map(norm)
+    const words=tokens(spec.query||"")
     const filters=Object.keys(labels).filter(k=>spec[k])
     const cats=spec.categories||[]
     const base=spec.include ? unique(spec.include) : ids
@@ -94,15 +109,15 @@ function createLibrary(db, endpoint) {
       const str=String(value??"")
       return '"' + (/^\s*[=+\-@＝＋－＠\t\r\n]/.test(str)?"'":"")+str.replaceAll('"','""')+'"'
     }
-    const rows=[["CID","歌名","专辑","艺术家","分类","活动","MV 角色或组合","播放位置","集成战略主题","结局","首页场景","关卡","版本","发行类型","发行日期","制作与演出","标签",...additional,"官网"]]
+    const rows=[["CID","歌名","专辑","艺术家","分类","活动","MV 角色或组合","播放位置","集成战略主题","结局","首页场景","关卡","版本","发行类型","发行日期","制作与演出","标签","乐章",...additional,"官网"]]
     for(const id of list){
       const s=songs[id], {cats,facets:f}=catalog[id]
-      rows.push([id,s.name,s.album,f.artists,cats,f.events,f.cast,f.place,f.theme,f.ending,f.home,s.stages,f.version,f.release,s.date,f.credits,f.tags,...additional.map(k=>f[k]),
+      rows.push([id,s.name,s.album,f.artists,cats,f.events,f.cast,f.place,f.theme,f.ending,f.home,s.stages,f.version,f.release,s.date,f.credits,f.tags,f.movements,...additional.map(k=>f[k]),
         "https://monster-siren.hypergryph.com/music/"+id])
     }
     return "\uFEFF"+rows.map(row=>row.map(v=>quote(Array.isArray(v)?v.join("、"):v)).join(",")).join("\r\n")+"\r\n"
   }
   return {modes,labels,facets,options,ids,songs,categories,catalog,groups,presets,eligible,
-          filter,matches,capacity,describe,pack,unpack,csv,norm}
+          filter,matches,capacity,describe,pack,unpack,csv,norm,eventFields,searchOptions,eventsForMovement}
 }
 if(typeof module!=="undefined")module.exports=createLibrary

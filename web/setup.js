@@ -163,7 +163,7 @@ function editBank(){
     const excluded=new Set(spec.exclude)
     $('songList').innerHTML=matches.slice(page*pageSize,(page+1)*pageSize).map(id=>{
       const s=library.songs[id], item=library.catalog[id]
-      const subtitle=[s.album,...item.cats,...item.facets.cast].filter(Boolean).join(' · ')
+      const subtitle=[s.album,...item.cats,...item.facets.movements,...item.facets.cast].filter(Boolean).join(' · ')
       return '<label class="track"><input type="checkbox" value="'+id+'" '+(excluded.has(id)?'':'checked')+'>'+
         '<span><b>'+esc(s.name)+'</b><small>'+esc(subtitle)+'</small></span><small>'+id+'</small></label>'
     }).join('')||'<div class="empty">没有匹配的曲目。<br>请减少筛选条件或换一个预设题库。</div>'
@@ -180,16 +180,18 @@ function editBank(){
       (Object.keys(library.labels).filter(k=>spec[k]).length?' · 已筛选':'')
     drawPage()
   }
+  function facetOptions(key){
+    const values=key==='events'?library.eventsForMovement(spec.movements):library.facets[key]
+    return '<option value="">不限</option>'+values.map(v=>
+      '<option value="'+esc(v)+'" '+(v===spec[key]?'selected':'')+'>'+esc(v)+'</option>').join('')
+  }
   function resetControls(){
     $('basePreset').innerHTML=presetOptions(mode,spec,true)
     $('bankQuery').value=spec.query||''
     $('catFilters').innerHTML=library.categories.map(c=>'<label><input type="checkbox" value="'+esc(c)+'" '+
       (spec.categories?.includes(c)?'checked':'')+'><span>'+icon('check')+esc(c)+'</span></label>').join('')
-    $('facetFilters').innerHTML=Object.entries(library.labels).map(([k,label])=>{
-      const values=library.facets[k]
-      return '<label>'+esc(label)+'<select data-key="'+k+'"><option value="">不限</option>'+
-        values.map(v=>'<option value="'+esc(v)+'" '+(v===spec[k]?'selected':'')+'>'+esc(v)+'</option>').join('')+'</select></label>'
-    }).join('')
+    $('facetFilters').innerHTML=Object.entries(library.labels).map(([k,label])=>
+      '<label>'+esc(label)+'<select data-key="'+k+'">'+facetOptions(k)+'</select></label>').join('')
     $('moreFilters').open=Object.keys(library.labels).some(k=>spec[k])
     filter()
   }
@@ -213,7 +215,15 @@ function editBank(){
     spec.categories=Array.from($('catFilters').querySelectorAll(':checked'),el=>el.value)
     filter()
   }
-  $('facetFilters').onchange=e=>{spec[e.target.dataset.key]=e.target.value;filter()}
+  $('facetFilters').onchange=e=>{
+    const key=e.target.dataset.key
+    spec[key]=e.target.value
+    if(key==='movements'){
+      if(!library.eventsForMovement(spec.movements).includes(spec.events))delete spec.events
+      $('facetFilters').querySelector('[data-key="events"]').innerHTML=facetOptions('events')
+    }
+    filter()
+  }
   $('songList').onchange=e=>{
     const excluded=new Set(spec.exclude)
     if(e.target.checked)excluded.delete(e.target.value)
@@ -266,9 +276,9 @@ function fillControl(label){
     (value?'<button data-action="remove" data-field="'+esc(label)+'" aria-label="清除'+esc(label)+'">'+icon('close')+'</button>':'')+'</div>'
 }
 function openPicker(field){
-  const choices=library.options[field]
+  const placeholder=library.eventFields.includes(field)?'搜索活动、乐章或别称':'搜索'+field
   let items=[],cursor=0
-  showModal('选填'+esc(field),'<div class="findLine"><input type="search" id="find" autocomplete="off" role="combobox" aria-controls="suggestions" aria-autocomplete="list" aria-expanded="true" aria-label="搜索'+esc(field)+'" placeholder="搜索'+esc(field)+'"><span id="timeLeft"></span></div>'+
+  showModal('选填'+esc(field),'<div class="findLine"><input type="search" id="find" autocomplete="off" role="combobox" aria-controls="suggestions" aria-autocomplete="list" aria-expanded="true" aria-label="搜索'+esc(field)+'" placeholder="'+esc(placeholder)+'"><span id="timeLeft"></span></div>'+
     '<div id="found" role="status"></div><div id="suggestions" role="listbox" aria-label="'+esc(field)+'候选项"></div>')
   const input=$('find'), results=$('suggestions')
   function highlight(index){
@@ -291,7 +301,7 @@ function openPicker(field){
   }
   input.oninput=()=>{
     const query=library.norm(input.value)
-    items=choices.filter(v=>library.norm(v).includes(query))
+    items=library.searchOptions(field,input.value)
     $('found').textContent=items.length?'匹配 '+items.length+' 项 · 选择一项填入':'没有匹配项，请换个关键词'
     results.innerHTML=items.map((v,i)=>'<div role="option" aria-selected="false" id="choice'+i+'" data-pos="'+i+'">'+esc(v)+'</div>').join('')
     results.scrollTop=0
