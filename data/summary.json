@@ -1,0 +1,106 @@
+{
+  "counts": {
+    "msr_tracks": 946,
+    "msr_albums": 307,
+    "distinct_titles": 943,
+    "instrumental_suffix": 133,
+    "instrumentals_including_hints": 135,
+    "paired_instrumentals": 135,
+    "prts_game_rows": 633,
+    "game_rows_linked": 517,
+    "linked_game_cids": 505,
+    "game_match": {
+      "unlinked": 116,
+      "consistent": 478,
+      "title_review": 24,
+      "version_review": 15
+    },
+    "game_single_link_unique_title": 469,
+    "game_context_pool": 399,
+    "game_by_use": {
+      "战斗": 245,
+      "宣传片": 110,
+      "首页场景": 26,
+      "主界面": 110,
+      "其他": 28,
+      "地图": 17,
+      "剧情": 69,
+      "结算": 2,
+      "基建": 1
+    },
+    "with_stage_codes": 197,
+    "with_multiple_stage_codes": 181,
+    "with_home_scene_name": 26,
+    "boss_tag_in_battle": {
+      "title_candidate": 42,
+      "file": 55
+    },
+    "ep_rows": 174,
+    "ep_unique_matches": 172,
+    "ep_alias_matches": 2,
+    "ep_with_cast": 170,
+    "ep_single_cast_pool": 122,
+    "game_or_single_cast_pool": 518,
+    "release_categories": {
+      "游戏原声": 532,
+      "SP专辑": 29,
+      "动画原声": 78
+    },
+    "release_events": 533,
+    "extra_refs": {
+      "独立单曲": 177,
+      "外服单曲": 18,
+      "单曲": 11,
+      "季节单曲": 4,
+      "合作曲": 19,
+      "印象曲": 10,
+      "纪念曲": 26,
+      "动画主题歌": 8
+    }
+  },
+  "sources": {
+    "msr": {
+      "url": "https://monster-siren.hypergryph.com/api/songs",
+      "fetched_utc": "2026-12-28T14:48:59+00:00"
+    },
+    "albums": {
+      "url": "https://monster-siren.hypergryph.com/api/albums",
+      "fetched_utc": "2026-12-28T14:48:59+00:00"
+    },
+    "prts-html": {
+      "url": "https://prts.wiki/w/%E9%9F%B3%E4%B9%90%E9%89%B4%E8%B5%8F",
+      "fetched_utc": "2026-12-28T14:49:00+00:00"
+    },
+    "prts2": {
+      "url": "https://prts.wiki/api.php?action=parse&page=%E9%9F%B3%E4%B9%90%E9%89%B4%E8%B5%8F%2F%E6%B8%B8%E6%88%8F%E5%86%85%E9%9F%B3%E4%B9%90%E4%B8%80%E8%A7%88&prop=wikitext%7Crevid&format=json&formatversion=2",
+      "fetched_utc": "2026-12-28T14:49:42+00:00"
+    },
+    "prts-ep": {
+      "url": "https://prts.wiki/api.php?action=parse&page=%E8%A1%8D%E7%94%9F%E4%BD%9C%E5%93%81%2F%E9%9F%B3%E4%B9%90&prop=wikitext%7Crevid&format=json&formatversion=2",
+      "fetched_utc": "2026-12-28T14:54:37+00:00"
+    },
+    "ep": {
+      "url": "https://prts.wiki/api.php?action=parse&page=%E9%9F%B3%E4%B9%90%E9%89%B4%E8%B5%8F%2F%E7%8B%AC%E7%AB%8B%E5%8D%95%E6%9B%B2&prop=wikitext%7Crevid&format=json&formatversion=2",
+      "fetched_utc": "2026-12-28T14:54:37+00:00"
+    }
+  },
+  "wiki": {
+    "prts2": {
+      "page": "音乐鉴赏/游戏内音乐一览",
+      "revision": 457267,
+      "url": "https://prts.wiki/index.php?oldid=457267"
+    },
+    "prts-ep": {
+      "page": "衍生作品/音乐",
+      "revision": 460304,
+      "url": "https://prts.wiki/index.php?oldid=460304"
+    },
+    "ep": {
+      "page": "音乐鉴赏/独立单曲",
+      "revision": 460305,
+      "url": "https://prts.wiki/index.php?oldid=460305"
+    }
+  },
+  "credit": "PRTS 各页面贡献者。社区资料经抽取、整理与关联，适用 CC BY-NC-SA 4.0。曲目和游戏素材权利归各权利人，未包含音频。",
+  "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+}

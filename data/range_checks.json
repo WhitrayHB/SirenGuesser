@@ -1,0 +1,47 @@
+[
+  {
+    "cid": "232202",
+    "api_cors": null,
+    "http": 206,
+    "mime": "audio/mpeg",
+    "content_range": "bytes 65536-66559/7841325",
+    "bytes_read": 1024,
+    "media_cors": "*"
+  },
+  {
+    "cid": "514585",
+    "api_cors": null,
+    "http": 206,
+    "mime": "audio/mpeg",
+    "content_range": "bytes 65536-66559/8667885",
+    "bytes_read": 1024,
+    "media_cors": "*"
+  },
+  {
+    "cid": "125083",
+    "api_cors": null,
+    "http": 206,
+    "mime": "audio/wav",
+    "content_range": "bytes 65536-66559/52132928",
+    "bytes_read": 1024,
+    "media_cors": "*"
+  },
+  {
+    "cid": "953915",
+    "api_cors": null,
+    "http": 206,
+    "mime": "audio/mpeg",
+    "content_range": "bytes 65536-66559/8063345",
+    "bytes_read": 1024,
+    "media_cors": "*"
+  },
+  {
+    "cid": "779433",
+    "api_cors": null,
+    "http": 206,
+    "mime": "audio/mpeg",
+    "content_range": "bytes 65536-66559/7390125",
+    "bytes_read": 1024,
+    "media_cors": "*"
+  }
+]

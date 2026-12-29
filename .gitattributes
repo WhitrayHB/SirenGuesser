@@ -1,0 +1,10 @@
+* text=auto eol=lf
+*.php text eol=lf
+*.js text eol=lf
+*.py text eol=lf
+*.json text eol=lf
+*.html text eol=lf
+docs/index.html linguist-generated=true
+php/ids.php linguist-generated=true
+web/font.css linguist-generated=true
+data/*.json linguist-generated=true

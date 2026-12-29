@@ -1,0 +1,1001 @@
+{
+  "sys_act1bossrush": [
+    "https://static.prts.wiki/music/music/act1bossrush/m_sys_act1bossrush_combine.mp3"
+  ],
+  "boss1_act3autochess": [
+    "https://torappu.prts.wiki/assets/audio/music/act3autochess/m_boss1_act3autochess_loop.mp3"
+  ],
+  "boss2_act3autochess": [
+    "https://torappu.prts.wiki/assets/audio/music/act3autochess/m_boss2_act3autochess_loop.mp3"
+  ],
+  "sys_act3autochess": [
+    "https://torappu.prts.wiki/assets/audio/music/act3autochess/m_sys_act3autochess_loop.mp3"
+  ],
+  "bat_ccs_v2_1_b1": [
+    "https://static.prts.wiki/music/music/act1crisisv2/m_bat_ccs_v2_1_b1_loop.mp3"
+  ],
+  "sys_ccs_v2_1": [
+    "https://static.prts.wiki/music/music/act1crisisv2/m_sys_ccs_v2_1_loop.mp3"
+  ],
+  "bat_ccs_v2_2_b1": [
+    "https://static.prts.wiki/music/music/act1crisisv2_2/m_bat_ccs_v2_2_b1_combine.mp3"
+  ],
+  "bat_ccs_v2_2_b2": [
+    "https://static.prts.wiki/music/music/act1crisisv2_2/m_bat_ccs_v2_2_b2_combine.mp3"
+  ],
+  "sys_ccs_v2_2": [
+    "https://static.prts.wiki/music/music/act1crisisv2_2/m_sys_ccs_v2_2_loop.mp3"
+  ],
+  "bat_ccs_v2_3_b1": [
+    "https://torappu.prts.wiki/assets/audio/music/act1crisisv2_3/m_bat_ccs_v2_3_b1_loop.mp3"
+  ],
+  "sys_ccs_v2_3": [
+    "https://torappu.prts.wiki/assets/audio/music/act1crisisv2_3/m_sys_ccs_v2_3_loop.mp3"
+  ],
+  "sys_ccs_v2_4": [
+    "https://torappu.prts.wiki/assets/audio/music/act1crisisv2_4/m_sys_ccs_v2_4_loop.mp3"
+  ],
+  "bat_theresa": [
+    "https://torappu.prts.wiki/assets/audio/music/act1mainss/m_bat_theresa_loop.mp3"
+  ],
+  "bat_act1sandbox_01 bat_sandbox_1": [
+    "https://static.prts.wiki/music/music/act1sandbox/m_bat_act1sandbox_01_loop.mp3"
+  ],
+  "bat_act1sandbox_boss bat_sandbox_1_boss": [
+    "https://static.prts.wiki/music/music/act1sandbox/m_bat_act1sandbox_boss_loop.mp3"
+  ],
+  "bat_act1sandbox_collect bat_sandbox_1_collect": [
+    "https://static.prts.wiki/music/music/act1sandbox/m_bat_act1sandbox_collect_combine.mp3"
+  ],
+  "bat_act1sandbox_hunt bat_sandbox_1_hunt": [
+    "https://static.prts.wiki/music/music/act1sandbox/m_bat_act1sandbox_hunt_combine.mp3"
+  ],
+  "sys_act1sandbox_factory sys_sandbox_1_factory": [
+    "https://static.prts.wiki/music/music/act1sandbox/m_sys_act1sandbox_factory_loop.mp3"
+  ],
+  "sys_act1sandbox sys_sandbox_1": [
+    "https://static.prts.wiki/music/music/act1sandbox/m_sys_act1sandbox_loop.mp3"
+  ],
+  "sys_act1sandbox_map sys_sandbox_1_map": [
+    "https://static.prts.wiki/music/music/act1sandbox/m_sys_act1sandbox_map_loop.mp3"
+  ],
+  "sys_act1sandbox_mapboss sys_sandbox_1_mapboss": [
+    "https://static.prts.wiki/music/music/act1sandbox/m_sys_act1sandbox_mapboss_loop.mp3"
+  ],
+  "bat_act1vautochess": [
+    "https://torappu.prts.wiki/assets/audio/music/act1vautochess/m_bat_act1vautochess_loop.mp3"
+  ],
+  "bat_act3fun": [
+    "https://static.prts.wiki/music/music/act3fun/m_bat_act3fun_combine.mp3"
+  ],
+  "sys_act4fun": [
+    "https://static.prts.wiki/music/music/act4fun/m_sys_act4fun_combine.mp3"
+  ],
+  "sys_act4mainss": [
+    "https://torappu.prts.wiki/assets/audio/music/act4mainss/m_sys_act4mainss_loop.mp3"
+  ],
+  "sys_elitelounge_1": [
+    "https://torappu.prts.wiki/assets/audio/music/act4mainss/m_sys_elitelounge_1_loop.mp3"
+  ],
+  "avg_longmenbar": [
+    "https://static.prts.wiki/music/music/act5d0/m_avg_longmenbar_combine.mp3"
+  ],
+  "bat_chasing": [
+    "https://static.prts.wiki/music/music/act5d0/m_bat_chasing_combine.mp3"
+  ],
+  "bat_gorgeousdebut": [
+    "https://static.prts.wiki/music/music/act5d0/m_bat_gorgeousdebut_combine.mp3"
+  ],
+  "bat_kingmouse": [
+    "https://static.prts.wiki/music/music/act5d0/m_bat_kingmouse_combine.mp3"
+  ],
+  "sys_penguinlogistics": [
+    "https://static.prts.wiki/music/music/act5d0/m_sys_penguinlogistics_combine.mp3"
+  ],
+  "sys_ccs6": [
+    "https://static.prts.wiki/music/music/act6rune/sys_ccs6_combine.mp3"
+  ],
+  "sys_ccs7": [
+    "https://static.prts.wiki/music/music/act7rune/sys_ccs7_combine.mp3"
+  ],
+  "bat_ccs8_b1": [
+    "https://static.prts.wiki/music/music/act8rune/m_bat_ccs8_b1_combine.mp3"
+  ],
+  "sys_ccs8": [
+    "https://static.prts.wiki/music/music/act8rune/m_sys_ccs8_combine.mp3"
+  ],
+  "avg_batmeeting": [
+    "https://static.prts.wiki/music/music/act9d0d0/m_avg_batmeeting_combine.mp3"
+  ],
+  "avg_dignified": [
+    "https://static.prts.wiki/music/music/act9d0d0/m_avg_dignified_combine.mp3"
+  ],
+  "avg_exciting02": [
+    "https://static.prts.wiki/music/music/act9d0d0/m_avg_exciting02_combine.mp3"
+  ],
+  "avg_plot": [
+    "https://static.prts.wiki/music/music/act9d0d0/m_avg_plot_combine.mp3"
+  ],
+  "bat_exterminate": [
+    "https://static.prts.wiki/music/music/act9d0d0/m_bat_exterminate_combine.mp3"
+  ],
+  "bat_katzdale": [
+    "https://static.prts.wiki/music/music/act9d0d0/m_bat_katzdale_combine.mp3"
+  ],
+  "bat_sacrifice": [
+    "https://static.prts.wiki/music/music/act9d0d0/m_bat_sacrifice_combine.mp3"
+  ],
+  "bat_stranger": [
+    "https://static.prts.wiki/music/music/act9d0d0/m_bat_stranger_combine.mp3"
+  ],
+  "sys_w": [
+    "https://static.prts.wiki/music/music/act9d0d0/m_sys_w_combine.mp3"
+  ],
+  "bat_chernobog": [
+    "https://static.prts.wiki/music/music/act9d2d0/m_bat_chernobog_combine.mp3"
+  ],
+  "bat_kaltsitteam": [
+    "https://static.prts.wiki/music/music/act9d2d0/m_bat_kaltsitteam_combine.mp3"
+  ],
+  "bat_patriot": [
+    "https://static.prts.wiki/music/music/act9d2d0/m_bat_patriot_combine.mp3"
+  ],
+  "bat_patriotextra": [
+    "https://static.prts.wiki/music/music/act9d2d1/m_bat_patriotextra_combine.mp3"
+  ],
+  "sys_act9mini": [
+    "https://static.prts.wiki/music/music/act9mini/m_sys_act9mini.mp3"
+  ],
+  "bat_ccs9": [
+    "https://static.prts.wiki/music/music/act9rune/m_bat_ccs9_combine.mp3"
+  ],
+  "sys_ccs9": [
+    "https://static.prts.wiki/music/music/act9rune/m_sys_ccs9_combine.mp3"
+  ],
+  "sys_fivebears_3": [
+    "https://static.prts.wiki/music/music/act10d5d0/m_sys/m_sys_fivebears_3_loop.mp3"
+  ],
+  "bat_ccs10": [
+    "https://static.prts.wiki/music/music/act10rune/m_bat_ccs10_combine.mp3"
+  ],
+  "sys_ccs10": [
+    "https://static.prts.wiki/music/music/act10rune/m_sys_ccs10_combine.mp3"
+  ],
+  "bat_mudrock": [
+    "https://static.prts.wiki/music/music/act11d0d0/m_bat_mudrock_combine.mp3"
+  ],
+  "bat_rebel": [
+    "https://static.prts.wiki/music/music/act11d0d0/m_bat_rebel_combine.mp3"
+  ],
+  "sys_friend": [
+    "https://static.prts.wiki/music/music/act11d0d0/m_sys_friend_combine.mp3"
+  ],
+  "sys_ccs2": [
+    "https://static.prts.wiki/music/music/act11d5d0/m_sys_ccs2.mp3"
+  ],
+  "bat_ccs11": [
+    "https://static.prts.wiki/music/music/act11rune/m_bat_ccs11_combine.mp3"
+  ],
+  "bat_freezeassshou": [
+    "https://static.prts.wiki/music/music/act12d0d0/m_bat_freezeassshou_combine.mp3"
+  ],
+  "bat_imfxingback": [
+    "https://static.prts.wiki/music/music/act12d0d0/m_bat_imfxingback_combine.mp3"
+  ],
+  "bat_ironguy": [
+    "https://static.prts.wiki/music/music/act12d0d0/m_bat_ironguy_combine.mp3"
+  ],
+  "sys_dontmaketrouble": [
+    "https://static.prts.wiki/music/music/act12d0d0/m_sys_dontmaketrouble_combine.mp3"
+  ],
+  "bat_rglk0boss": [
+    "https://static.prts.wiki/music/music/act12d6d0/m_bat_rglk0boss_combine.mp3"
+  ],
+  "sys_rglk0": [
+    "https://static.prts.wiki/music/music/act12d6d0/m_sys_rglk0_combine.mp3"
+  ],
+  "sys_rglk0funny": [
+    "https://static.prts.wiki/music/music/act12d6d0/m_sys_rglk0funny_combine.mp3"
+  ],
+  "sys_rglk0suspective": [
+    "https://static.prts.wiki/music/music/act12d6d0/m_sys_rglk0suspective_combine.mp3"
+  ],
+  "bat_ccs12": [
+    "https://static.prts.wiki/music/music/act12rune/m_bat_ccs12_combine.mp3"
+  ],
+  "sys_ccs12": [
+    "https://static.prts.wiki/music/music/act12rune/m_sys_ccs12_combine.mp3"
+  ],
+  "bat_act12side_01": [
+    "https://static.prts.wiki/music/music/act12side/m_bat_act12side_01_combine.mp3"
+  ],
+  "bat_act12side_02": [
+    "https://static.prts.wiki/music/music/act12side/m_bat_act12side_02_combine.mp3"
+  ],
+  "bat_captan": [
+    "https://static.prts.wiki/music/music/act12side/m_bat_captan_combine.mp3"
+  ],
+  "sys_act12side": [
+    "https://static.prts.wiki/music/music/act12side/m_sys_act12side_combine.mp3"
+  ],
+  "sys_midautumn20": [
+    "https://static.prts.wiki/music/music/act13d0d0/m_sys_midautumn20.mp3"
+  ],
+  "sys_act01": [
+    "https://static.prts.wiki/music/music/act13d2d0/m_sys_act01_combine.mp3"
+  ],
+  "bat_corrosion": [
+    "https://static.prts.wiki/music/music/act13d5d0/m_bat_corrosion_combine.mp3"
+  ],
+  "bat_putrid": [
+    "https://static.prts.wiki/music/music/act13d5d0/m_bat_putrid_combine.mp3"
+  ],
+  "bat_warchaos": [
+    "https://static.prts.wiki/music/music/act13d5d0/m_bat_warchaos_combine.mp3"
+  ],
+  "sys_act13": [
+    "https://static.prts.wiki/music/music/act13d5d0/m_sys_act13_combine.mp3"
+  ],
+  "bat_bldkgt": [
+    "https://static.prts.wiki/music/music/act13side/m_bat_bldkgt_combine.mp3"
+  ],
+  "bat_kazimierz2_1": [
+    "https://static.prts.wiki/music/music/act13side/m_bat_kazimierz2_1_combine.mp3"
+  ],
+  "bat_kazimierz2_2": [
+    "https://static.prts.wiki/music/music/act13side/m_bat_kazimierz2_2_loop.mp3"
+  ],
+  "sys_kazimierz2": [
+    "https://static.prts.wiki/music/music/act13side/m_sys_kazimierz2_combine.mp3"
+  ],
+  "avg_chenandwei": [
+    "https://static.prts.wiki/music/music/act14d0d0/m_avg_chenandwei_combine.mp3"
+  ],
+  "avg_doubledragons": [
+    "https://static.prts.wiki/music/music/act14d0d0/m_avg_doubledragons_combine.mp3"
+  ],
+  "bat_industv2": [
+    "https://static.prts.wiki/music/music/act14d0d0/m_bat_industv2_combine.mp3"
+  ],
+  "bat_lostmemory": [
+    "https://static.prts.wiki/music/music/act14d0d0/m_bat_lostmemory_combine.mp3"
+  ],
+  "bat_mephistovariation": [
+    "https://static.prts.wiki/music/music/act14d0d0/m_bat_mephistovariation_combine.mp3"
+  ],
+  "bat_rosmontisteam": [
+    "https://static.prts.wiki/music/music/act14d0d0/m_bat_rosmontisteam_combine.mp3"
+  ],
+  "bat_shield": [
+    "https://static.prts.wiki/music/music/act14d0d0/m_bat_shield_combine.mp3"
+  ],
+  "bat_talulha": [
+    "https://static.prts.wiki/music/music/act14d0d0/m_bat_talulha_combine.mp3"
+  ],
+  "bat_talulhahard": [
+    "https://static.prts.wiki/music/music/act14d0d0/m_bat_talulhahard_combine.mp3"
+  ],
+  "sys_act14mini": [
+    "https://static.prts.wiki/music/music/act14mini/m_sys_act14mini_loop.mp3"
+  ],
+  "bat_blkswb": [
+    "https://static.prts.wiki/music/music/act14side/m_bat_blkswb_combine.mp3"
+  ],
+  "bat_kjerag_h": [
+    "https://static.prts.wiki/music/music/act14side/m_bat_kjerag_h_combine.mp3"
+  ],
+  "bat_kjerag_n": [
+    "https://static.prts.wiki/music/music/act14side/m_bat_kjerag_n_combine.mp3"
+  ],
+  "sys_kjerag": [
+    "https://static.prts.wiki/music/music/act14side/m_sys_kjerag_loop.mp3"
+  ],
+  "bat_imprisonment": [
+    "https://static.prts.wiki/music/music/act15d0d0/m_bat_imprisonment_combine.mp3"
+  ],
+  "bat_jakiller": [
+    "https://static.prts.wiki/music/music/act15d0d0/m_bat_jakiller_combine.mp3"
+  ],
+  "bat_prisonbreak": [
+    "https://static.prts.wiki/music/music/act15d0d0/m_bat_prisonbreak_combine.mp3"
+  ],
+  "sys_act15": [
+    "https://static.prts.wiki/music/music/act15d0d0/m_sys_act15_combine.mp3"
+  ],
+  "sys_act15main": [
+    "https://torappu.prts.wiki/assets/audio/music/act15main/m_sys_act15main_loop.mp3"
+  ],
+  "bat_bitw1": [
+    "https://static.prts.wiki/music/music/act15side/m_bat_bitw1_combine.mp3"
+  ],
+  "bat_bitw2": [
+    "https://static.prts.wiki/music/music/act15side/m_bat_bitw2_combine.mp3"
+  ],
+  "bat_sfsui": [
+    "https://static.prts.wiki/music/music/act15side/m_bat_sfsui_combine.mp3"
+  ],
+  "bat_awakening": [
+    "https://static.prts.wiki/music/music/act16d5d0/m_bat_awakening_combine.mp3"
+  ],
+  "bat_chuxi": [
+    "https://static.prts.wiki/music/music/act16d5d0/m_bat_chuxi_combine.mp3"
+  ],
+  "bat_duskdragon": [
+    "https://static.prts.wiki/music/music/act16d5d0/m_bat_duskdragon_combine.mp3"
+  ],
+  "bat_taoyuan": [
+    "https://static.prts.wiki/music/music/act16d5d0/m_bat_taoyuan_combine.mp3"
+  ],
+  "sys_act16": [
+    "https://static.prts.wiki/music/music/act16d5d0/m_sys_act16_loop.mp3"
+  ],
+  "sys_act16mini": [
+    "https://static.prts.wiki/music/music/act16mini/m_sys_act16mini_combine.mp3"
+  ],
+  "bat_act16side_01": [
+    "https://static.prts.wiki/music/music/act16side/m_bat_act16side_01_combine.mp3"
+  ],
+  "bat_martyr": [
+    "https://static.prts.wiki/music/music/act16side/m_bat_martyr_combine.mp3"
+  ],
+  "sys_act16side": [
+    "https://static.prts.wiki/music/music/act16side/m_sys_act16side_combine.mp3"
+  ],
+  "bat_essenceofevolution": [
+    "https://static.prts.wiki/music/music/act17d0d0/m_bat_essenceofevolution_combine.mp3"
+  ],
+  "bat_mutate": [
+    "https://static.prts.wiki/music/music/act17d0d0/m_bat_mutate_combine.mp3"
+  ],
+  "bat_seize": [
+    "https://static.prts.wiki/music/music/act17d0d0/m_bat_seize_combine.mp3"
+  ],
+  "sys_act17": [
+    "https://static.prts.wiki/music/music/act17d0d0/m_sys_act17_combine.mp3"
+  ],
+  "bat_multi1": [
+    "https://static.prts.wiki/music/music/act17d1d0/m_bat_multi1_combine.mp3"
+  ],
+  "bat_multi2": [
+    "https://static.prts.wiki/music/music/act17d1d0/m_bat_multi2_combine.mp3"
+  ],
+  "sys_multi": [
+    "https://static.prts.wiki/music/music/act17d1d0/m_sys_multi_combine.mp3"
+  ],
+  "bat_emperor": [
+    "https://static.prts.wiki/music/music/act17d7d0/m_bat_emperor_combine.wav"
+  ],
+  "sys_act17mini": [
+    "https://torappu.prts.wiki/assets/audio/music/act17mini/m_sys_act17mini_loop.mp3"
+  ],
+  "bat_act17side_01": [
+    "https://torappu.prts.wiki/assets/audio/music/act17side/m_bat_act17side_01_loop.mp3"
+  ],
+  "bat_act17side_02": [
+    "https://static.prts.wiki/music/music/act17side/m_bat_act17side_02_combine.mp3"
+  ],
+  "bat_act17side_03": [
+    "https://static.prts.wiki/music/music/act17side/m_bat_act17side_03_combine.mp3"
+  ],
+  "bat_dsdevr": [
+    "https://static.prts.wiki/music/music/act17side/m_bat_dsdevr_combine.mp3"
+  ],
+  "sys_act17side": [
+    "https://static.prts.wiki/music/music/act17side/m_sys_act17side_loop.mp3"
+  ],
+  "bat_empgrd": [
+    "https://static.prts.wiki/music/music/act18d0d0/m_bat_empgrd_combine.mp3"
+  ],
+  "bat_walkinthedust": [
+    "https://static.prts.wiki/music/music/act18d0d0/m_bat_walkinthedust_combine.mp3"
+  ],
+  "sys_act18d0d0": [
+    "https://static.prts.wiki/music/music/act18d0d0/m_sys_act18d0d0_combine.mp3"
+  ],
+  "bat_abyssalhunters": [
+    "https://static.prts.wiki/music/music/act18d3d0/m_bat_abyssalhunters_combine.mp3"
+  ],
+  "bat_church": [
+    "https://static.prts.wiki/music/music/act18d3d0/m_bat_church_combine.mp3"
+  ],
+  "sys_act18d3d0": [
+    "https://static.prts.wiki/music/music/act18d3d0/m_sys_act18d3d0_combine.mp3"
+  ],
+  "bat_ccs5": [
+    "https://static.prts.wiki/music/music/act18d5d0/m_bat_ccs5_combine.mp3"
+  ],
+  "sys_ccs5": [
+    "https://static.prts.wiki/music/music/act18d5d0/m_sys_ccs5_combine.mp3"
+  ],
+  "sys_act18mini": [
+    "https://torappu.prts.wiki/assets/audio/music/act18mini/m_sys_act18mini_loop.mp3"
+  ],
+  "bat_leithanien": [
+    "https://static.prts.wiki/music/music/act18side/m_bat_leithanien_combine.mp3"
+  ],
+  "bat_white_01": [
+    "https://static.prts.wiki/music/music/act18side/m_bat_white_01_combine.mp3"
+  ],
+  "sys_leithanien": [
+    "https://static.prts.wiki/music/music/act18side/m_sys_leithanien_combine.mp3"
+  ],
+  "sys_act19mini": [
+    "https://torappu.prts.wiki/assets/audio/music/act19mini/m_sys_act19mini_loop.mp3"
+  ],
+  "bat_act19side_01": [
+    "https://static.prts.wiki/music/music/act19side/m_bat_act19side_01_combine.mp3"
+  ],
+  "bat_bbrain": [
+    "https://static.prts.wiki/music/music/act19side/m_bat_bbrain_combine.mp3"
+  ],
+  "bat_act20side_01": [
+    "https://static.prts.wiki/music/music/act20side/m_bat_act20side_01_combine.mp3"
+  ],
+  "bat_act20side_02": [
+    "https://static.prts.wiki/music/music/act20side/m_bat_act20side_02_combine.mp3"
+  ],
+  "bat_minima": [
+    "https://static.prts.wiki/music/music/act20side/m_bat_minima_combine.mp3"
+  ],
+  "sys_act20side": [
+    "https://static.prts.wiki/music/music/act20side/m_sys_act20side_combine.mp3"
+  ],
+  "sys_act21mini": [
+    "https://torappu.prts.wiki/assets/audio/music/act21mini/m_sys_act21mini.mp3"
+  ],
+  "bat_act21side_01": [
+    "https://static.prts.wiki/music/music/act21side/m_bat_act21side_01_combine.mp3"
+  ],
+  "bat_wlfmster": [
+    "https://static.prts.wiki/music/music/act21side/m_bat_wlfmster_combine.mp3"
+  ],
+  "sys_act21side": [
+    "https://static.prts.wiki/music/music/act21side/m_sys_act21side_combine.mp3"
+  ],
+  "bat_ghosthunter01": [
+    "https://static.prts.wiki/music/music/act22d0d0/m_bat_ghosthunter01_combine.mp3"
+  ],
+  "bat_ghosthunter02": [
+    "https://static.prts.wiki/music/music/act22d0d0/m_bat_ghosthunter02_combine.mp3"
+  ],
+  "bat_act22side_01": [
+    "https://static.prts.wiki/music/music/act22side/m_bat_act22side_01_combine.mp3"
+  ],
+  "bat_ncrmcr": [
+    "https://static.prts.wiki/music/music/act22side/m_bat_ncrmcr_combine.mp3"
+  ],
+  "sys_act22side": [
+    "https://static.prts.wiki/music/music/act22side/m_sys_act22side_combine.mp3"
+  ],
+  "bat_act23side_01": [
+    "https://static.prts.wiki/music/music/act23side/m_bat_act23side_01_combine.mp3"
+  ],
+  "bat_act23side_02": [
+    "https://static.prts.wiki/music/music/act23side/m_bat_act23side_02_combine.mp3"
+  ],
+  "bat_ymmons": [
+    "https://static.prts.wiki/music/music/act23side/m_bat_ymmons_combine.mp3"
+  ],
+  "sys_act23side": [
+    "https://static.prts.wiki/music/music/act23side/m_sys_act23side_combine.mp3"
+  ],
+  "bat_act25side_01": [
+    "https://static.prts.wiki/music/music/act25side/m_bat_act25side_01_combine.mp3"
+  ],
+  "bat_cstlrs": [
+    "https://static.prts.wiki/music/music/act25side/m_bat_cstlrs_combine.mp3"
+  ],
+  "sys_act25side": [
+    "https://static.prts.wiki/music/music/act25side/m_sys_act25side_combine.mp3"
+  ],
+  "avg_cledub_sad": [
+    "https://static.prts.wiki/music/music/act26side/m_avg_cledub_sad.mp3"
+  ],
+  "bat_act26side": [
+    "https://static.prts.wiki/music/music/act26side/m_bat_act26side_combine.mp3"
+  ],
+  "bat_cledub": [
+    "https://static.prts.wiki/music/music/act26side/m_bat_cledub_combine.mp3"
+  ],
+  "sys_act26side": [
+    "https://static.prts.wiki/music/music/act26side/m_sys_act26side_combine.mp3"
+  ],
+  "bat_manfri_01": [
+    "https://static.prts.wiki/music/music/act27d0d0/m_bat_manfri_01_combine.mp3"
+  ],
+  "bat_manfri_02": [
+    "https://static.prts.wiki/music/music/act27d0d0/m_bat_manfri_02_combine.mp3"
+  ],
+  "bat_shatterpoint_01": [
+    "https://static.prts.wiki/music/music/act27d0d0/m_bat_shatterpoint_01_combine.mp3"
+  ],
+  "bat_shatterpoint_02": [
+    "https://static.prts.wiki/music/music/act27d0d0/m_bat_shatterpoint_02_combine.mp3"
+  ],
+  "bat_act27side_1": [
+    "https://static.prts.wiki/music/music/act27side/m_bat_act27side_1_combine.mp3"
+  ],
+  "bat_act27side_2": [
+    "https://static.prts.wiki/music/music/act27side/m_bat_act27side_2_combine.mp3"
+  ],
+  "sys_act27side_day": [
+    "https://static.prts.wiki/music/music/act27side/m_sys_act27side_day_loop.mp3"
+  ],
+  "sys_act27side_night": [
+    "https://static.prts.wiki/music/music/act27side/m_sys_act27side_night_combine.mp3"
+  ],
+  "bat_act28side": [
+    "https://static.prts.wiki/music/music/act28side/m_bat_act28side_combine.mp3"
+  ],
+  "bat_cliff": [
+    "https://static.prts.wiki/music/music/act28side/m_bat_cliff_combine.mp3"
+  ],
+  "sys_act28side": [
+    "https://static.prts.wiki/music/music/act28side/m_sys_act28side_combine.mp3"
+  ],
+  "act29side_bat1": [
+    "https://static.prts.wiki/music/music/act29side/m_act29side_bat1_loop.mp3"
+  ],
+  "act29side_bat2": [
+    "https://static.prts.wiki/music/music/act29side/m_act29side_bat2_loop.mp3"
+  ],
+  "act29side_sys": [
+    "https://static.prts.wiki/music/music/act29side/m_act29side_sys_combine.mp3"
+  ],
+  "avg_higherdimensionalspaces": [
+    "https://static.prts.wiki/music/music/act29side/m_avg_higherdimensionalspaces_loop.mp3"
+  ],
+  "bat_witchking_p1": [
+    "https://static.prts.wiki/music/music/act29side/m_bat_witchking_p1_combine.mp3"
+  ],
+  "bat_witchking_p2_normal": [
+    "https://static.prts.wiki/music/music/act29side/m_bat_witchking_p2_normal_loop.mp3"
+  ],
+  "act30side_bat": [
+    "https://static.prts.wiki/music/music/act30side/m_act30side_bat_loop.mp3"
+  ],
+  "act30side_sys": [
+    "https://static.prts.wiki/music/music/act30side/m_act30side_sys_loop.mp3"
+  ],
+  "act31side_bat2": [
+    "https://torappu.prts.wiki/assets/audio/music/act31side/m_act31side_bat2_loop.mp3"
+  ],
+  "act31side_sys": [
+    "https://static.prts.wiki/music/music/act31side/m_act31side_sys_combine.mp3"
+  ],
+  "bat_nanzhi": [
+    "https://static.prts.wiki/music/music/act31side/m_bat_nanzhi_loop.mp3"
+  ],
+  "bat_returntomist_01": [
+    "https://static.prts.wiki/music/music/act32d3d0/m_bat_returntomist_01_loop.mp3"
+  ],
+  "bat_returntomist_02": [
+    "https://static.prts.wiki/music/music/act32d3d0/m_bat_returntomist_02_loop.mp3"
+  ],
+  "act32side_bat": [
+    "https://static.prts.wiki/music/music/act32side/m_act32side_bat_combine.mp3"
+  ],
+  "act32side_sys": [
+    "https://static.prts.wiki/music/music/act32side/m_act32side_sys_loop.mp3"
+  ],
+  "bat_bolivarcaptain": [
+    "https://static.prts.wiki/music/music/act32side/m_bat_bolivarcaptain_loop.mp3"
+  ],
+  "act33side_sys": [
+    "https://static.prts.wiki/music/music/act33side/m_act33side_sys_combine.mp3"
+  ],
+  "bat_act33side": [
+    "https://static.prts.wiki/music/music/act33side/m_bat_act33side_combine.mp3"
+  ],
+  "bat_reminiscence": [
+    "https://static.prts.wiki/music/music/act33side/m_bat_reminiscence_loop.mp3"
+  ],
+  "act34side_sys": [
+    "https://torappu.prts.wiki/assets/audio/music/act34side/m_act34side_sys_loop.mp3"
+  ],
+  "bat_act34side": [
+    "https://torappu.prts.wiki/assets/audio/music/act34side/m_bat_act34side_loop.mp3"
+  ],
+  "bat_dsbish": [
+    "https://torappu.prts.wiki/assets/audio/music/act34side/m_bat_dsbish_loop.mp3"
+  ],
+  "bat_ancestor": [
+    "https://torappu.prts.wiki/assets/audio/music/act35side/m_bat_ancestor_loop.mp3"
+  ],
+  "bat2_act35side": [
+    "https://torappu.prts.wiki/assets/audio/music/act35side/m_bat2_act35side_loop.mp3"
+  ],
+  "sys_act36side": [
+    "https://torappu.prts.wiki/assets/audio/music/act36side/m_sys_act36side_loop.mp3"
+  ],
+  "bat_act37d0d0_01": [
+    "https://static.prts.wiki/music/music/act37d0d0/m_bat_act37d0d0_01_loop.mp3"
+  ],
+  "bat_act37d0d0_02": [
+    "https://static.prts.wiki/music/music/act37d0d0/m_bat_act37d0d0_02_loop.mp3"
+  ],
+  "bat_wdslm": [
+    "https://static.prts.wiki/music/music/act37d0d0/m_bat_wdslm_loop.mp3"
+  ],
+  "sys_act39side": [
+    "https://torappu.prts.wiki/assets/audio/music/act39side/m_sys_act39side_loop.mp3"
+  ],
+  "bat_wang": [
+    "https://torappu.prts.wiki/assets/audio/music/act40side/m_bat_wang.mp3"
+  ],
+  "bat1_act40side": [
+    "https://torappu.prts.wiki/assets/audio/music/act40side/m_bat1_act40side_loop.mp3"
+  ],
+  "sys_act40side": [
+    "https://torappu.prts.wiki/assets/audio/music/act40side/m_sys_act40side_loop.mp3"
+  ],
+  "bat_bonesstage1": [
+    "https://torappu.prts.wiki/assets/audio/music/act41side/m_bat_bonesstage1_loop.mp3"
+  ],
+  "act42side_bat1": [
+    "https://torappu.prts.wiki/assets/audio/music/act42side/m_act42side_bat1_loop.mp3"
+  ],
+  "act42side_bat2": [
+    "https://torappu.prts.wiki/assets/audio/music/act42side/m_act42side_bat2_loop.mp3"
+  ],
+  "act42side_sys": [
+    "https://torappu.prts.wiki/assets/audio/music/act42side/m_act42side_sys_loop.mp3"
+  ],
+  "bat_pope_p1": [
+    "https://torappu.prts.wiki/assets/audio/music/act42side/m_bat_pope_p1_loop.mp3"
+  ],
+  "bat_pope_p2": [
+    "https://torappu.prts.wiki/assets/audio/music/act42side/m_bat_pope_p2_loop.mp3"
+  ],
+  "bat_act43d0_1": [
+    "https://static.prts.wiki/music/music/act43d0/m_bat_act43d0_1_combine.mp3"
+  ],
+  "bat_act43d0_2": [
+    "https://static.prts.wiki/music/music/act43d0/m_bat_act43d0_2_combine.mp3"
+  ],
+  "bat_sanguinarch": [
+    "https://static.prts.wiki/music/music/act43d0/m_bat_sanguinarch_combine.mp3"
+  ],
+  "sys_act43side": [
+    "https://torappu.prts.wiki/assets/audio/music/act43side/m_sys_act43side_loop.mp3"
+  ],
+  "sys_act45side": [
+    "https://torappu.prts.wiki/assets/audio/music/act45side/m_sys_act45side_loop.mp3"
+  ],
+  "bat1_act46side": [
+    "https://torappu.prts.wiki/assets/audio/music/act46side/m_bat1_act46side_loop.mp3"
+  ],
+  "bat_xdagt": [
+    "https://torappu.prts.wiki/assets/audio/music/act46side/m_bat_xdagt_loop.mp3"
+  ],
+  "sys_act47side": [
+    "https://torappu.prts.wiki/assets/audio/music/act47side/m_sys_act47side_loop.mp3"
+  ],
+  "sys_act48side": [
+    "https://torappu.prts.wiki/assets/audio/music/act48side/m_sys_act48side_loop.mp3"
+  ],
+  "sys_act49side": [
+    "https://torappu.prts.wiki/assets/audio/music/act49side/m_sys_act49side_loop.mp3"
+  ],
+  "sys_act51side": [
+    "https://torappu.prts.wiki/assets/audio/music/act51side/m_sys_act51side_loop.mp3"
+  ],
+  "bat_agbmes": [
+    "https://torappu.prts.wiki/assets/audio/music/act53side/m_bat_agbmes_loop.mp3"
+  ],
+  "sys1_act53side": [
+    "https://torappu.prts.wiki/assets/audio/music/act53side/m_sys1_act53side_loop.mp3"
+  ],
+  "sys2_act53side": [
+    "https://torappu.prts.wiki/assets/audio/music/act53side/m_sys2_act53side_loop.mp3"
+  ],
+  "bat2_act55side": [
+    "https://torappu.prts.wiki/assets/audio/music/act55side/m_bat2_act55side_loop.mp3"
+  ],
+  "bat_bkdblksnk": [
+    "https://torappu.prts.wiki/assets/audio/music/act55side/m_bat_bkdblksnk_loop.mp3"
+  ],
+  "bat_bkdhlystp": [
+    "https://torappu.prts.wiki/assets/audio/music/act55side/m_bat_bkdhlystp_loop.mp3"
+  ],
+  "sys1_act55side": [
+    "https://torappu.prts.wiki/assets/audio/music/act55side/m_sys1_act55side_loop.mp3"
+  ],
+  "sys2_act55side": [
+    "https://torappu.prts.wiki/assets/audio/music/act55side/m_sys2_act55side_loop.mp3"
+  ],
+  "avg_aboutfuture": [
+    "https://torappu.prts.wiki/assets/audio/music/avg/m_avg_aboutfuture_loop.mp3"
+  ],
+  "avg_aegir": [
+    "https://torappu.prts.wiki/assets/audio/music/avg/m_avg_aegir_loop.mp3"
+  ],
+  "avg_avalanche": [
+    "https://torappu.prts.wiki/assets/audio/music/avg/m_avg_avalanche_loop.mp3"
+  ],
+  "avg_banshee": [
+    "https://torappu.prts.wiki/assets/audio/music/avg/m_avg_banshee_loop.mp3"
+  ],
+  "avg_barcarolle": [
+    "https://torappu.prts.wiki/assets/audio/music/avg/m_avg_barcarolle_loop.mp3"
+  ],
+  "avg_chasing": [
+    "https://torappu.prts.wiki/assets/audio/music/avg/m_avg_chasing_loop.mp3"
+  ],
+  "avg_chill": [
+    "https://torappu.prts.wiki/assets/audio/music/avg/m_avg_chill_loop.mp3"
+  ],
+  "avg_cityvibefull": [
+    "https://torappu.prts.wiki/assets/audio/music/avg/m_avg_cityvibefull_loop.mp3"
+  ],
+  "avg_creepy": [
+    "https://torappu.prts.wiki/assets/audio/music/avg/m_avg_creepy_loop.mp3"
+  ],
+  "avg_dailylifeofsargon": [
+    "https://torappu.prts.wiki/assets/audio/music/avg/m_avg_dailylifeofsargon_loop.mp3"
+  ],
+  "avg_darkduel": [
+    "https://torappu.prts.wiki/assets/audio/music/avg/m_avg_darkduel_loop.mp3"
+  ],
+  "avg_desolate": [
+    "https://static.prts.wiki/music/music/avg/m_avg_desolate_loop.mp3"
+  ],
+  "avg_destiny": [
+    "https://torappu.prts.wiki/assets/audio/music/avg/m_avg_destiny_loop.mp3"
+  ],
+  "avg_elegance": [
+    "https://torappu.prts.wiki/assets/audio/music/avg/m_avg_elegance_loop.mp3"
+  ],
+  "avg_finalrush": [
+    "https://torappu.prts.wiki/assets/audio/music/avg/m_avg_finalrush_loop.mp3"
+  ],
+  "avg_kjerag": [
+    "https://torappu.prts.wiki/assets/audio/music/avg/m_avg_kjerag_loop.mp3"
+  ],
+  "avg_ladderduel": [
+    "https://torappu.prts.wiki/assets/audio/music/avg/m_avg_ladderduel_loop.mp3"
+  ],
+  "avg_m03jojo": [
+    "https://torappu.prts.wiki/assets/audio/music/avg/m_avg_m03jojo_loop.mp3"
+  ],
+  "avg_m04ojo": [
+    "https://torappu.prts.wiki/assets/audio/music/avg/m_avg_m04ojo_loop.mp3"
+  ],
+  "avg_m08kiki": [
+    "https://torappu.prts.wiki/assets/audio/music/avg/m_avg_m08kiki_loop.mp3"
+  ],
+  "avg_m09serious": [
+    "https://torappu.prts.wiki/assets/audio/music/avg/m_avg_m09serious_loop.mp3"
+  ],
+  "avg_memory": [
+    "https://static.prts.wiki/music/music/avg/m_avg_memory_loop.mp3"
+  ],
+  "avg_minos_folk": [
+    "https://torappu.prts.wiki/assets/audio/music/avg/m_avg_minos_folk_loop.mp3"
+  ],
+  "avg_monastery_nomal": [
+    "https://static.prts.wiki/music/music/avg/m_avg_monastery_nomal.mp3"
+  ],
+  "avg_ouat": [
+    "https://torappu.prts.wiki/assets/audio/music/avg/m_avg_ouat_loop.mp3"
+  ],
+  "avg_pirate": [
+    "https://torappu.prts.wiki/assets/audio/music/avg/m_avg_pirate_loop.mp3"
+  ],
+  "avg_playful": [
+    "https://torappu.prts.wiki/assets/audio/music/avg/m_avg_playful_loop.mp3"
+  ],
+  "avg_reawakening": [
+    "https://torappu.prts.wiki/assets/audio/music/avg/m_avg_reawakening_loop.mp3"
+  ],
+  "avg_regainhope": [
+    "https://torappu.prts.wiki/assets/audio/music/avg/m_avg_regainhope_loop.mp3"
+  ],
+  "avg_resurrection": [
+    "https://torappu.prts.wiki/assets/audio/music/avg/m_avg_resurrection_loop.mp3"
+  ],
+  "avg_suilaststrick": [
+    "https://torappu.prts.wiki/assets/audio/music/avg/m_avg_suilaststrick_loop.mp3"
+  ],
+  "avg_tara": [
+    "https://torappu.prts.wiki/assets/audio/music/avg/m_avg_tara_loop.mp3"
+  ],
+  "avg_ursusdaily": [
+    "https://torappu.prts.wiki/assets/audio/music/avg/m_avg_ursusdaily_loop.mp3"
+  ],
+  "avg_ursusspecial": [
+    "https://torappu.prts.wiki/assets/audio/music/avg/m_avg_ursusspecial_loop.mp3"
+  ],
+  "avg_wheel": [
+    "https://torappu.prts.wiki/assets/audio/music/avg/m_avg_wheel_loop.mp3"
+  ],
+  "sys_act51sideinstrumental": [
+    "https://torappu.prts.wiki/assets/audio/music/avg/m_sys_act51sideinstrumental_loop.mp3"
+  ],
+  "bat_failed": [
+    "https://static.prts.wiki/music/music/beta1_180603/m_bat_failed_combine.mp3"
+  ],
+  "bat_indust": [
+    "https://static.prts.wiki/music/music/beta1_180603/m_bat_indust_combine.mp3"
+  ],
+  "bat_victory": [
+    "https://static.prts.wiki/music/music/beta1_180603/m_bat_victory_combine.mp3"
+  ],
+  "sys_void": [
+    "https://static.prts.wiki/music/music/beta1_180603/m_sys_void_combine.mp3"
+  ],
+  "bat_escapebattle": [
+    "https://static.prts.wiki/music/music/beta2_180603/m_bat_escapebattle_combine.mp3"
+  ],
+  "bat_frostnova": [
+    "https://static.prts.wiki/music/music/beta2_180603/m_bat_frostnova_combine.mp3"
+  ],
+  "dia_escape": [
+    "https://static.prts.wiki/music/music/beta2_180603/m_dia_escape_combine.mp3"
+  ],
+  "dia_nightoflongmen": [
+    "https://static.prts.wiki/music/music/beta2_180603/m_dia_nightoflongmen_combine.mp3"
+  ],
+  "bat_longmenbatimp": [
+    "https://static.prts.wiki/music/music/beta3_181101/m_bat_longmenbatimp_combine.mp3"
+  ],
+  "dia_newhope01": [
+    "https://static.prts.wiki/music/music/beta3_181101/m_dia_newhope01_combine.mp3"
+  ],
+  "dia_newhope02": [
+    "https://static.prts.wiki/music/music/beta3_181101/m_dia_newhope02_combine.mp3"
+  ],
+  "sys_lab": [
+    "https://static.prts.wiki/music/music/beta3_181101/m_sys_lab_combine.mp3"
+  ],
+  "sys_science": [
+    "https://static.prts.wiki/music/music/beta3_181101/m_sys_science_combine.mp3"
+  ],
+  "furniture_audioplayer": [
+    "https://torappu.prts.wiki/assets/audio/music/external/furniture_audioplayer.mp3"
+  ],
+  "furniture_bgm_01": [
+    "https://torappu.prts.wiki/assets/audio/music/external/furniture_bgm_01.mp3"
+  ],
+  "bat_longmenbatboss": [
+    "https://static.prts.wiki/music/music/obt/m_bat_longmenbatboss_combine.mp3"
+  ],
+  "sys_alive": [
+    "https://static.prts.wiki/music/music/obt/m_sys_alive_combine.mp3"
+  ],
+  "sys_ddd sys_fesready": [
+    "https://static.prts.wiki/music/music/obt/m_sys_ddd_combine.mp3"
+  ],
+  "sys_recalrune_reward1": [
+    "https://torappu.prts.wiki/assets/audio/music/recalrune/m_sys_recalrune_reward1_loop.mp3"
+  ],
+  "sys_recalrune_reward2": [
+    "https://torappu.prts.wiki/assets/audio/music/recalrune/m_sys_recalrune_reward2_loop.mp3"
+  ],
+  "avg_rglk1secretevent": [
+    "https://static.prts.wiki/music/music/rogue_1/m_avg_rglk1secretevent_loop.mp3"
+  ],
+  "bat_cswrtr": [
+    "https://static.prts.wiki/music/music/rogue_1/m_bat_cswrtr_combine.mp3"
+  ],
+  "bat_rglk1csghost": [
+    "https://static.prts.wiki/music/music/rogue_1/m_bat_rglk1csghost_combine.mp3"
+  ],
+  "bat_rglk1normal1": [
+    "https://static.prts.wiki/music/music/rogue_1/m_bat_rglk1normal1_combine.mp3"
+  ],
+  "bat_rglk1normal2": [
+    "https://static.prts.wiki/music/music/rogue_1/m_bat_rglk1normal2_combine.mp3"
+  ],
+  "bat_rglk1phantomcastle": [
+    "https://static.prts.wiki/music/music/rogue_1/m_bat_rglk1phantomcastle_combine.mp3"
+  ],
+  "sys_rglk1distortmap": [
+    "https://static.prts.wiki/music/music/rogue_1/m_sys_rglk1distortmap_combine.mp3"
+  ],
+  "sys_rglk1phantomcastle": [
+    "https://static.prts.wiki/music/music/rogue_1/m_sys_rglk1phantomcastle_combine.mp3"
+  ],
+  "sys_rglk1secretstage": [
+    "https://static.prts.wiki/music/music/rogue_1/m_sys_rglk1secretstage_loop.mp3"
+  ],
+  "sys_rglk1shop": [
+    "https://static.prts.wiki/music/music/rogue_1/m_sys_rglk1shop_combine.mp3"
+  ],
+  "bat_rglk2boss1": [
+    "https://static.prts.wiki/music/music/rogue_2/m_bat_rglk2boss1_combine.mp3"
+  ],
+  "bat_rglk2boss3": [
+    "https://static.prts.wiki/music/music/rogue_2/m_bat_rglk2boss3_combine.mp3"
+  ],
+  "bat_rglk2normal1": [
+    "https://static.prts.wiki/music/music/rogue_2/m_bat_rglk2normal1_combine.mp3"
+  ],
+  "bat_rglk2normal2": [
+    "https://static.prts.wiki/music/music/rogue_2/m_bat_rglk2normal2_combine.mp3"
+  ],
+  "sys_rglk2shop": [
+    "https://static.prts.wiki/music/music/rogue_2/m_sys_rglk2shop_loop.mp3"
+  ],
+  "sys_rglk2theme1": [
+    "https://static.prts.wiki/music/music/rogue_2/m_sys_rglk2theme1_loop.mp3"
+  ],
+  "sys_rglk2theme1distort": [
+    "https://static.prts.wiki/music/music/rogue_2/m_sys_rglk2theme1distort_loop.mp3"
+  ],
+  "sys_rglk2theme2": [
+    "https://static.prts.wiki/music/music/rogue_2/m_sys_rglk2theme2_loop.mp3"
+  ],
+  "sys_rglk2theme2distort": [
+    "https://static.prts.wiki/music/music/rogue_2/m_sys_rglk2theme2distort_loop.mp3"
+  ],
+  "sys_rglk2whisper": [
+    "https://static.prts.wiki/music/music/rogue_2/m_sys_rglk2whisper_loop.mp3"
+  ],
+  "sys_rglk2whisperdistort": [
+    "https://static.prts.wiki/music/music/rogue_2/m_sys_rglk2whisperdistort_loop.mp3"
+  ],
+  "bat_rglk3DLC": [
+    "https://static.prts.wiki/music/music/rogue_3/m_bat_rglk3DLC_combine.mp3"
+  ],
+  "bat_rouge3_1": [
+    "https://static.prts.wiki/music/music/rogue_3/m_bat_rouge3_1_combine.mp3"
+  ],
+  "bat_rouge3_2": [
+    "https://static.prts.wiki/music/music/rogue_3/m_bat_rouge3_2_combine.mp3"
+  ],
+  "bat_rouge3_3": [
+    "https://static.prts.wiki/music/music/rogue_3/m_bat_rouge3_3_combine.mp3"
+  ],
+  "bat_rouge3boss1": [
+    "https://static.prts.wiki/music/music/rogue_3/m_bat_rouge3boss1_combine.mp3"
+  ],
+  "bat_rouge3boss2": [
+    "https://static.prts.wiki/music/music/rogue_3/m_bat_rouge3boss2_combine.mp3"
+  ],
+  "bat_rouge3boss3": [
+    "https://static.prts.wiki/music/music/rogue_3/m_bat_rouge3boss3_combine.mp3"
+  ],
+  "sys_rogue3_theme_alter": [
+    "https://static.prts.wiki/music/music/rogue_3/m_sys_rouge3_theme_alter_combine.mp3"
+  ],
+  "sys_rogue3_theme_distort": [
+    "https://static.prts.wiki/music/music/rogue_3/m_sys_rouge3_theme_distort_loop.mp3"
+  ],
+  "sys_rouge3_theme2": [
+    "https://static.prts.wiki/music/music/rogue_3/m_sys_rouge3_theme2_combine.mp3"
+  ],
+  "sys_rouge4_theme4": [
+    "https://torappu.prts.wiki/assets/audio/music/rogue_4/m_sys_rouge4_theme4_loop.mp3"
+  ],
+  "sys_rouge5_theme1": [
+    "https://torappu.prts.wiki/assets/audio/music/rogue_5/m_sys_rouge5_theme1_loop.mp3"
+  ],
+  "sys_rouge5_theme3": [
+    "https://torappu.prts.wiki/assets/audio/music/rogue_5/m_sys_rouge5_theme3_loop.mp3"
+  ],
+  "mirage_sandbox_1": [
+    "https://static.prts.wiki/music/music/sandbox_1/m_mirage_sandbox_1_combine.mp3"
+  ],
+  "bat_sandbox_2_boss": [
+    "https://torappu.prts.wiki/assets/audio/music/sandbox_2/m_bat_sandbox_2_boss_loop.mp3"
+  ],
+  "sys_sandbox_2_main2": [
+    "https://torappu.prts.wiki/assets/audio/music/sandbox_2/m_sys_sandbox_2_main2_loop.mp3"
+  ],
+  "sys_sandbox_2_rest": [
+    "https://torappu.prts.wiki/assets/audio/music/sandbox_2/m_sys_sandbox_2_rest_loop.mp3"
+  ],
+  "avg_frostnovadie": [
+    "https://static.prts.wiki/music/music/static/m_avg/m_avg_frostnovadie_combine.mp3"
+  ],
+  "bat_frostnovaevolution": [
+    "https://static.prts.wiki/music/music/static/m_bat/m_bat_frostnovaevolution_combine.mp3"
+  ],
+  "bat_snowmonster": [
+    "https://static.prts.wiki/music/music/static/m_bat/m_bat_snowmonster_combine.mp3"
+  ],
+  "sys_cerberus": [
+    "https://static.prts.wiki/music/music/v007/m_sys/m_sys_cerberus_combine.mp3"
+  ]
+}

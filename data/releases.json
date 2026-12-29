@@ -1,0 +1,1140 @@
+[
+  {
+    "title": "明日方舟OST1",
+    "albumCid": "4527",
+    "category": "游戏原声",
+    "events": [],
+    "match": "unique_title"
+  },
+  {
+    "title": "明日方舟OST2",
+    "albumCid": "2469",
+    "category": "游戏原声",
+    "events": [],
+    "match": "unique_title"
+  },
+  {
+    "title": "明日方舟OST3",
+    "albumCid": "9399",
+    "category": "游戏原声",
+    "events": [],
+    "match": "unique_title"
+  },
+  {
+    "title": "明日方舟OST4",
+    "albumCid": "8939",
+    "category": "游戏原声",
+    "events": [],
+    "match": "unique_title"
+  },
+  {
+    "title": "慈悲灯塔OST",
+    "albumCid": "7772",
+    "category": "游戏原声",
+    "events": [],
+    "match": "unique_title"
+  },
+  {
+    "title": "明日方舟OST5",
+    "albumCid": "0239",
+    "category": "游戏原声",
+    "events": [],
+    "match": "unique_title"
+  },
+  {
+    "title": "反常光谱OST",
+    "albumCid": "2443",
+    "category": "游戏原声",
+    "events": [],
+    "match": "unique_title"
+  },
+  {
+    "title": "相变临界OST",
+    "albumCid": "4507",
+    "category": "游戏原声",
+    "events": [],
+    "match": "unique_title"
+  },
+  {
+    "title": "骑兵与猎人OST",
+    "albumCid": "3894",
+    "category": "游戏原声",
+    "events": [
+      "骑兵与猎人"
+    ],
+    "match": "unique_title"
+  },
+  {
+    "title": "火蓝之心原声带",
+    "albumCid": "8947",
+    "category": "游戏原声",
+    "events": [
+      "火蓝之心"
+    ],
+    "match": "unique_title"
+  },
+  {
+    "title": "喧闹法则OST",
+    "albumCid": "6666",
+    "category": "游戏原声",
+    "events": [
+      "喧闹法则"
+    ],
+    "match": "unique_title"
+  },
+  {
+    "title": "生于黑夜OST",
+    "albumCid": "7777",
+    "category": "游戏原声",
+    "events": [
+      "生于黑夜"
+    ],
+    "match": "unique_title"
+  },
+  {
+    "title": "沃伦姆德的薄暮OST",
+    "albumCid": "5101",
+    "category": "游戏原声",
+    "events": [
+      "沃伦姆德的薄暮"
+    ],
+    "match": "unique_title"
+  },
+  {
+    "title": "密林悍将归来OST",
+    "albumCid": "3893",
+    "category": "游戏原声",
+    "events": [
+      "密林悍将归来"
+    ],
+    "match": "unique_title"
+  },
+  {
+    "title": "玛莉娅·临光OST",
+    "albumCid": "8938",
+    "category": "游戏原声",
+    "events": [
+      "玛莉娅·临光"
+    ],
+    "match": "unique_title"
+  },
+  {
+    "title": "孤岛风云OST",
+    "albumCid": "2451",
+    "category": "游戏原声",
+    "events": [
+      "孤岛风云"
+    ],
+    "match": "unique_title"
+  },
+  {
+    "title": "画中人OST",
+    "albumCid": "1026",
+    "category": "游戏原声",
+    "events": [
+      "画中人"
+    ],
+    "match": "unique_title"
+  },
+  {
+    "title": "源石尘行动OST",
+    "albumCid": "8948",
+    "category": "游戏原声",
+    "events": [
+      "源石尘行动"
+    ],
+    "match": "unique_title"
+  },
+  {
+    "title": "遗尘漫步OST",
+    "albumCid": "0245",
+    "category": "游戏原声",
+    "events": [
+      "遗尘漫步"
+    ],
+    "match": "unique_title"
+  },
+  {
+    "title": "Under Tides",
+    "albumCid": "0259",
+    "category": "游戏原声",
+    "events": [
+      "覆潮之下"
+    ],
+    "match": "unique_title"
+  },
+  {
+    "title": "覆潮之下OST",
+    "albumCid": "4510",
+    "category": "游戏原声",
+    "events": [
+      "覆潮之下"
+    ],
+    "match": "unique_title"
+  },
+  {
+    "title": "多索雷斯假日OST",
+    "albumCid": "4529",
+    "category": "游戏原声",
+    "events": [
+      "多索雷斯假日"
+    ],
+    "match": "unique_title"
+  },
+  {
+    "title": "长夜临光OST",
+    "albumCid": "4528",
+    "category": "游戏原声",
+    "events": [
+      "长夜临光"
+    ],
+    "match": "unique_title"
+  },
+  {
+    "title": "风雪过境OST",
+    "albumCid": "4513",
+    "category": "游戏原声",
+    "events": [
+      "风雪过境"
+    ],
+    "match": "unique_title"
+  },
+  {
+    "title": "将进酒OST",
+    "albumCid": "0247",
+    "category": "游戏原声",
+    "events": [
+      "将进酒"
+    ],
+    "match": "unique_title"
+  },
+  {
+    "title": "吾导先路OST",
+    "albumCid": "6667",
+    "category": "游戏原声",
+    "events": [
+      "吾导先路"
+    ],
+    "match": "unique_title"
+  },
+  {
+    "title": "愚人号OST",
+    "albumCid": "4520",
+    "category": "游戏原声",
+    "events": [
+      "愚人号"
+    ],
+    "match": "unique_title"
+  },
+  {
+    "title": "尘影余音OST",
+    "albumCid": "9398",
+    "category": "游戏原声",
+    "events": [
+      "尘影余音"
+    ],
+    "match": "unique_title"
+  },
+  {
+    "title": "绿野幻梦OST",
+    "albumCid": "8940",
+    "category": "游戏原声",
+    "events": [
+      "绿野幻梦"
+    ],
+    "match": "unique_title"
+  },
+  {
+    "title": "理想城：长夏狂欢季OST",
+    "albumCid": "3806",
+    "category": "游戏原声",
+    "events": [
+      "理想城：长夏狂欢季"
+    ],
+    "match": "unique_title"
+  },
+  {
+    "title": "叙拉古人OST",
+    "albumCid": "3896",
+    "category": "游戏原声",
+    "events": [
+      "叙拉古人"
+    ],
+    "match": "unique_title"
+  },
+  {
+    "title": "照我以火OST",
+    "albumCid": "7770",
+    "category": "游戏原声",
+    "events": [
+      "照我以火"
+    ],
+    "match": "unique_title"
+  },
+  {
+    "title": "登临意OST",
+    "albumCid": "8930",
+    "category": "游戏原声",
+    "events": [
+      "登临意"
+    ],
+    "match": "unique_title"
+  },
+  {
+    "title": "孤星OST",
+    "albumCid": "2450",
+    "category": "游戏原声",
+    "events": [
+      "孤星"
+    ],
+    "match": "unique_title"
+  },
+  {
+    "title": "空想花庭OST",
+    "albumCid": "0244",
+    "category": "游戏原声",
+    "events": [
+      "空想花庭"
+    ],
+    "match": "unique_title"
+  },
+  {
+    "title": "火山旅梦OST",
+    "albumCid": "7775",
+    "category": "游戏原声",
+    "events": [
+      "火山旅梦"
+    ],
+    "match": "unique_title"
+  },
+  {
+    "title": "不义之财OST",
+    "albumCid": "1022",
+    "category": "游戏原声",
+    "events": [
+      "不义之财"
+    ],
+    "match": "unique_title"
+  },
+  {
+    "title": "崔林特尔梅之金OST",
+    "albumCid": "3890",
+    "category": "游戏原声",
+    "events": [
+      "崔林特尔梅之金"
+    ],
+    "match": "unique_title"
+  },
+  {
+    "title": "银心湖列车OST",
+    "albumCid": "7773",
+    "category": "游戏原声",
+    "events": [
+      "银心湖列车"
+    ],
+    "match": "unique_title"
+  },
+  {
+    "title": "怀黍离OST",
+    "albumCid": "8933",
+    "category": "游戏原声",
+    "events": [
+      "怀黍离"
+    ],
+    "match": "unique_title"
+  },
+  {
+    "title": "水晶箭行动OST",
+    "albumCid": "3898",
+    "category": "游戏原声",
+    "events": [
+      "水晶箭行动"
+    ],
+    "match": "unique_title"
+  },
+  {
+    "title": "巴别塔OST",
+    "albumCid": "1029",
+    "category": "游戏原声",
+    "events": [
+      "巴别塔"
+    ],
+    "match": "unique_title"
+  },
+  {
+    "title": "生路OST",
+    "albumCid": "2455",
+    "category": "游戏原声",
+    "events": [
+      "生路"
+    ],
+    "match": "unique_title"
+  },
+  {
+    "title": "太阳甩在身后OST",
+    "albumCid": "5196",
+    "category": "游戏原声",
+    "events": [
+      "太阳甩在身后"
+    ],
+    "match": "unique_title"
+  },
+  {
+    "title": "泰拉饭OST",
+    "albumCid": "8927",
+    "category": "游戏原声",
+    "events": [
+      "泰拉饭"
+    ],
+    "match": "unique_title"
+  },
+  {
+    "title": "揭幕者们OST",
+    "albumCid": "3882",
+    "category": "游戏原声",
+    "events": [
+      "揭幕者们"
+    ],
+    "match": "unique_title"
+  },
+  {
+    "title": "出苍白海OST",
+    "albumCid": null,
+    "category": "游戏原声",
+    "events": [
+      "出苍白海"
+    ],
+    "match": "unlinked"
+  },
+  {
+    "title": "相见欢OST",
+    "albumCid": "0230",
+    "category": "游戏原声",
+    "events": [
+      "相见欢"
+    ],
+    "match": "unique_title"
+  },
+  {
+    "title": "挽歌燃烧殆尽OST",
+    "albumCid": "7767",
+    "category": "游戏原声",
+    "events": [
+      "挽歌燃烧殆尽"
+    ],
+    "match": "unique_title"
+  },
+  {
+    "title": "众生行记OST",
+    "albumCid": "5193",
+    "category": "游戏原声",
+    "events": [
+      "众生行记"
+    ],
+    "match": "unique_title"
+  },
+  {
+    "title": "红丝绒OST",
+    "albumCid": "2445",
+    "category": "游戏原声",
+    "events": [
+      "红丝绒"
+    ],
+    "match": "unique_title"
+  },
+  {
+    "title": "墟OST",
+    "albumCid": "4501",
+    "category": "游戏原声",
+    "events": [
+      "墟"
+    ],
+    "match": "unique_title"
+  },
+  {
+    "title": "无忧梦呓OST",
+    "albumCid": "2444",
+    "category": "游戏原声",
+    "events": [
+      "无忧梦呓"
+    ],
+    "match": "unique_title"
+  },
+  {
+    "title": "雪山降临1101 OST",
+    "albumCid": "8922",
+    "category": "游戏原声",
+    "events": [
+      "雪山降临1101"
+    ],
+    "match": "unique_title"
+  },
+  {
+    "title": "未许之地OST",
+    "albumCid": "7763",
+    "category": "游戏原声",
+    "events": [
+      "未许之地"
+    ],
+    "match": "unique_title"
+  },
+  {
+    "title": "雅赛努斯复仇记OST",
+    "albumCid": "0235",
+    "category": "游戏原声",
+    "events": [
+      "雅赛努斯复仇记"
+    ],
+    "match": "unique_title"
+  },
+  {
+    "title": "辞岁行OST",
+    "albumCid": "2442",
+    "category": "游戏原声",
+    "events": [
+      "辞岁行"
+    ],
+    "match": "unique_title"
+  },
+  {
+    "title": "人们，我们OST",
+    "albumCid": "8920",
+    "category": "游戏原声",
+    "events": [
+      "人们，我们"
+    ],
+    "match": "unique_title"
+  },
+  {
+    "title": "直到大地变成一颗酸橙OST",
+    "albumCid": "8928",
+    "category": "游戏原声",
+    "events": [
+      "直到大地变成一颗酸橙"
+    ],
+    "match": "unique_title"
+  },
+  {
+    "title": "月行水上OST",
+    "albumCid": "7760",
+    "category": "游戏原声",
+    "events": [
+      "月行水上"
+    ],
+    "match": "alias"
+  },
+  {
+    "title": "昨日海OST",
+    "albumCid": "8913",
+    "category": "游戏原声",
+    "events": [
+      "昨日海"
+    ],
+    "match": "unique_title"
+  },
+  {
+    "title": "时间啊，向前！OST",
+    "albumCid": "9369",
+    "category": "游戏原声",
+    "events": [
+      "时间啊，向前！"
+    ],
+    "match": "alias"
+  },
+  {
+    "title": "星星不愿入睡OST",
+    "albumCid": "0226",
+    "category": "游戏原声",
+    "events": [
+      "星星不愿入睡"
+    ],
+    "match": "unique_title"
+  },
+  {
+    "title": "Rewinding Breeze",
+    "albumCid": "3800",
+    "category": "游戏原声",
+    "events": [
+      "踏寻往昔之风"
+    ],
+    "match": "unique_title"
+  },
+  {
+    "title": "红松林OST",
+    "albumCid": "9389",
+    "category": "游戏原声",
+    "events": [
+      "红松林"
+    ],
+    "match": "unique_title"
+  },
+  {
+    "title": "阴云火花OST",
+    "albumCid": "5102",
+    "category": "游戏原声",
+    "events": [
+      "阴云火花"
+    ],
+    "match": "unique_title"
+  },
+  {
+    "title": "未尽篇章OST",
+    "albumCid": "6665",
+    "category": "游戏原声",
+    "events": [
+      "未尽篇章"
+    ],
+    "match": "unique_title"
+  },
+  {
+    "title": "日暮寻路OST",
+    "albumCid": "1024",
+    "category": "游戏原声",
+    "events": [
+      "日暮寻路"
+    ],
+    "match": "unique_title"
+  },
+  {
+    "title": "春分OST",
+    "albumCid": "5104",
+    "category": "游戏原声",
+    "events": [
+      "春分"
+    ],
+    "match": "unique_title"
+  },
+  {
+    "title": "去咧嘴谷OST",
+    "albumCid": "3899",
+    "category": "游戏原声",
+    "events": [
+      "去咧嘴谷"
+    ],
+    "match": "unique_title"
+  },
+  {
+    "title": "我们明日见OST",
+    "albumCid": "4504",
+    "category": "游戏原声",
+    "events": [
+      "我们明日见"
+    ],
+    "match": "unique_title"
+  },
+  {
+    "title": "镜中集OST",
+    "albumCid": "8924",
+    "category": "游戏原声",
+    "events": [
+      "镜中集"
+    ],
+    "match": "unique_title"
+  },
+  {
+    "title": "十字路口OST",
+    "albumCid": "9373",
+    "category": "游戏原声",
+    "events": [
+      "十字路口"
+    ],
+    "match": "unique_title"
+  },
+  {
+    "title": "丛林症结OST",
+    "albumCid": "8929",
+    "category": "游戏原声",
+    "events": [
+      "丛林症结"
+    ],
+    "match": "unique_title"
+  },
+  {
+    "title": "危机合约 黄铁·利刃·燃灰OST",
+    "albumCid": "4524",
+    "category": "游戏原声",
+    "events": [
+      "黄铁行动",
+      "利刃行动",
+      "燃灰行动"
+    ],
+    "match": "unique_title"
+  },
+  {
+    "title": "危机合约铅封·光谱·蛮鳞OST",
+    "albumCid": "4522",
+    "category": "游戏原声",
+    "events": [
+      "铅封行动",
+      "光谱行动",
+      "蛮鳞行动"
+    ],
+    "match": "unique_title"
+  },
+  {
+    "title": "危机合约松烟行动OST",
+    "albumCid": null,
+    "category": "游戏原声",
+    "events": [
+      "松烟行动"
+    ],
+    "match": "unlinked"
+  },
+  {
+    "title": "危机合约寻昼行动OST",
+    "albumCid": "6674",
+    "category": "游戏原声",
+    "events": [
+      "寻昼行动"
+    ],
+    "match": "unique_title"
+  },
+  {
+    "title": "危机合约渊默行动OST",
+    "albumCid": "2462",
+    "category": "游戏原声",
+    "events": [
+      "渊默行动"
+    ],
+    "match": "unique_title"
+  },
+  {
+    "title": "危机合约尘环行动OST",
+    "albumCid": "9397",
+    "category": "游戏原声",
+    "events": [
+      "尘环行动"
+    ],
+    "match": "unique_title"
+  },
+  {
+    "title": "危机合约赝波行动OST",
+    "albumCid": "1027",
+    "category": "游戏原声",
+    "events": [
+      "赝波行动"
+    ],
+    "match": "unique_title"
+  },
+  {
+    "title": "危机合约起源行动OST",
+    "albumCid": "5103",
+    "category": "游戏原声",
+    "events": [
+      "起源行动"
+    ],
+    "match": "unique_title"
+  },
+  {
+    "title": "危机合约浊燃作战OST",
+    "albumCid": "5109",
+    "category": "游戏原声",
+    "events": [
+      "浊燃作战"
+    ],
+    "match": "unique_title"
+  },
+  {
+    "title": "危机合约潮曦作战OST",
+    "albumCid": "4515",
+    "category": "游戏原声",
+    "events": [
+      "潮曦作战"
+    ],
+    "match": "unique_title"
+  },
+  {
+    "title": "危机合约净罪作战OST",
+    "albumCid": "9379",
+    "category": "游戏原声",
+    "events": [
+      "净罪作战"
+    ],
+    "match": "unique_title"
+  },
+  {
+    "title": "危机合约弧光作战OST",
+    "albumCid": "6650",
+    "category": "游戏原声",
+    "events": [
+      "弧光作战"
+    ],
+    "match": "unique_title"
+  },
+  {
+    "title": "危机合约涤墨作战OST",
+    "albumCid": "1015",
+    "category": "游戏原声",
+    "events": [
+      "涤墨作战"
+    ],
+    "match": "alias"
+  },
+  {
+    "title": "傀影与猩红孤钻OST",
+    "albumCid": "1034",
+    "category": "游戏原声",
+    "events": [
+      "傀影与猩红孤钻"
+    ],
+    "match": "unique_title"
+  },
+  {
+    "title": "水月与深蓝之树OST",
+    "albumCid": "1025",
+    "category": "游戏原声",
+    "events": [
+      "水月与深蓝之树"
+    ],
+    "match": "unique_title"
+  },
+  {
+    "title": "刻俄柏的灰蕈迷境OST",
+    "albumCid": "0243",
+    "category": "游戏原声",
+    "events": [
+      "刻俄柏的灰蕈迷境"
+    ],
+    "match": "unique_title"
+  },
+  {
+    "title": "探索者的银凇止境OST",
+    "albumCid": "9385",
+    "category": "游戏原声",
+    "events": [
+      "探索者的银凇止境"
+    ],
+    "match": "unique_title"
+  },
+  {
+    "title": "萨卡兹的无终奇语OST",
+    "albumCid": "1011",
+    "category": "游戏原声",
+    "events": [
+      "萨卡兹的无终奇语"
+    ],
+    "match": "unique_title"
+  },
+  {
+    "title": "岁的界园志异OST",
+    "albumCid": "4508",
+    "category": "游戏原声",
+    "events": [
+      "岁的界园志异"
+    ],
+    "match": "unique_title"
+  },
+  {
+    "title": "沙中之火OST",
+    "albumCid": "7779",
+    "category": "游戏原声",
+    "events": [
+      "沙中之火"
+    ],
+    "match": "unique_title"
+  },
+  {
+    "title": "重启锚点OST",
+    "albumCid": "0233",
+    "category": "游戏原声",
+    "events": [
+      "重启锚点"
+    ],
+    "match": "unique_title"
+  },
+  {
+    "title": "促融共竞#1 OST",
+    "albumCid": "4503",
+    "category": "游戏原声",
+    "events": [
+      "促融共竞 #1"
+    ],
+    "match": "unique_title"
+  },
+  {
+    "title": "促融共竞#2 OST",
+    "albumCid": "5191",
+    "category": "游戏原声",
+    "events": [
+      "促融共竞 #2"
+    ],
+    "match": "unique_title"
+  },
+  {
+    "title": "矢量突破OST",
+    "albumCid": "1013",
+    "category": "游戏原声",
+    "events": [
+      "矢量突破"
+    ],
+    "match": "unique_title"
+  },
+  {
+    "title": "矢量突破无机物OST",
+    "albumCid": "0238",
+    "category": "游戏原声",
+    "events": [
+      "矢量突破#1「无机物」"
+    ],
+    "match": "unique_title"
+  },
+  {
+    "title": "矢量突破巫术之夜OST",
+    "albumCid": "1016",
+    "category": "游戏原声",
+    "events": [
+      "矢量突破#2「巫术之夜」"
+    ],
+    "match": "unique_title"
+  },
+  {
+    "title": "矢量突破拟生态OST",
+    "albumCid": "4596",
+    "category": "游戏原声",
+    "events": [
+      "矢量突破#3「拟生态」"
+    ],
+    "match": "unique_title"
+  },
+  {
+    "title": "卫戍协议OST",
+    "albumCid": "7769",
+    "category": "游戏原声",
+    "events": [
+      "卫戍协议"
+    ],
+    "match": "unique_title"
+  },
+  {
+    "title": "卫戍协议：盟约OST",
+    "albumCid": "7764",
+    "category": "游戏原声",
+    "events": [
+      "卫戍协议：盟约"
+    ],
+    "match": "alias"
+  },
+  {
+    "title": "卫戍协议：规程OST",
+    "albumCid": "5182",
+    "category": "游戏原声",
+    "events": [
+      "卫戍协议·规程"
+    ],
+    "match": "unique_title"
+  },
+  {
+    "title": "争锋频道：青草城OST",
+    "albumCid": "6652",
+    "category": "游戏原声",
+    "events": [
+      "争锋频道：青草城"
+    ],
+    "match": "unique_title"
+  },
+  {
+    "title": "次生预案OST",
+    "albumCid": "0236",
+    "category": "游戏原声",
+    "events": [
+      "次生预案"
+    ],
+    "match": "unique_title"
+  },
+  {
+    "title": "阵地足球锦标OST",
+    "albumCid": "7761",
+    "category": "游戏原声",
+    "events": [
+      "阵地足球锦标"
+    ],
+    "match": "unique_title"
+  },
+  {
+    "title": "奇象巡展OST",
+    "albumCid": "9371",
+    "category": "游戏原声",
+    "events": [
+      "奇象巡展"
+    ],
+    "match": "unique_title"
+  },
+  {
+    "title": "逐影集趣OST",
+    "albumCid": "0232",
+    "category": "游戏原声",
+    "events": [
+      "逐影集趣"
+    ],
+    "match": "unique_title"
+  },
+  {
+    "title": "视相博物馆：演化OST",
+    "albumCid": "6648",
+    "category": "游戏原声",
+    "events": [
+      "视相博物馆：演化"
+    ],
+    "match": "alias"
+  },
+  {
+    "title": "Loyal to the beat",
+    "albumCid": "6676",
+    "category": "游戏原声",
+    "events": [
+      "泰拉 说唱之夜！"
+    ],
+    "match": "unique_title"
+  },
+  {
+    "title": "狂弹要塞！罗德大兵集结",
+    "albumCid": null,
+    "category": "游戏原声",
+    "events": [
+      "狂弹要塞！罗德大兵集结！"
+    ],
+    "match": "unlinked"
+  },
+  {
+    "title": "最后的全能系美少女！ 主播U的每日泰拉分享 (真没跑路)",
+    "albumCid": null,
+    "category": "游戏原声",
+    "events": [
+      "主播U：全能系美少女"
+    ],
+    "match": "unlinked"
+  },
+  {
+    "title": "好得不能再好了！泰拉投资大师课",
+    "albumCid": "6661",
+    "category": "游戏原声",
+    "events": [
+      "好得不能再好了！泰拉投资大师课"
+    ],
+    "match": "unique_title"
+  },
+  {
+    "title": "ARKnoNIGHTS",
+    "albumCid": "9378",
+    "category": "游戏原声",
+    "events": [
+      "ARKnoNIGHTS"
+    ],
+    "match": "unique_title"
+  },
+  {
+    "title": "Rhodes Island Epic 黑色博士坠落",
+    "albumCid": "2441",
+    "category": "游戏原声",
+    "events": [
+      "Rhodes Island Epic 黑色博士坠落"
+    ],
+    "match": "unique_title"
+  },
+  {
+    "title": "龙门EP",
+    "albumCid": null,
+    "category": "SP专辑",
+    "events": [],
+    "match": "unlinked"
+  },
+  {
+    "title": "音律联觉原声EP",
+    "albumCid": "5119",
+    "category": "SP专辑",
+    "events": [
+      "音律联觉"
+    ],
+    "match": "unique_title"
+  },
+  {
+    "title": "音律联觉-灯下定影原声EP",
+    "albumCid": "0248",
+    "category": "SP专辑",
+    "events": [
+      "灯下定影"
+    ],
+    "match": "alias"
+  },
+  {
+    "title": "音律联觉-愚夜密函原声EP",
+    "albumCid": "1023",
+    "category": "SP专辑",
+    "events": [
+      "愚夜密函"
+    ],
+    "match": "unique_title"
+  },
+  {
+    "title": "音律联觉-不觅浪尘原声EP",
+    "albumCid": "0249",
+    "category": "SP专辑",
+    "events": [
+      "不觅浪尘"
+    ],
+    "match": "unique_title"
+  },
+  {
+    "title": "音律联觉-熠曲丰碑原声EP",
+    "albumCid": "0237",
+    "category": "SP专辑",
+    "events": [
+      "熠曲丰碑"
+    ],
+    "match": "unique_title"
+  },
+  {
+    "title": "音律联觉-昔时我见原声EP",
+    "albumCid": "3884",
+    "category": "SP专辑",
+    "events": [
+      "昔时我见"
+    ],
+    "match": "unique_title"
+  },
+  {
+    "title": "焰烬曙明OST",
+    "albumCid": "5192",
+    "category": "动画原声",
+    "events": [
+      "焰烬曙明"
+    ],
+    "match": "reviewed_album"
+  },
+  {
+    "title": "小刻的画图写话OST",
+    "albumCid": "6662",
+    "category": "动画原声",
+    "events": [
+      "小刻的画图写话"
+    ],
+    "match": "reviewed_album"
+  },
+  {
+    "title": "冬隐归路OST",
+    "albumCid": "4516",
+    "category": "动画原声",
+    "events": [
+      "冬隐归路"
+    ],
+    "match": "reviewed_album"
+  },
+  {
+    "title": "鲤氏侦探事务所OST",
+    "albumCid": "4512",
+    "category": "动画原声",
+    "events": [
+      "鲤氏侦探事务所"
+    ],
+    "match": "reviewed_album"
+  },
+  {
+    "title": "明日方舟：黎明前奏OST",
+    "albumCid": "5105",
+    "category": "动画原声",
+    "events": [
+      "明日方舟：黎明前奏"
+    ],
+    "match": "reviewed_album"
+  }
+]

@@ -1,0 +1,94 @@
+{
+  "stage_table": "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/excel/stage_table.json",
+  "audio_data": "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/excel/audio_data.json",
+  "distinct_mentions": 1605,
+  "codes_found": 1579,
+  "samples": [
+    {
+      "code": "GA-1",
+      "stage_id": "act16side_01",
+      "config": "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/levels/activities/act16side/level_act16side_01.json",
+      "opening": {
+        "event": "bat_act16side",
+        "file": "bat_act16side_01",
+        "cid": "697636",
+        "wiki_title": "潜在危机",
+        "wiki": "https://prts.wiki/id/20965#bat_act16side_01"
+      },
+      "changes": []
+    },
+    {
+      "code": "GA-8",
+      "stage_id": "act16side_08",
+      "config": "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/levels/activities/act16side/level_act16side_08.json",
+      "opening": {
+        "event": "bat_martyr",
+        "file": "bat_martyr",
+        "cid": "125083",
+        "wiki_title": "殉道之人",
+        "wiki": "https://prts.wiki/id/20965#bat_martyr"
+      },
+      "changes": []
+    },
+    {
+      "code": "4-10",
+      "stage_id": "main_04-10",
+      "config": "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/levels/obt/main/level_main_04-10.json",
+      "opening": {
+        "event": "frstar",
+        "file": "bat_frostnova",
+        "cid": "514585",
+        "wiki_title": "永冻症",
+        "wiki": "https://prts.wiki/id/20965#bat_frostnova"
+      },
+      "changes": []
+    },
+    {
+      "code": "7-18",
+      "stage_id": "main_07-16",
+      "config": "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/levels/obt/main/level_main_07-16.json",
+      "opening": {
+        "event": "patriot",
+        "file": "bat_patriot",
+        "cid": "048732",
+        "wiki_title": "Непоколебимость（不屈）",
+        "wiki": "https://prts.wiki/id/20965#bat_patriot"
+      },
+      "changes": []
+    },
+    {
+      "code": "SN-10",
+      "stage_id": "act17side_10",
+      "config": "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/levels/activities/act17side/level_act17side_10.json",
+      "opening": {
+        "event": "bat_dsdevr",
+        "file": "bat_dsdevr",
+        "cid": "953915",
+        "wiki_title": "愚人曲",
+        "wiki": "https://prts.wiki/id/20965#bat_dsdevr"
+      },
+      "changes": []
+    },
+    {
+      "code": "H6-4",
+      "stage_id": "hard_06-04",
+      "config": "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/levels/obt/hard/level_hard_06-04.json",
+      "opening": {
+        "event": "snowmonster",
+        "file": "bat_snowmonster",
+        "cid": "779433",
+        "wiki_title": "来自雪原的回响",
+        "wiki": "https://prts.wiki/id/20965#bat_snowmonster"
+      },
+      "changes": [
+        {
+          "event": "frostnovaevolutionhard",
+          "file": "bat_frostnovaevolutionhard",
+          "cid": "232208",
+          "wiki_title": "Абсолютный нуль температуры (absolute zero)",
+          "wiki": "https://prts.wiki/id/20965#bat_frostnovaevolutionhard"
+        }
+      ]
+    }
+  ]
+}

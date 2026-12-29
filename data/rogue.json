@@ -1,0 +1,898 @@
+[
+  {
+    "theme": "傀影与猩红孤钻",
+    "music_id": "music_rogue_1_1",
+    "title": "猩红孤钻",
+    "cid": "779423",
+    "bank": "sys.ON_ROGUELIKE_LOADED.rogue_1",
+    "match": "file",
+    "finals": {},
+    "bgm_source": "https://prts.wiki/id/20965#sys_rglk1phantomcastle",
+    "ending_source": "https://prts.wiki/index.php?oldid=457240#结局"
+  },
+  {
+    "theme": "傀影与猩红孤钻",
+    "music_id": "music_rogue_1_2",
+    "title": "浅尝不止",
+    "cid": "232295",
+    "bank": "battle.ON_GAME_READY.rglk1normal1",
+    "match": "file",
+    "finals": {},
+    "bgm_source": "https://prts.wiki/id/20965#bat_rglk1normal1",
+    "ending_source": "https://prts.wiki/index.php?oldid=457240#结局"
+  },
+  {
+    "theme": "傀影与猩红孤钻",
+    "music_id": "music_rogue_1_3",
+    "title": "深层迷醉",
+    "cid": "697651",
+    "bank": "battle.ON_GAME_READY.rglk1normal2",
+    "match": "file",
+    "finals": {},
+    "bgm_source": "https://prts.wiki/id/20965#bat_rglk1normal2",
+    "ending_source": "https://prts.wiki/index.php?oldid=457240#结局"
+  },
+  {
+    "theme": "傀影与猩红孤钻",
+    "music_id": "music_rogue_1_4",
+    "title": "熏陶",
+    "cid": "953912",
+    "bank": "sys.ON_ROGUELIKE_VARIATION.rogue_1",
+    "match": "file",
+    "finals": {},
+    "bgm_source": "https://prts.wiki/id/20965#sys_rglk1distortmap",
+    "ending_source": "https://prts.wiki/index.php?oldid=457240#结局"
+  },
+  {
+    "theme": "傀影与猩红孤钻",
+    "music_id": "music_rogue_1_5",
+    "title": "第■幕",
+    "cid": "125004",
+    "bank": "battle.ON_GAME_READY.rglk1phantomcastle",
+    "match": "file",
+    "finals": {
+      "覆水难收": 1,
+      "别无所求": 2
+    },
+    "bgm_source": "https://prts.wiki/id/20965#bat_rglk1phantomcastle",
+    "ending_source": "https://prts.wiki/index.php?oldid=457240#结局"
+  },
+  {
+    "theme": "傀影与猩红孤钻",
+    "music_id": "music_rogue_1_6",
+    "title": "宁静之渊",
+    "cid": "514577",
+    "bank": "sys.ON_ROGUELIKE_SECRET_MAP.rogue_1",
+    "match": "file",
+    "finals": {},
+    "bgm_source": "https://prts.wiki/id/20965#sys_rglk1secretstage",
+    "ending_source": "https://prts.wiki/index.php?oldid=457240#结局"
+  },
+  {
+    "theme": "傀影与猩红孤钻",
+    "music_id": "music_rogue_1_7",
+    "title": "傀儡的狂喜",
+    "cid": "461188",
+    "bank": "battle.ON_GAME_READY.rglk1csghost",
+    "match": "file",
+    "finals": {
+      "诸事不顺": 3
+    },
+    "bgm_source": "https://prts.wiki/id/20965#bat_rglk1csghost",
+    "ending_source": "https://prts.wiki/index.php?oldid=457240#结局"
+  },
+  {
+    "theme": "傀影与猩红孤钻",
+    "music_id": "music_rogue_1_8",
+    "title": "征兆",
+    "cid": "048730",
+    "bank": "sys.ON_ROGUELIKE_SECRET_EVENT.rogue_1",
+    "match": "file",
+    "finals": {},
+    "bgm_source": "https://prts.wiki/id/20965#avg_rglk1secretevent",
+    "ending_source": "https://prts.wiki/index.php?oldid=457240#结局"
+  },
+  {
+    "theme": "傀影与猩红孤钻",
+    "music_id": "music_rogue_1_9",
+    "title": "行文之韵",
+    "cid": "779422",
+    "bank": "battle.ON_GAME_READY.rglk1cswrtr",
+    "match": "file",
+    "finals": {
+      "再启新篇": 4
+    },
+    "bgm_source": "https://prts.wiki/id/20965#bat_cswrtr",
+    "ending_source": "https://prts.wiki/index.php?oldid=457240#结局"
+  },
+  {
+    "theme": "水月与深蓝之树",
+    "music_id": "music_rogue_2_1",
+    "title": "深蓝之树",
+    "cid": "461164",
+    "bank": "sys.ON_ROGUELIKE_MAPHIGH.rogue_2",
+    "match": "file",
+    "finals": {},
+    "bgm_source": "https://prts.wiki/id/20965#sys_rglk2theme1",
+    "ending_source": "https://prts.wiki/index.php?oldid=459536#结局"
+  },
+  {
+    "theme": "水月与深蓝之树",
+    "music_id": "music_rogue_2_2",
+    "title": "倒置树影",
+    "cid": "048717",
+    "bank": "sys.ON_ROGUELIKE_MAPLOW.rogue_2",
+    "match": "file",
+    "finals": {},
+    "bgm_source": "https://prts.wiki/id/20965#sys_rglk2theme1distort",
+    "ending_source": "https://prts.wiki/index.php?oldid=459536#结局"
+  },
+  {
+    "theme": "水月与深蓝之树",
+    "music_id": "music_rogue_2_3",
+    "title": "族群歌谣",
+    "cid": "306828",
+    "bank": "sys.ON_ROGUELIKE_DEEPMAPHIGH.rogue_2",
+    "match": "file",
+    "finals": {},
+    "bgm_source": "https://prts.wiki/id/20965#sys_rglk2theme2",
+    "ending_source": "https://prts.wiki/index.php?oldid=459536#结局"
+  },
+  {
+    "theme": "水月与深蓝之树",
+    "music_id": "music_rogue_2_4",
+    "title": "离群悲歌",
+    "cid": "514556",
+    "bank": "sys.ON_ROGUELIKE_DEEPMAPLOW.rogue_2",
+    "match": "file",
+    "finals": {},
+    "bgm_source": "https://prts.wiki/id/20965#sys_rglk2theme2distort",
+    "ending_source": "https://prts.wiki/index.php?oldid=459536#结局"
+  },
+  {
+    "theme": "水月与深蓝之树",
+    "music_id": "music_rogue_2_5",
+    "title": "倾听",
+    "cid": "461163",
+    "bank": "sys.ON_ROGUELIKE_VARIATIONHIGH.rogue_2",
+    "match": "file",
+    "finals": {},
+    "bgm_source": "https://prts.wiki/id/20965#sys_rglk2whisper",
+    "ending_source": "https://prts.wiki/index.php?oldid=459536#结局"
+  },
+  {
+    "theme": "水月与深蓝之树",
+    "music_id": "music_rogue_2_6",
+    "title": "共振",
+    "cid": "514555",
+    "bank": "sys.ON_ROGUELIKE_VARIATIONLOW.rogue_2",
+    "match": "file",
+    "finals": {},
+    "bgm_source": "https://prts.wiki/id/20965#sys_rglk2whisperdistort",
+    "ending_source": "https://prts.wiki/index.php?oldid=459536#结局"
+  },
+  {
+    "theme": "水月与深蓝之树",
+    "music_id": "music_rogue_2_7",
+    "title": "大群之殇",
+    "cid": "232271",
+    "bank": "battle.ON_GAME_READY.rl2boss1",
+    "match": "file",
+    "finals": {
+      "认知即重担": 1,
+      "“命运的宠儿”": 2
+    },
+    "bgm_source": "https://prts.wiki/id/20965#bat_rglk2boss1",
+    "ending_source": "https://prts.wiki/index.php?oldid=459536#结局"
+  },
+  {
+    "theme": "水月与深蓝之树",
+    "music_id": "music_rogue_2_8",
+    "title": "旅者//征服者",
+    "cid": "125082",
+    "bank": "battle.ON_GAME_READY.rl2boss2",
+    "match": "file",
+    "finals": {
+      "大群所向": 3
+    },
+    "bgm_source": "https://prts.wiki/id/20965#bat_rglk2boss2",
+    "ending_source": "https://prts.wiki/index.php?oldid=459536#结局"
+  },
+  {
+    "theme": "水月与深蓝之树",
+    "music_id": "music_rogue_2_9",
+    "title": "沉溺浅洋",
+    "cid": "880340",
+    "bank": "battle.ON_GAME_READY.rl2normal1",
+    "match": "file",
+    "finals": {},
+    "bgm_source": "https://prts.wiki/id/20965#bat_rglk2normal1",
+    "ending_source": "https://prts.wiki/index.php?oldid=459536#结局"
+  },
+  {
+    "theme": "水月与深蓝之树",
+    "music_id": "music_rogue_2_10",
+    "title": "跌坠海渊",
+    "cid": "953999",
+    "bank": "battle.ON_GAME_READY.rl2normal2",
+    "match": "file",
+    "finals": {},
+    "bgm_source": "https://prts.wiki/id/20965#bat_rglk2normal2",
+    "ending_source": "https://prts.wiki/index.php?oldid=459536#结局"
+  },
+  {
+    "theme": "水月与深蓝之树",
+    "music_id": "music_rogue_2_11",
+    "title": "正当交易",
+    "cid": "697634",
+    "bank": "battle.ON_GAME_READY.rl2shopbattle",
+    "match": "file",
+    "finals": {},
+    "bgm_source": "https://prts.wiki/id/20965#sys_rglk2shop",
+    "ending_source": "https://prts.wiki/index.php?oldid=459536#结局"
+  },
+  {
+    "theme": "水月与深蓝之树",
+    "music_id": "music_rogue_2_12",
+    "title": "海愿",
+    "cid": "306827",
+    "bank": "sys.ON_ROGUELIKE_BACKGROUND.rogue_2",
+    "match": "file",
+    "finals": {},
+    "bgm_source": "https://prts.wiki/id/20965#sys_rglk2DLC",
+    "ending_source": "https://prts.wiki/index.php?oldid=459536#结局"
+  },
+  {
+    "theme": "水月与深蓝之树",
+    "music_id": "music_rogue_2_13",
+    "title": "Endospore",
+    "cid": "048713",
+    "bank": "battle.ON_GAME_READY.rl2boss3",
+    "match": "file",
+    "finals": {
+      "人之光辉": 4
+    },
+    "bgm_source": "https://prts.wiki/id/20965#bat_rglk2boss3",
+    "ending_source": "https://prts.wiki/index.php?oldid=459536#结局"
+  },
+  {
+    "theme": "探索者的银凇止境",
+    "music_id": "music_rogue_3_1",
+    "title": "银凇止境",
+    "cid": "232258",
+    "bank": "sys.ON_ROGUELIKE_MAPLOW.rogue_3",
+    "match": "file",
+    "finals": {},
+    "bgm_source": "https://prts.wiki/id/20965#avg_act15mini_1 sys_rouge3_theme1",
+    "ending_source": "https://prts.wiki/index.php?oldid=457242#结局"
+  },
+  {
+    "theme": "探索者的银凇止境",
+    "music_id": "music_rogue_3_2",
+    "title": "因非冰原",
+    "cid": "125066",
+    "bank": "sys.ON_ROGUELIKE_MAPHIGH.rogue_3",
+    "match": "file",
+    "finals": {},
+    "bgm_source": "https://prts.wiki/id/20965#sys_rouge3_theme2",
+    "ending_source": "https://prts.wiki/index.php?oldid=457242#结局"
+  },
+  {
+    "theme": "探索者的银凇止境",
+    "music_id": "music_rogue_3_3",
+    "title": "远见终界",
+    "cid": "953973",
+    "bank": "sys.ON_ROGUELIKE_MAPBOSS.rogue_3",
+    "match": "title_candidate",
+    "finals": {},
+    "bgm_source": "https://prts.wiki/id/20965#sys_rogue3_theme_alter",
+    "ending_source": "https://prts.wiki/index.php?oldid=457242#结局"
+  },
+  {
+    "theme": "探索者的银凇止境",
+    "music_id": "music_rogue_3_4",
+    "title": "归还荒野",
+    "cid": "125065",
+    "bank": "sys.ON_ROGUELIKE_MAPSECRET.rogue_3",
+    "match": "title_candidate",
+    "finals": {},
+    "bgm_source": "https://prts.wiki/id/20965#sys_rogue3_theme_distort",
+    "ending_source": "https://prts.wiki/index.php?oldid=457242#结局"
+  },
+  {
+    "theme": "探索者的银凇止境",
+    "music_id": "music_rogue_3_5",
+    "title": "猎食",
+    "cid": "697619",
+    "bank": "battle.ON_GAME_READY.rl3normal1",
+    "match": "file",
+    "finals": {},
+    "bgm_source": "https://prts.wiki/id/20965#bat_rouge3_1",
+    "ending_source": "https://prts.wiki/index.php?oldid=457242#结局"
+  },
+  {
+    "theme": "探索者的银凇止境",
+    "music_id": "music_rogue_3_6",
+    "title": "呼魂",
+    "cid": "953974",
+    "bank": "battle.ON_GAME_READY.rl3normal2",
+    "match": "file",
+    "finals": {},
+    "bgm_source": "https://prts.wiki/id/20965#bat_rouge3_2",
+    "ending_source": "https://prts.wiki/index.php?oldid=457242#结局"
+  },
+  {
+    "theme": "探索者的银凇止境",
+    "music_id": "music_rogue_3_7",
+    "title": "泯灭",
+    "cid": "514537",
+    "bank": "battle.ON_GAME_READY.rl3special",
+    "match": "file",
+    "finals": {},
+    "bgm_source": "https://prts.wiki/id/20965#bat_rouge3_3",
+    "ending_source": "https://prts.wiki/index.php?oldid=457242#结局"
+  },
+  {
+    "theme": "探索者的银凇止境",
+    "music_id": "music_rogue_3_8",
+    "title": "正当交易",
+    "cid": "697634",
+    "bank": "battle.ON_GAME_READY.rl2shopbattle",
+    "match": "file",
+    "finals": {},
+    "bgm_source": "https://prts.wiki/id/20965#sys_rglk2shop",
+    "ending_source": "https://prts.wiki/index.php?oldid=457242#结局"
+  },
+  {
+    "theme": "探索者的银凇止境",
+    "music_id": "music_rogue_3_9",
+    "title": "亘古",
+    "cid": "048791",
+    "bank": "battle.ON_GAME_READY.rl3boss1",
+    "match": "file",
+    "finals": {
+      "巍峨银凇": 1,
+      "深寒造像": 1
+    },
+    "bgm_source": "https://prts.wiki/id/20965#bat_rouge3boss1",
+    "ending_source": "https://prts.wiki/index.php?oldid=457242#结局"
+  },
+  {
+    "theme": "探索者的银凇止境",
+    "music_id": "music_rogue_3_10",
+    "title": "Andarsár",
+    "cid": "461142",
+    "bank": "battle.ON_GAME_READY.rl3boss2",
+    "match": "file",
+    "finals": {
+      "萨米之熵": 2,
+      "虚无之偶": 2
+    },
+    "bgm_source": "https://prts.wiki/id/20965#bat_rouge3boss2",
+    "ending_source": "https://prts.wiki/index.php?oldid=457242#结局"
+  },
+  {
+    "theme": "探索者的银凇止境",
+    "music_id": "music_rogue_3_11",
+    "title": "维度逃逸",
+    "cid": "306800",
+    "bank": "battle.ON_GAME_READY.rl3boss3",
+    "match": "file",
+    "finals": {
+      "园丁": 3,
+      "哨兵": 3
+    },
+    "bgm_source": "https://prts.wiki/id/20965#bat_rouge3boss3",
+    "ending_source": "https://prts.wiki/index.php?oldid=457242#结局"
+  },
+  {
+    "theme": "探索者的银凇止境",
+    "music_id": "music_rogue_3_12",
+    "title": "主宰",
+    "cid": "880329",
+    "bank": "battle.ON_GAME_READY.rl3boss4",
+    "match": "file",
+    "finals": {
+      "时光之沙": 4,
+      "迈入永恒": 4
+    },
+    "bgm_source": "https://prts.wiki/id/20965#bat_rglk3DLC",
+    "ending_source": "https://prts.wiki/index.php?oldid=457242#结局"
+  },
+  {
+    "theme": "萨卡兹的无终奇语",
+    "music_id": "music_rogue_4_1",
+    "title": "Resolutely Burns the Fire of Lives",
+    "cid": "461131",
+    "bank": "sys.ON_ROGUELIKE_MAPLOW.rogue_4",
+    "match": "file",
+    "finals": {},
+    "bgm_source": "https://prts.wiki/id/20965#sys_act17mini",
+    "ending_source": "https://prts.wiki/index.php?oldid=457243#结局"
+  },
+  {
+    "theme": "萨卡兹的无终奇语",
+    "music_id": "music_rogue_4_2",
+    "title": "Steadly Unfolds the City of Souls",
+    "cid": "125052",
+    "bank": "sys.ON_ROGUELIKE_MAPHIGH.rogue_4",
+    "match": "file",
+    "finals": {},
+    "bgm_source": "https://prts.wiki/id/20965#sys_rouge4_theme2",
+    "ending_source": "https://prts.wiki/index.php?oldid=457243#结局"
+  },
+  {
+    "theme": "萨卡兹的无终奇语",
+    "music_id": "music_rogue_4_3",
+    "title": "Whitely Glimmers the Land of Laws",
+    "cid": "953960",
+    "bank": "sys.ON_ROGUELIKE_MAPBOSS.rogue_4",
+    "match": "file",
+    "finals": {},
+    "bgm_source": "https://prts.wiki/id/20965#sys_rouge4_theme3",
+    "ending_source": "https://prts.wiki/index.php?oldid=457243#结局"
+  },
+  {
+    "theme": "萨卡兹的无终奇语",
+    "music_id": "music_rogue_4_4",
+    "title": "Tested by Life",
+    "cid": "514524",
+    "bank": "battle.ON_GAME_READY.rl4normal1",
+    "match": "file",
+    "finals": {},
+    "bgm_source": "https://prts.wiki/id/20965#bat_rouge4_1",
+    "ending_source": "https://prts.wiki/index.php?oldid=457243#结局"
+  },
+  {
+    "theme": "萨卡兹的无终奇语",
+    "music_id": "music_rogue_4_5",
+    "title": "Tried by Souls",
+    "cid": "232247",
+    "bank": "battle.ON_GAME_READY.rl4normal2",
+    "match": "file",
+    "finals": {},
+    "bgm_source": "https://prts.wiki/id/20965#bat_rouge4_2",
+    "ending_source": "https://prts.wiki/index.php?oldid=457243#结局"
+  },
+  {
+    "theme": "萨卡兹的无终奇语",
+    "music_id": "music_rogue_4_6",
+    "title": "Judged by A Hero",
+    "cid": "779478",
+    "bank": "battle.ON_GAME_READY.rl4special",
+    "match": "file",
+    "finals": {},
+    "bgm_source": "https://prts.wiki/id/20965#bat_rouge4_3",
+    "ending_source": "https://prts.wiki/index.php?oldid=457243#结局"
+  },
+  {
+    "theme": "萨卡兹的无终奇语",
+    "music_id": "music_rogue_4_7",
+    "title": "正当交易",
+    "cid": "697634",
+    "bank": "sys.ON_ROGUELIKE_SHOP.rogue_4",
+    "match": "title_candidate",
+    "finals": {},
+    "bgm_source": "https://prts.wiki/id/20965#sys_rglk2shop",
+    "ending_source": "https://prts.wiki/index.php?oldid=457243#结局"
+  },
+  {
+    "theme": "萨卡兹的无终奇语",
+    "music_id": "music_rogue_4_8",
+    "title": "Nar'aejeph Saralteri No Alternatives",
+    "cid": "306896",
+    "bank": "battle.ON_GAME_READY.rl4boss1",
+    "match": "file",
+    "finals": {
+      "紧急授课": 1,
+      "思维矫正": 1
+    },
+    "bgm_source": "https://prts.wiki/id/20965#bat_rouge4boss1",
+    "ending_source": "https://prts.wiki/index.php?oldid=457243#结局"
+  },
+  {
+    "theme": "萨卡兹的无终奇语",
+    "music_id": "music_rogue_4_9",
+    "title": "Sura Saraǧul'tee Arise My Friends",
+    "cid": "514523",
+    "bank": "battle.ON_GAME_READY.rl4boss2",
+    "match": "file",
+    "finals": {
+      "朝谒": 2,
+      "魂灵朝谒": 2
+    },
+    "bgm_source": "https://prts.wiki/id/20965#bat_rouge4boss2",
+    "ending_source": "https://prts.wiki/index.php?oldid=457243#结局"
+  },
+  {
+    "theme": "萨卡兹的无终奇语",
+    "music_id": "music_rogue_4_10",
+    "title": "Malihirmam Benevolentes",
+    "cid": "306895",
+    "bank": "battle.ON_GAME_READY.rl4boss3",
+    "match": "file",
+    "finals": {
+      "圣城": 3
+    },
+    "bgm_source": "https://prts.wiki/id/20965#bat_rouge4boss3",
+    "ending_source": "https://prts.wiki/index.php?oldid=457243#结局"
+  },
+  {
+    "theme": "萨卡兹的无终奇语",
+    "music_id": "music_rogue_4_11",
+    "title": "舍盘持难题纳婆罗为谛",
+    "cid": "125051",
+    "bank": "battle.ON_GAME_READY.rl4boss4",
+    "match": "file",
+    "finals": {
+      "授法": 4
+    },
+    "bgm_source": "https://prts.wiki/id/20965#bat_rglk4dlc",
+    "ending_source": "https://prts.wiki/index.php?oldid=457243#结局"
+  },
+  {
+    "theme": "萨卡兹的无终奇语",
+    "music_id": "music_rogue_4_12",
+    "title": "终点——",
+    "cid": "048789",
+    "bank": "sys.ON_ROGUELIKE_MAPAMIYA.rogue_4",
+    "match": "file",
+    "finals": {},
+    "bgm_source": "https://prts.wiki/id/20965#sys_rouge4_theme4",
+    "ending_source": "https://prts.wiki/index.php?oldid=457243#结局"
+  },
+  {
+    "theme": "萨卡兹的无终奇语",
+    "music_id": "music_rogue_4_13",
+    "title": "......已至。",
+    "cid": "880312",
+    "bank": "battle.ON_GAME_READY.rl4boss5",
+    "match": "file",
+    "finals": {
+      "不容拒绝": 5
+    },
+    "bgm_source": "https://prts.wiki/id/20965#bat_rglk4dlc2",
+    "ending_source": "https://prts.wiki/index.php?oldid=457243#结局"
+  },
+  {
+    "theme": "岁的界园志异",
+    "music_id": "music_rogue_5_1",
+    "title": "界园志异",
+    "cid": "514508",
+    "bank": "sys.ON_ROGUELIKE_MAPLOW.rogue_5",
+    "match": "file",
+    "finals": {},
+    "bgm_source": "https://prts.wiki/id/20965#sys_rouge5_theme1",
+    "ending_source": "https://prts.wiki/index.php?oldid=458419#结局"
+  },
+  {
+    "theme": "岁的界园志异",
+    "music_id": "music_rogue_5_2",
+    "title": "自有乾坤",
+    "cid": "461116",
+    "bank": "sys.ON_ROGUELIKE_MAPHIGH.rogue_5",
+    "match": "file",
+    "finals": {},
+    "bgm_source": "https://prts.wiki/id/20965#sys_rouge5_theme2",
+    "ending_source": "https://prts.wiki/index.php?oldid=458419#结局"
+  },
+  {
+    "theme": "岁的界园志异",
+    "music_id": "music_rogue_5_3",
+    "title": "盘桓千古",
+    "cid": "125033",
+    "bank": "sys.ON_ROGUELIKE_MAPBOSS.rogue_5",
+    "match": "file",
+    "finals": {},
+    "bgm_source": "https://prts.wiki/id/20965#sys_rouge5_theme3",
+    "ending_source": "https://prts.wiki/index.php?oldid=458419#结局"
+  },
+  {
+    "theme": "岁的界园志异",
+    "music_id": "music_rogue_5_4",
+    "title": "岁识气象",
+    "cid": "953949",
+    "bank": "sys.ON_ROGUELIKE_MAPSKY.rogue_5",
+    "match": "file",
+    "finals": {},
+    "bgm_source": "https://prts.wiki/id/20965#sys_rouge5_svtheme1",
+    "ending_source": "https://prts.wiki/index.php?oldid=458419#结局"
+  },
+  {
+    "theme": "岁的界园志异",
+    "music_id": "music_rogue_5_5",
+    "title": "枕景",
+    "cid": "461115",
+    "bank": "battle.ON_GAME_READY.rl5normal1",
+    "match": "file",
+    "finals": {},
+    "bgm_source": "https://prts.wiki/id/20965#bat_rouge5_1",
+    "ending_source": "https://prts.wiki/index.php?oldid=458419#结局"
+  },
+  {
+    "theme": "岁的界园志异",
+    "music_id": "music_rogue_5_6",
+    "title": "天不予",
+    "cid": "697681",
+    "bank": "battle.ON_GAME_READY.rl5normal2",
+    "match": "file",
+    "finals": {},
+    "bgm_source": "https://prts.wiki/id/20965#bat_rouge5_2",
+    "ending_source": "https://prts.wiki/index.php?oldid=458419#结局"
+  },
+  {
+    "theme": "岁的界园志异",
+    "music_id": "music_rogue_5_7",
+    "title": "逍遥难",
+    "cid": "048762",
+    "bank": "battle.ON_GAME_READY.rl5special",
+    "match": "file",
+    "finals": {},
+    "bgm_source": "https://prts.wiki/id/20965#bat_rouge5boss1",
+    "ending_source": "https://prts.wiki/index.php?oldid=458419#结局"
+  },
+  {
+    "theme": "岁的界园志异",
+    "music_id": "music_rogue_5_8",
+    "title": "叙苍茫",
+    "cid": "306870",
+    "bank": "battle.ON_GAME_READY.rl5sky",
+    "match": "file",
+    "finals": {},
+    "bgm_source": "https://prts.wiki/id/20965#bat_rouge5_sv1",
+    "ending_source": "https://prts.wiki/index.php?oldid=458419#结局"
+  },
+  {
+    "theme": "岁的界园志异",
+    "music_id": "music_rogue_5_9",
+    "title": "巧筑八方",
+    "cid": "779454",
+    "bank": "battle.ON_GAME_READY.rl5boss1",
+    "match": "file",
+    "finals": {},
+    "bgm_source": "https://prts.wiki/id/20965#bat_rouge5bossdylbhm",
+    "ending_source": "https://prts.wiki/index.php?oldid=458419#结局"
+  },
+  {
+    "theme": "岁的界园志异",
+    "music_id": "music_rogue_5_10",
+    "title": "残卷",
+    "cid": "514507",
+    "bank": "battle.ON_GAME_READY.rl5boss2",
+    "match": "file",
+    "finals": {},
+    "bgm_source": "https://prts.wiki/id/20965#bat_rouge5boss2",
+    "ending_source": "https://prts.wiki/index.php?oldid=458419#结局"
+  },
+  {
+    "theme": "岁的界园志异",
+    "music_id": "music_rogue_5_11",
+    "title": "意难平",
+    "cid": "880398",
+    "bank": "battle.ON_GAME_READY.rl5boss3",
+    "match": "file",
+    "finals": {},
+    "bgm_source": "https://prts.wiki/id/20965#bat_rouge5boss3",
+    "ending_source": "https://prts.wiki/index.php?oldid=458419#结局"
+  },
+  {
+    "theme": "岁的界园志异",
+    "music_id": "music_rogue_5_12",
+    "title": "正当交易",
+    "cid": "697634",
+    "bank": "sys.ON_ROGUELIKE_SHOP.rogue_5",
+    "match": "title_candidate",
+    "finals": {},
+    "bgm_source": "https://prts.wiki/id/20965#sys_rglk2shop",
+    "ending_source": "https://prts.wiki/index.php?oldid=458419#结局"
+  },
+  {
+    "theme": "岁的界园志异",
+    "music_id": "music_rogue_5_13",
+    "title": "岁陵漫步",
+    "cid": "779453",
+    "bank": "sys.ON_ROGUELIKE_MAPBOSS4.rogue_5",
+    "match": "file",
+    "finals": {},
+    "bgm_source": "https://prts.wiki/id/20965#sys_svtheme2",
+    "ending_source": "https://prts.wiki/index.php?oldid=458419#结局"
+  },
+  {
+    "theme": "岁的界园志异",
+    "music_id": "music_rogue_5_14",
+    "title": "守矩为义",
+    "cid": "232225",
+    "bank": "battle.ON_GAME_READY.rl5boss4_1",
+    "match": "file",
+    "finals": {},
+    "bgm_source": "https://prts.wiki/id/20965#bat_rglk5dlc1p1",
+    "ending_source": "https://prts.wiki/index.php?oldid=458419#结局"
+  },
+  {
+    "theme": "岁的界园志异",
+    "music_id": "music_rogue_5_15",
+    "title": "栖景室",
+    "cid": "048761",
+    "bank": "battle.ON_CUSTOM_TRIGGER.rl5boss4_2",
+    "match": "file",
+    "finals": {},
+    "bgm_source": "https://prts.wiki/id/20965#bat_rglk5dlc1p2",
+    "ending_source": "https://prts.wiki/index.php?oldid=458419#结局"
+  },
+  {
+    "theme": "岁的界园志异",
+    "music_id": "music_rogue_5_16",
+    "title": "破晦",
+    "cid": "125032",
+    "bank": "battle.ON_GAME_READY.rl5boss5",
+    "match": "file",
+    "finals": {},
+    "bgm_source": "https://prts.wiki/id/20965#bat_rogue5bossdlc2",
+    "ending_source": "https://prts.wiki/index.php?oldid=458419#结局"
+  },
+  {
+    "theme": "沉沦者的黑流树海",
+    "music_id": "music_rogue_6_1",
+    "title": "沉沦者梦呓",
+    "cid": null,
+    "bank": "sys.ON_ROGUELIKE_MAPLOW.rogue_6",
+    "match": "title_candidate",
+    "finals": {},
+    "bgm_source": "https://prts.wiki/id/20965#sys_rouge6_theme1",
+    "ending_source": "https://prts.wiki/index.php?oldid=461355#结局"
+  },
+  {
+    "theme": "沉沦者的黑流树海",
+    "music_id": "music_rogue_6_2",
+    "title": "致幻的占卜",
+    "cid": null,
+    "bank": "sys.ON_ROGUELIKE_MAPHIGH.rogue_6",
+    "match": "file",
+    "finals": {},
+    "bgm_source": "https://prts.wiki/id/20965#sys_rouge6_theme2",
+    "ending_source": "https://prts.wiki/index.php?oldid=461355#结局"
+  },
+  {
+    "theme": "沉沦者的黑流树海",
+    "music_id": "music_rogue_6_3",
+    "title": "黑流=羊水",
+    "cid": null,
+    "bank": "sys.ON_ROGUELIKE_MAPBOSS.rogue_6",
+    "match": "file",
+    "finals": {},
+    "bgm_source": "https://prts.wiki/id/20965#sys_rouge6_theme3",
+    "ending_source": "https://prts.wiki/index.php?oldid=461355#结局"
+  },
+  {
+    "theme": "沉沦者的黑流树海",
+    "music_id": "music_rogue_6_4",
+    "title": "树海晕动症",
+    "cid": null,
+    "bank": "battle.ON_GAME_READY.rl6normal1",
+    "match": "file",
+    "finals": {},
+    "bgm_source": "https://prts.wiki/id/20965#bat_rouge6_1",
+    "ending_source": "https://prts.wiki/index.php?oldid=461355#结局"
+  },
+  {
+    "theme": "沉沦者的黑流树海",
+    "music_id": "music_rogue_6_5",
+    "title": "居民们的狂欢节",
+    "cid": null,
+    "bank": "battle.ON_GAME_READY.rl6normal2",
+    "match": "file",
+    "finals": {},
+    "bgm_source": "https://prts.wiki/id/20965#bat_rouge6_2",
+    "ending_source": "https://prts.wiki/index.php?oldid=461355#结局"
+  },
+  {
+    "theme": "沉沦者的黑流树海",
+    "music_id": "music_rogue_6_6",
+    "title": "Reconquista?",
+    "cid": null,
+    "bank": "battle.ON_GAME_READY.rl6special",
+    "match": "file",
+    "finals": {},
+    "bgm_source": "https://prts.wiki/id/20965#bat_rouge6_3",
+    "ending_source": "https://prts.wiki/index.php?oldid=461355#结局"
+  },
+  {
+    "theme": "沉沦者的黑流树海",
+    "music_id": "music_rogue_6_7",
+    "title": "致命寻回",
+    "cid": null,
+    "bank": "battle.ON_GAME_READY.rl6boss1",
+    "match": "file",
+    "finals": {},
+    "bgm_source": "https://prts.wiki/id/20965#bat_rouge6_boss1",
+    "ending_source": "https://prts.wiki/index.php?oldid=461355#结局"
+  },
+  {
+    "theme": "沉沦者的黑流树海",
+    "music_id": "music_rogue_6_8",
+    "title": "Theory-4",
+    "cid": null,
+    "bank": "battle.ON_GAME_READY.rl6boss2",
+    "match": "file",
+    "finals": {},
+    "bgm_source": "https://prts.wiki/id/20965#bat_rouge6_boss2",
+    "ending_source": "https://prts.wiki/index.php?oldid=461355#结局"
+  },
+  {
+    "theme": "沉沦者的黑流树海",
+    "music_id": "music_rogue_6_9",
+    "title": "肿瘤=心脏",
+    "cid": null,
+    "bank": "battle.ON_GAME_READY.rl6boss3",
+    "match": "file",
+    "finals": {},
+    "bgm_source": "https://prts.wiki/id/20965#bat_rouge6_boss3",
+    "ending_source": "https://prts.wiki/index.php?oldid=461355#结局"
+  },
+  {
+    "theme": "沉沦者的黑流树海",
+    "music_id": "music_rogue_6_10",
+    "title": "La Alumbrada",
+    "cid": null,
+    "bank": "sys.ON_ROGUELIKE_SHOP.rogue_6_special",
+    "match": "file",
+    "finals": {},
+    "bgm_source": "https://prts.wiki/id/20965#sys_rouge6_shop",
+    "ending_source": "https://prts.wiki/index.php?oldid=461355#结局"
+  },
+  {
+    "theme": "沉沦者的黑流树海",
+    "music_id": "music_rogue_6_11",
+    "title": "正当交易",
+    "cid": "697634",
+    "bank": "sys.ON_ROGUELIKE_SHOP.rogue_6",
+    "match": "title_candidate",
+    "finals": {},
+    "bgm_source": "https://prts.wiki/id/20965#sys_rglk2shop",
+    "ending_source": "https://prts.wiki/index.php?oldid=461355#结局"
+  },
+  {
+    "theme": "沉沦者的黑流树海",
+    "music_id": "music_rogue_6_12",
+    "title": "Machutopia",
+    "cid": null,
+    "bank": "sys.ON_ROGUELIKE_MAPBOSS4.rogue_6",
+    "match": "file",
+    "finals": {},
+    "bgm_source": "https://prts.wiki/id/20965#sys_rouge6_theme4",
+    "ending_source": "https://prts.wiki/index.php?oldid=461355#结局"
+  },
+  {
+    "theme": "沉沦者的黑流树海",
+    "music_id": "music_rogue_6_13",
+    "title": "昔日逾今",
+    "cid": null,
+    "bank": "battle.ON_GAME_READY.rl6boss4_explorer",
+    "match": "file",
+    "finals": {},
+    "bgm_source": "https://prts.wiki/id/20965#bat_rouge6_boss3_loop_explorer",
+    "ending_source": "https://prts.wiki/index.php?oldid=461355#结局"
+  },
+  {
+    "theme": "沉沦者的黑流树海",
+    "music_id": "music_rogue_6_14",
+    "title": "曦日浴金",
+    "cid": null,
+    "bank": "battle.ON_GAME_READY.rl6boss4_incaemp",
+    "match": "file",
+    "finals": {},
+    "bgm_source": "https://prts.wiki/id/20965#bat_rouge6_boss3_loop_incaemp",
+    "ending_source": "https://prts.wiki/index.php?oldid=461355#结局"
+  },
+  {
+    "theme": "沉沦者的黑流树海",
+    "music_id": "music_rogue_6_15",
+    "title": "熄日余烬",
+    "cid": null,
+    "bank": "battle.ON_GAME_READY.rl6boss4_aztec",
+    "match": "file",
+    "finals": {},
+    "bgm_source": "https://prts.wiki/id/20965#bat_rouge6_boss3_loop_aztec",
+    "ending_source": "https://prts.wiki/index.php?oldid=461355#结局"
+  }
+]
